@@ -1,0 +1,11 @@
+.card{background:#fff;border:1rpx solid var(--color-border);border-radius:var(--radius-card);padding:28rpx 18rpx 30rpx 32rpx;margin-bottom:var(--space-card-gap);box-shadow:var(--shadow-card)}
+.heading{display:flex;align-items:center;min-height:88rpx}
+.name{flex:1;min-width:0;font-size:var(--font-asset-name);font-weight:500;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--color-text)}
+.status{flex-shrink:0;margin-left:12rpx;font-size:var(--font-chip);font-weight:500;line-height:32rpx;border-radius:var(--radius-pill);padding:10rpx 20rpx;white-space:nowrap}
+.holding{color:var(--color-success);background:var(--color-soft-green)}.watching{color:var(--color-primary);background:var(--color-soft-blue)}
+.more{flex-shrink:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0;width:88rpx;min-height:88rpx;height:88rpx;line-height:88rpx;background:transparent;border-radius:50%}.more::after{border:0}.more image{width:44rpx;height:44rpx}
+.data-panel{margin-top:24rpx;padding:24rpx 26rpx;background:var(--color-data-panel);border:1rpx solid var(--color-border);border-radius:var(--radius-panel)}
+.metric-row{display:flex;align-items:flex-start}.metric{flex:1;min-width:0}
+.label{display:block;font-size:var(--font-label);font-weight:var(--weight-label);line-height:34rpx;color:var(--color-muted);margin-bottom:10rpx}
+.number{display:block;font-size:var(--font-value);font-weight:var(--weight-number);line-height:42rpx;font-variant-numeric:tabular-nums;color:var(--color-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prices{margin-top:28rpx}.harvest{color:var(--color-danger)}.sowing{color:var(--color-success)}

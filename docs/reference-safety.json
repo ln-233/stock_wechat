@@ -1,0 +1,26 @@
+{
+  "reference": "E:/IDEA/Project/stock/",
+  "target": "G:/Project/stock_wechat/",
+  "fileInventoryBaseline": "7173|03D2AA33F6790CE18E2C4FED5BABD1841FAB8ECA85E51E34165D0C125047889B",
+  "fileInventoryAfter": "7173|03D2AA33F6790CE18E2C4FED5BABD1841FAB8ECA85E51E34165D0C125047889B",
+  "fileInventoryUnchanged": true,
+  "gitStatusUnchanged": true,
+  "preExistingGitStatus": [
+    " M .gitignore",
+    " M android/app/build.gradle",
+    " M lib/data/database_helper.dart",
+    " M lib/data/utils.dart",
+    " M lib/main.dart",
+    " M lib/page/add_stock.dart",
+    " M lib/page/stock_history_record.dart",
+    " M lib/page/stock_transaction_record.dart",
+    " M pubspec.yaml",
+    "?? lib/page/cleared_assets.dart"
+  ],
+  "changesByThisTask": {
+    "modified": 0,
+    "added": 0,
+    "deleted": 0
+  },
+  "note": "Inventory hashes include all files, hidden files and .git. Commands use transient -c safe.directory and --no-optional-locks; no Git config changes. Existing uncommitted changes are preserved."
+}

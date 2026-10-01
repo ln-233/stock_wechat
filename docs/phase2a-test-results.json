@@ -1,0 +1,171 @@
+{
+  "total": 41,
+  "passed": 41,
+  "failed": 0,
+  "results": [
+    {
+      "name": "空首页读取不写 Storage，正式命名空间固定",
+      "status": "PASS"
+    },
+    {
+      "name": "首页卡片按 ID 排序，仅包含持仓和关注资产",
+      "status": "PASS"
+    },
+    {
+      "name": "仅清仓时保留总览，显示暂无当前资产",
+      "status": "PASS"
+    },
+    {
+      "name": "首页字段与现有 Domain 汇总一致",
+      "status": "PASS"
+    },
+    {
+      "name": "买入后重新读取首页立即更新持仓与成本",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出后重新读取首页更新持仓、收益及计数",
+      "status": "PASS"
+    },
+    {
+      "name": "撤回后重新读取首页恢复持仓与收益",
+      "status": "PASS"
+    },
+    {
+      "name": "参数修改后首页收割价播种价更新",
+      "status": "PASS"
+    },
+    {
+      "name": "全部卖出再撤回时首页清仓状态双向更新",
+      "status": "PASS"
+    },
+    {
+      "name": "Formatter 精度、空值、百分比、负号与零",
+      "status": "PASS"
+    },
+    {
+      "name": "Formatter/ViewModel 不改变业务 Number 或对象",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter 格式归档 fixture 不进入首页，无触发价格重算",
+      "status": "PASS"
+    },
+    {
+      "name": "正式 Storage 不自动读取或覆盖验证区数据",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移预览输出四表、名称和汇总，零写入",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移要求预览和明确确认，取消后不写入",
+      "status": "PASS"
+    },
+    {
+      "name": "确认迁移后正式区回读成功，验证区不变、旧正式数据备份",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移拒绝预览后来源变化、目标变化",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移拒绝损坏或空来源，不影响正式数据",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移主快照写入失败保留旧正式数据与来源",
+      "status": "PASS"
+    },
+    {
+      "name": "首页 onShow / 下拉刷新重读数据且不自动写入",
+      "status": "PASS"
+    },
+    {
+      "name": "首页损坏 Storage 显示错误而非假空态，恢复后可刷新",
+      "status": "PASS"
+    },
+    {
+      "name": "首页详情导航携带 ID；点击只读占位不改变快照",
+      "status": "PASS"
+    },
+    {
+      "name": "改名空值拒绝，成功刷新，隐藏资产阻止改名",
+      "status": "PASS"
+    },
+    {
+      "name": "删除取消不写入，确认隐藏资产并刷新首页",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移页面取消保留正式数据，确认后刷新",
+      "status": "PASS"
+    },
+    {
+      "name": "资产卡更多菜单 catchtap 隔离导航事件",
+      "status": "PASS"
+    },
+    {
+      "name": "详情占位路由验证 ID / 隐藏资产，生命周期不写入",
+      "status": "PASS"
+    },
+    {
+      "name": "路由和组件基础资源完整；核心冻结哈希不变",
+      "status": "PASS"
+    },
+    {
+      "name": "添加空名称/空白拒绝，没有快照写入",
+      "status": "PASS"
+    },
+    {
+      "name": "添加保存 trim 名称、默认参数、成功反馈和返回",
+      "status": "PASS"
+    },
+    {
+      "name": "同名资产沿用 Flutter 允许规则，各自参数独立",
+      "status": "PASS"
+    },
+    {
+      "name": "保存重复点击及提交中点击不会重复创建",
+      "status": "PASS"
+    },
+    {
+      "name": "保存失败保留表单，重试成功；验证区无写入",
+      "status": "PASS"
+    },
+    {
+      "name": "添加导航失败后只重试返回，不重复保存",
+      "status": "PASS"
+    },
+    {
+      "name": "添加页取消无写入，root 打开可回首页",
+      "status": "PASS"
+    },
+    {
+      "name": "添加→返回首页 onShow→立即可见→新上下文回读仍存在",
+      "status": "PASS"
+    },
+    {
+      "name": "添加面对损坏正式快照不覆盖，也不导航",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移预览遇到损坏目标或仅存在备份时拒绝，两区不变",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter 格式四表迁移保留归档/隐藏、卖出关联、原始浮点与 ID 序列",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移备份写入失败，已有主快照、备份及来源均保持",
+      "status": "PASS"
+    },
+    {
+      "name": "迁移页面源/目标变化后清除失效预览、保留数据并允许重新预览",
+      "status": "PASS"
+    }
+  ]
+}

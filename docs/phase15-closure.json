@@ -1,0 +1,30 @@
+{
+  "phase": "1/1.5 closure before 2A",
+  "evidenceSource": "Human user report in pasted Phase 2 request",
+  "projectRecognition": "PASS",
+  "simulatorVerifyPage": "PASS",
+  "realFlutterCsv": "PASS",
+  "fieldRelationships": "PASS",
+  "warnings": 0,
+  "rejectionReasons": 0,
+  "storageCloseAndReopen": "PENDING MANUAL CONFIRMATION",
+  "automated": {
+    "business": "120/120 PASS",
+    "acceptance": "18/18 PASS",
+    "typescriptStrict": "PASS"
+  },
+  "realDataSummary": {
+    "assetCount": 2,
+    "visibleAssetCount": 2,
+    "holdingAssetCount": 2,
+    "buyRecordCount": 42,
+    "activeBuyRecordCount": 20,
+    "sellRecordCount": 22,
+    "activeSellRecordCount": 21,
+    "clearedAssetCount": 0,
+    "totalHoldingQuantity": 37400,
+    "holdingCost": 56388.4,
+    "realizedProfit": 1197.0999999999998
+  },
+  "note": "Real device/application results were provided by the user, not independently observed by this agent. Do not round stored numbers or assume a close/reopen result."
+}

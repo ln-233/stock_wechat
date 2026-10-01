@@ -1,0 +1,15 @@
+/* Flutter source tokens; primary/gradient and panel tint tuned to screenshot #2.
+   rpx uses the screenshot content width as a responsive ratio, never 1 px = 1 rpx. */
+page{
+ --color-page:#F6F7FB;--color-primary:#4A64FF;--color-primary-dark:#3B56F2;--color-primary-light:#667CFF;
+ --color-text:#172033;--color-muted:#7B8499;--color-border:#E9ECF3;
+ --color-danger:#FF4D67;--color-success:#12A66A;--color-soft-blue:#F0F3FF;--color-soft-green:#EFFAF4;--color-soft-red:#FFEEF2;
+ --color-data-panel:#FAFBFF;--color-input:#F8F9FD;--color-add-icon:#E8ECFF;
+ --gradient-portfolio:linear-gradient(135deg,var(--color-primary-dark),var(--color-primary-light));
+ --space-xs:10rpx;--space-sm:16rpx;--space-card-gap:24rpx;--space-page:32rpx;--space-add-page:40rpx;
+ --radius-card:36rpx;--radius-overview:40rpx;--radius-panel:28rpx;--radius-input:24rpx;--radius-button:28rpx;--radius-pill:999rpx;
+ --shadow-card:0 16rpx 32rpx rgba(0,0,0,.04);--shadow-overview:0 16rpx 36rpx rgba(79,99,246,.10);--shadow-fab:0 5rpx 10rpx rgba(23,32,51,.22);
+ --font-nav:38rpx;--font-overview-title:36rpx;--font-overview-label:26rpx;--font-overview-number:44rpx;
+ --font-asset-name:34rpx;--font-label:24rpx;--font-value:28rpx;--font-chip:24rpx;
+ --weight-title:600;--weight-label:400;--weight-number:500;
+}

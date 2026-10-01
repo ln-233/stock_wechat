@@ -1,0 +1,18 @@
+<view class="add-page">
+  <flutter-nav title="添加资产" back="{{true}}" busy="{{saving}}" bind:back="cancel" />
+  <view class="add-content">
+    <view class="add-card">
+      <view class="add-symbol"><image src="/assets/icons/trend-primary.svg" mode="aspectFit" /></view>
+      <view class="add-heading">添加股票 / ETF / 基金</view>
+      <view class="add-description"><view>输入股票、ETF 或基金名称，</view><view>用于后续记录买入、卖出和分红。</view></view>
+      <view class="field-label">股票名称</view>
+      <view class="input-wrap {{error ? 'invalid' : ''}}">
+        <image src="/assets/icons/search.svg" mode="aspectFit" />
+        <input value="{{name}}" placeholder="请输入股票名称" placeholder-class="input-placeholder" maxlength="-1" bindinput="onNameInput" confirm-type="done" bindconfirm="save" disabled="{{saving || saved}}" />
+      </view>
+      <view wx:if="{{error}}" class="error">{{error}}</view>
+    </view>
+    <view class="save-area"><button class="primary save-button" bindtap="save" disabled="{{saving}}" loading="{{saving}}">{{saved ? '返回首页' : '保存'}}</button></view>
+  </view>
+</view>
+

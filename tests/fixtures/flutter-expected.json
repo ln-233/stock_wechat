@@ -1,0 +1,1840 @@
+{
+  "snapshots": {
+    "create": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [],
+      "sell_record": [],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "buy": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 100,
+          "sell_price": 101.25,
+          "residual_quantity": 100,
+          "next_buy_price": 98.21249999999999,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "multiple_buy": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 100,
+          "sell_price": 101.25,
+          "residual_quantity": 100,
+          "next_buy_price": 98.21249999999999,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 80,
+          "sell_price": 81.01917808219179,
+          "residual_quantity": 50,
+          "next_buy_price": 78.58860273972603,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "partial_sell": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 100,
+          "sell_price": 101.25,
+          "residual_quantity": 60,
+          "next_buy_price": 98.21249999999999,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 80,
+          "sell_price": 81.01917808219179,
+          "residual_quantity": 50,
+          "next_buy_price": 78.58860273972603,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "dividend": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 101.14875,
+          "residual_quantity": 60,
+          "next_buy_price": 98.1142875,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.91790410958906,
+          "residual_quantity": 50,
+          "next_buy_price": 78.49036698630138,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "parameters": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 60,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 50,
+          "next_buy_price": 76.67860712328768,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "one_lot_full": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 60,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 0,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "all_cleared": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 0,
+          "next_buy_price": 95.85405,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 0,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "rollback_older_partial_after_full": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 40,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 0,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "rollback_full": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 100,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 0,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "rollback_all": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 100,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 50,
+          "next_buy_price": 76.67860712328768,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "rename": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A改名",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 100,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 50,
+          "next_buy_price": 76.67860712328768,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "delete_buy": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A改名",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 100,
+          "next_buy_price": 95.85405,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 50,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    },
+    "delete_asset": {
+      "stock_overview": [
+        {
+          "id": 1,
+          "stock_name": "资产A改名",
+          "dr": 1,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "buy_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_date": "2026.09.01",
+          "buy_price": 99.9,
+          "sell_price": 100.899,
+          "residual_quantity": 90,
+          "next_buy_price": 95.85405,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_date": "2026.08.31",
+          "buy_price": 79.9,
+          "sell_price": 80.71432328767125,
+          "residual_quantity": 50,
+          "next_buy_price": 76.67860712328768,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "sell_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 100,
+          "sell_price": 110,
+          "sell_quantity": 40,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 1,
+          "buy_record_id": 2,
+          "sell_date": "2026.10.01",
+          "buy_price": 79.9,
+          "sell_price": 90,
+          "sell_quantity": 50,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 3,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 120,
+          "sell_quantity": 60,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 4,
+          "overview_id": 1,
+          "buy_record_id": 1,
+          "sell_date": "2026.10.01",
+          "buy_price": 99.9,
+          "sell_price": 130,
+          "sell_quantity": 10,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ],
+      "parameter_record": [
+        {
+          "id": 1,
+          "overview_id": 1,
+          "annual_percentage_rate": 0.12,
+          "drop_step": 0.95,
+          "dr": 1,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        },
+        {
+          "id": 2,
+          "overview_id": 2,
+          "annual_percentage_rate": 0.15,
+          "drop_step": 0.97,
+          "dr": 0,
+          "created_at": "2026-10-01T12:00:00.000",
+          "updated_at": "2026-10-01T12:00:00.000"
+        }
+      ]
+    }
+  },
+  "priceCases": {
+    "0": [
+      101.25,
+      98.21249999999999
+    ],
+    "30": [
+      101.25,
+      98.21249999999999
+    ],
+    "31": [
+      101.27397260273973,
+      98.23575342465753
+    ],
+    "365": [
+      114.99999999999999,
+      111.54999999999998
+    ],
+    "-1": [
+      101.25,
+      98.21249999999999
+    ],
+    "-365": [
+      85.04109589041096,
+      82.48986301369862
+    ],
+    "future_half_day": [
+      101.25,
+      98.21249999999999
+    ]
+  },
+  "formattedCases": {
+    "98.21249999999999": "98.212",
+    "101.14875": "101.149",
+    "1.2345": "1.234",
+    "-1.2345": "-1.234",
+    "1.0005": "1.000",
+    "-0.0001": "-0.000"
+  },
+  "sourceHashes": {
+    "lib/data/database_helper.dart": "28fd014de78f278cbb42f9f50b4739fc88c8f27dc889e8b41e07ce690101cd70",
+    "lib/data/utils.dart": "408230ffdb4cd97d3247420c143784fcfa0808e0847f83e3db74bc1c77276930",
+    "lib/page/stock_transaction_record.dart": "f259ec869227ee33fe4b93d54add910082e5fc2109b259676d8e7995f54a08c3",
+    "lib/page/stock_history_record.dart": "177f8e300e89137b61dbe7f4e11680be3bffd96f56b21beee215c0544becb8c8",
+    "lib/main.dart": "c3cfe07138faf95d541b88bdd6bacd36db06d2c358105a9ac6bf26e6098df903"
+  },
+  "provenance": {
+    "dartVersion": "Dart SDK version: 3.2.5 (stable) (Tue Jan 16 15:02:13 2024 +0000) on \"windows_x64\"",
+    "reference": "E:/IDEA/Project/stock",
+    "clock": "2026-10-01T12:00:00 local",
+    "method": "Extracted Dart business blocks + extracted DatabaseHelper methods; SQL adapter mocked. Actual aggregate SQL separately executed by Python SQLite.",
+    "sqliteVersion": "3.53.1"
+  },
+  "sqlSummaries": {
+    "create": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "buy": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 1,
+          "recordCount": 1,
+          "holdingQuantity": 100,
+          "holdingCost": 10000.0,
+          "averageCost": 100.0,
+          "lowestSellPrice": 101.25,
+          "lowestNextBuyPrice": 98.21249999999999,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "multiple_buy": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 150,
+          "holdingCost": 14000.0,
+          "averageCost": 93.33333333333333,
+          "lowestSellPrice": 81.01917808219179,
+          "lowestNextBuyPrice": 78.58860273972603,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "partial_sell": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 110,
+          "holdingCost": 10000.0,
+          "averageCost": 90.9090909090909,
+          "lowestSellPrice": 81.01917808219179,
+          "lowestNextBuyPrice": 78.58860273972603,
+          "sell_count": 1,
+          "totalSellQuantity": 40,
+          "realizedProfit": 400.0,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "dividend": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 110,
+          "holdingCost": 9989.0,
+          "averageCost": 90.80909090909091,
+          "lowestSellPrice": 80.91790410958906,
+          "lowestNextBuyPrice": 78.49036698630138,
+          "sell_count": 1,
+          "totalSellQuantity": 40,
+          "realizedProfit": 400.0,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "parameters": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 110,
+          "holdingCost": 9989.0,
+          "averageCost": 90.80909090909091,
+          "lowestSellPrice": 80.71432328767125,
+          "lowestNextBuyPrice": 76.67860712328768,
+          "sell_count": 1,
+          "totalSellQuantity": 40,
+          "realizedProfit": 400.0,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "one_lot_full": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 1,
+          "recordCount": 1,
+          "holdingQuantity": 60,
+          "holdingCost": 5994.0,
+          "averageCost": 99.9,
+          "lowestSellPrice": 100.899,
+          "lowestNextBuyPrice": 95.85405,
+          "sell_count": 2,
+          "totalSellQuantity": 90,
+          "realizedProfit": 904.9999999999998,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "all_cleared": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 3,
+          "totalSellQuantity": 150,
+          "realizedProfit": 2110.999999999999,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": [
+        {
+          "overview_id": 1,
+          "stock_name": "资产A",
+          "overview_dr": 0,
+          "archived": 0,
+          "sell_count": 3,
+          "total_sell_quantity": 150,
+          "profit": 2110.999999999999,
+          "latest_sell_date": "2026.10.01",
+          "active_buy_count": 0,
+          "active_quantity": 0
+        }
+      ]
+    },
+    "rollback_older_partial_after_full": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 1,
+          "recordCount": 1,
+          "holdingQuantity": 40,
+          "holdingCost": 3996.0,
+          "averageCost": 99.9,
+          "lowestSellPrice": 100.899,
+          "lowestNextBuyPrice": 95.85405,
+          "sell_count": 2,
+          "totalSellQuantity": 110,
+          "realizedProfit": 1710.9999999999993,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "rollback_full": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 1,
+          "recordCount": 1,
+          "holdingQuantity": 100,
+          "holdingCost": 9990.0,
+          "averageCost": 99.9,
+          "lowestSellPrice": 100.899,
+          "lowestNextBuyPrice": 95.85405,
+          "sell_count": 1,
+          "totalSellQuantity": 50,
+          "realizedProfit": 504.9999999999997,
+          "latestSellDate": "2026.10.01"
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "rollback_all": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 150,
+          "holdingCost": 13985.0,
+          "averageCost": 93.23333333333333,
+          "lowestSellPrice": 80.71432328767125,
+          "lowestNextBuyPrice": 76.67860712328768,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "rename": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A改名",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 2,
+          "recordCount": 2,
+          "holdingQuantity": 150,
+          "holdingCost": 13985.0,
+          "averageCost": 93.23333333333333,
+          "lowestSellPrice": 80.71432328767125,
+          "lowestNextBuyPrice": 76.67860712328768,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "delete_buy": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 1,
+          "stock_name": "资产A改名",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 1,
+          "recordCount": 1,
+          "holdingQuantity": 100,
+          "holdingCost": 9990.0,
+          "averageCost": 99.9,
+          "lowestSellPrice": 100.899,
+          "lowestNextBuyPrice": 95.85405,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        },
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    },
+    "delete_asset": {
+      "getAssetOverviewSummaries": [
+        {
+          "id": 2,
+          "stock_name": "资产B",
+          "dr": 0,
+          "archived": 0,
+          "active_buy_count": 0,
+          "recordCount": 0,
+          "holdingQuantity": 0,
+          "holdingCost": 0,
+          "averageCost": 0,
+          "lowestSellPrice": null,
+          "lowestNextBuyPrice": null,
+          "sell_count": 0,
+          "totalSellQuantity": 0,
+          "realizedProfit": 0,
+          "latestSellDate": null
+        }
+      ],
+      "getClearedAssetSummaries": []
+    }
+  },
+  "sqlQueries": {
+    "getAssetOverviewSummaries": "\n      SELECT\n        so.id,\n        so.stock_name,\n        so.dr,\n        COALESCE(so.archived, 0) AS archived,\n        COALESCE(b.active_buy_count, 0) AS active_buy_count,\n        COALESCE(b.record_count, 0) AS recordCount,\n        COALESCE(b.holding_quantity, 0) AS holdingQuantity,\n        COALESCE(b.holding_cost, 0) AS holdingCost,\n        CASE\n          WHEN COALESCE(b.holding_quantity, 0) = 0 THEN 0\n          ELSE COALESCE(b.holding_cost, 0) / COALESCE(b.holding_quantity, 0)\n        END AS averageCost,\n        b.lowest_sell_price AS lowestSellPrice,\n        b.lowest_next_buy_price AS lowestNextBuyPrice,\n        COALESCE(s.sell_count, 0) AS sell_count,\n        COALESCE(s.total_sell_quantity, 0) AS totalSellQuantity,\n        COALESCE(s.realized_profit, 0) AS realizedProfit,\n        s.latest_sell_date AS latestSellDate\n      FROM stock_overview so\n      LEFT JOIN (\n        SELECT\n          overview_id,\n          COUNT(id) AS active_buy_count,\n          COUNT(id) AS record_count,\n          SUM(residual_quantity) AS holding_quantity,\n          SUM(buy_price * residual_quantity) AS holding_cost,\n          MIN(sell_price) AS lowest_sell_price,\n          MIN(next_buy_price) AS lowest_next_buy_price\n        FROM buy_record\n        WHERE dr = 0\n        GROUP BY overview_id\n      ) b ON b.overview_id = so.id\n      LEFT JOIN (\n        SELECT\n          overview_id,\n          COUNT(id) AS sell_count,\n          SUM(sell_quantity) AS total_sell_quantity,\n          SUM((sell_price - buy_price) * sell_quantity) AS realized_profit,\n          MAX(sell_date) AS latest_sell_date\n        FROM sell_record\n        WHERE dr = 0\n        GROUP BY overview_id\n      ) s ON s.overview_id = so.id\n      WHERE so.dr = 0\n        AND COALESCE(so.archived, 0) = 0\n      ORDER BY so.id\n    ",
+    "getClearedAssetSummaries": "\n      SELECT\n        so.id AS overview_id,\n        so.stock_name AS stock_name,\n        so.dr AS overview_dr,\n        COALESCE(so.archived, 0) AS archived,\n        COALESCE(s.sell_count, 0) AS sell_count,\n        COALESCE(s.total_sell_quantity, 0) AS total_sell_quantity,\n        COALESCE(s.profit, 0) AS profit,\n        s.latest_sell_date AS latest_sell_date,\n        COALESCE(b.active_buy_count, 0) AS active_buy_count,\n        COALESCE(b.active_quantity, 0) AS active_quantity\n      FROM stock_overview so\n      LEFT JOIN (\n        SELECT\n          overview_id,\n          COUNT(id) AS sell_count,\n          SUM(sell_quantity) AS total_sell_quantity,\n          SUM((sell_price - buy_price) * sell_quantity) AS profit,\n          MAX(sell_date) AS latest_sell_date\n        FROM sell_record\n        WHERE dr = 0\n        GROUP BY overview_id\n      ) s ON s.overview_id = so.id\n      LEFT JOIN (\n        SELECT\n          overview_id,\n          COUNT(id) AS active_buy_count,\n          SUM(residual_quantity) AS active_quantity\n        FROM buy_record\n        WHERE dr = 0\n        GROUP BY overview_id\n      ) b ON b.overview_id = so.id\n      WHERE so.dr = 0\n        AND COALESCE(so.archived, 0) = 0\n        AND COALESCE(s.sell_count, 0) > 0\n        AND COALESCE(b.active_quantity, 0) = 0\n      ORDER BY s.latest_sell_date DESC\n    "
+  }
+}

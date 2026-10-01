@@ -1,0 +1,5 @@
+<view class="screen"><view class="panel empty">
+  <view wx:if="{{error}}" class="error">{{error}}</view>
+  <block wx:else><view class="title">{{name}}</view><view class="muted">持仓详情将在 Phase 2B 开放。</view><view class="muted">当前页仅验证资产导航。</view></block>
+  <button class="primary" bindtap="back">返回首页</button>
+</view></view>

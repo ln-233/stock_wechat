@@ -1,0 +1,31 @@
+{
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "name": "320/375/430 宽度导航避让胶囊，保留安全区和可见标题",
+      "status": "PASS"
+    },
+    {
+      "name": "导航 API 缺失/胶囊零值/异常位置时有限尺寸回退",
+      "status": "PASS"
+    },
+    {
+      "name": "原生导航事件与 busy 防重复，首次/窗口变化仅更新布局",
+      "status": "PASS"
+    },
+    {
+      "name": "侧栏关闭/选择触发独立事件，不写 Storage",
+      "status": "PASS"
+    },
+    {
+      "name": "汉堡侧栏开关及 CSV 验收/导出入口保持原接线",
+      "status": "PASS"
+    },
+    {
+      "name": "侧栏数据迁移仍只预览，关闭预览不写正式区",
+      "status": "PASS"
+    }
+  ]
+}

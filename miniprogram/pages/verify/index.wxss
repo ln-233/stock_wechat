@@ -1,0 +1,7 @@
+.container { padding: 32rpx; line-height: 1.8; }
+.title { font-size: 36rpx; font-weight: bold; margin-bottom: 24rpx; }
+button { margin-top: 20rpx; }
+.note { margin-top: 28rpx; color: #697386; }
+.section { margin-top: 40rpx; }
+textarea { box-sizing: border-box; width: 100%; height: 240rpx; background: white; padding: 16rpx; margin-top: 20rpx; }
+.report { display: block; white-space: pre-wrap; word-break: break-all; margin-top: 20rpx; }

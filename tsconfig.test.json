@@ -1,0 +1,1 @@
+{"extends":"./tsconfig.json","compilerOptions":{"outDir":".test-build","rootDir":"miniprogram","noEmit":false},"include":["miniprogram/**/*.ts"]}

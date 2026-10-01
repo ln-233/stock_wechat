@@ -1,0 +1,40 @@
+<view class="container">
+ <view class="title">本地资产工具 · Phase 1.5 验收</view>
+ <view>{{startupStatus}}</view>
+ <view>Schema Version：{{schemaVersion}}；提交版本：{{revision}}</view>
+ <view>Storage：{{storageStatus}}</view>
+ <view>Repository：{{repositoryStatus}}</view>
+ <view>{{status}}</view>
+ <view>当前资产总数：{{assetCount}}</view>
+ <view>stock_overview：{{tableCounts.stock_overview}}</view>
+ <view>buy_record：{{tableCounts.buy_record}}</view>
+ <view>sell_record：{{tableCounts.sell_record}}</view>
+ <view>parameter_record：{{tableCounts.parameter_record}}</view>
+ <view>Business Tests：{{tests}}</view>
+ <button bindtap="initialize" disabled="{{busy}}">写入测试数据</button>
+ <button bindtap="reload" disabled="{{busy}}">读取测试数据 / 重新加载</button>
+ <button bindtap="clearTestData" disabled="{{busy}}">清空测试数据</button>
+ <button bindtap="recover" disabled="{{busy}}">恢复上一版测试数据</button>
+ <button bindtap="runTests" disabled="{{busy}}">运行业务测试</button>
+ <view wx:for="{{results}}" wx:key="name">{{item.passed ? 'PASS' : 'FAIL'}} · {{item.name}}：{{item.detail}}</view>
+ <view class="note">写入后记录四表数量，关闭小程序再重新打开，点击读取并对照。此页只使用独立验证 Storage；恢复的是上一版快照。</view>
+ <view class="title section">真实 Flutter CSV 验收</view>
+ <button bindtap="chooseCsv" disabled="{{busy}}" loading="{{busy}}">选择微信会话中的 CSV 并校验</button>
+ <view class="note">模拟器不支持选文件时，可粘贴 CSV 文本或使用本机命令行校验。</view>
+ <textarea value="{{csvText}}" bindinput="onCsvInput" placeholder="粘贴完整 Flutter CSV（包含四个 Table 分段）" maxlength="-1" disabled="{{busy}}" />
+ <button bindtap="previewCsv" disabled="{{busy}}">校验粘贴的 CSV / 预览报告</button>
+ <view>文件来源：{{csvSource}}</view>
+ <button bindtap="importCsv" disabled="{{busy || !canImport}}">将已校验 CSV 写入验证 Storage</button>
+ <view class="note">导入会替换当前验证数据，并保留上一版快照。校验失败整份拒绝，不导入任何行。</view>
+ <text class="report" selectable="true">{{csvReport}}</text>
+ <view class="title section">当前 Storage 业务对照</view>
+ <view>资产总数（含软删/归档）：{{summary.assetCount}}</view>
+ <view>首页可见资产数：{{summary.visibleAssetCount}}</view>
+ <view>有效持仓资产数：{{summary.holdingAssetCount}}</view>
+ <view>买入总记录数：{{summary.buyRecordCount}}；dr=0：{{summary.activeBuyRecordCount}}</view>
+ <view>卖出总记录数：{{summary.sellRecordCount}}；dr=0：{{summary.activeSellRecordCount}}</view>
+ <view>已清仓资产数：{{summary.clearedAssetCount}}</view>
+ <view>总持仓数量（首页口径）：{{summary.totalHoldingQuantity}}</view>
+ <view>总持仓成本（首页口径）：{{summary.holdingCost}}</view>
+ <view>已实现收益汇总（首页口径）：{{summary.realizedProfit}}</view>
+</view>

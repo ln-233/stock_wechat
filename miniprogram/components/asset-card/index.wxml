@@ -1,0 +1,18 @@
+<view wx:if="{{asset.id}}" class="card" bindtap="open">
+  <view class="heading">
+    <view class="name">{{asset.name}}</view>
+    <view class="status {{asset.status}}">{{asset.statusText}}</view>
+    <button class="more" catchtap="menu" aria-label="资产菜单"><image src="/assets/icons/more.svg" mode="aspectFit" /></button>
+  </view>
+  <view class="data-panel">
+    <view class="metric-row">
+      <view class="metric"><text class="label">记录数</text><text class="number">{{asset.recordCount}}</text></view>
+      <view class="metric"><text class="label">持仓数量</text><text class="number">{{asset.holdingQuantity}}</text></view>
+      <view class="metric"><text class="label">平均成本</text><text class="number">{{asset.averageCost}}</text></view>
+    </view>
+    <view class="metric-row prices">
+      <view class="metric"><text class="label">收割价</text><text class="number harvest">{{asset.harvestPrice}}</text></view>
+      <view class="metric"><text class="label">播种价</text><text class="number sowing">{{asset.sowingPrice}}</text></view>
+    </view>
+  </view>
+</view>

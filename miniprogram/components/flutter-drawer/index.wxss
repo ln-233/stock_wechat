@@ -1,0 +1,12 @@
+.drawer-layer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60}
+.drawer-mask{position:absolute;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.38)}
+.drawer{position:absolute;top:0;left:0;bottom:0;width:80%;max-width:608rpx;background:#fff;box-sizing:border-box;box-shadow:8rpx 0 30rpx rgba(0,0,0,.12)}
+.drawer-scroll{height:100%}.drawer-content{padding:24rpx 32rpx calc(36rpx + env(safe-area-inset-bottom))}
+.drawer-banner{position:relative;overflow:hidden;display:flex;align-items:center;min-height:288rpx;padding:44rpx;box-sizing:border-box;background:var(--gradient-portfolio);border-radius:44rpx;color:#fff}
+.drawer-glow{position:absolute;right:-52rpx;top:-52rpx;width:184rpx;height:184rpx;border-radius:50%;background:rgba(255,255,255,.12)}
+.drawer-logo{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:108rpx;height:108rpx;border-radius:50%;background:rgba(255,255,255,.22)}
+.drawer-logo image{width:60rpx;height:60rpx}.drawer-welcome{position:relative;margin-left:28rpx}.drawer-welcome text{font-size:26rpx;color:rgba(255,255,255,.7)}.drawer-welcome view{margin-top:12rpx;font-size:38rpx;font-weight:700;line-height:1.4}
+.section-title{margin:44rpx 0 20rpx;color:var(--color-text);font-size:28rpx;font-weight:600}
+.menu-card{display:flex;align-items:center;width:100%;padding:28rpx;margin:0 0 20rpx;border:1rpx solid var(--color-border);border-radius:28rpx;background:#fff;box-sizing:border-box;line-height:1.4;text-align:left;min-height:132rpx}
+button.menu-card::after{border:0}.menu-icon{flex-shrink:0;width:76rpx;height:76rpx;display:flex;align-items:center;justify-content:center;background:var(--color-soft-blue);border-radius:24rpx}
+.menu-icon image{width:44rpx;height:44rpx}.menu-copy{min-width:0;margin-left:24rpx}.menu-copy view{font-size:28rpx;font-weight:600}.menu-copy text{display:block;margin-top:6rpx;font-size:24rpx;color:var(--color-muted)}.about{margin-top:72rpx}

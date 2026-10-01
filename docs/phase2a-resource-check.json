@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "pages": 4,
+  "wxmlFiles": 7,
+  "iconFiles": 17,
+  "designTokens": 41,
+  "results": [
+    {
+      "file": "miniprogram/components/asset-card/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/components/flutter-drawer/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/components/flutter-nav/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/add-asset/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/asset-placeholder/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/home/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/verify/index.wxml",
+      "status": "PASS"
+    }
+  ],
+  "limit": "Static structure/resources/events only; actual WeChat compilation and rendering PENDING"
+}

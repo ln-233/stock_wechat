@@ -1,0 +1,19 @@
+{
+  "reference": "E:/IDEA/Project/stock/",
+  "target": "G:/Project/stock_wechat/",
+  "baselineInventory": "7175|B9E787A1B590D28C19374A55EC38085BAC28A8E345BC3F39E7973B9919016437",
+  "finalInventory": "7176|BA0D2A8E27FC94AD2610F4377A3DA2AB464C51FD7F31EFE6257C8D784D48D100",
+  "finalInventoryExcludingObservedApplicationCapture": "7175|B9E787A1B590D28C19374A55EC38085BAC28A8E345BC3F39E7973B9919016437",
+  "allPreExistingFilesUnchanged": true,
+  "gitStatusUnchanged": true,
+  "agentChanges": { "modified": 0, "added": 0, "deleted": 0 },
+  "observedApplicationMetadataAddition": {
+    "path": "E:/IDEA/Project/stock/.git/refs/codex/turn-diffs/captures/1790822063059/479e2d80-9915-4203-8274-34375db011b0/base",
+    "bytes": 41,
+    "note": "Codex application turn-diff capture; not created by agent commands, not removed or rolled back."
+  },
+  "wholeDirectoryInventoryUnchanged": false,
+  "gitConfigurationChangedByAgent": false,
+  "phase1EvidenceKeptSeparate": "docs/reference-safety.json",
+  "note": "Read-only hash inventory and git --no-optional-locks status with transient -c safe.directory. No formatter, Flutter dependency operation or Git mutation was run."
+}

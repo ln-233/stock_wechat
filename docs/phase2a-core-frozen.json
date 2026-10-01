@@ -1,0 +1,62 @@
+{
+  "status": "FROZEN CORE",
+  "files": [
+    {
+      "path": "miniprogram/domain/operations.ts",
+      "hash": "A820C976CC3B70692AFE9501E33D1896010D9C1B2A164490EDAB1C42634AD9C0"
+    },
+    {
+      "path": "miniprogram/domain/prices.ts",
+      "hash": "90EC5109F3AB9AF352046B4CAFBDCB9B6BC13D9C62ED079CA7F866F324A9E8C4"
+    },
+    {
+      "path": "miniprogram/domain/queries.ts",
+      "hash": "B754A7D0CD34EAC8FE5308C77C5277D5A1D4F185E45873144E78A448D3049C13"
+    },
+    {
+      "path": "miniprogram/domain/regression.ts",
+      "hash": "F4F722E189809466E1B95402CCAFCDE47C91B5710682A642F5628BB320CE6524"
+    },
+    {
+      "path": "miniprogram/models/state.ts",
+      "hash": "BEDF5BC1FC7A74FE14695E3EB175AA4B0EC0304C5CE61D23659B9B445DA74AC1"
+    },
+    {
+      "path": "miniprogram/models/validate.ts",
+      "hash": "0E8120D86CFD9788A444C1D131A8FCC38D23271FEADFDC44A2F704620BAFBA2B"
+    },
+    {
+      "path": "miniprogram/repositories/asset-repository.ts",
+      "hash": "11320D51601544508D1BD1B95BE0C384D89284DE5545D9E2926182575CFE52C0"
+    },
+    {
+      "path": "miniprogram/services/asset-service.ts",
+      "hash": "5BFD5FB34A619D0E3390D7D5DB54F6694BB36D843109428139215B59BB0A4D23"
+    },
+    {
+      "path": "miniprogram/storage/adapter.ts",
+      "hash": "1FE6C22184CBE80145CA056261722F5116EB9DFFC1FB4161A99E77E1E51A5BF7"
+    },
+    {
+      "path": "miniprogram/storage/migrations.ts",
+      "hash": "C0178CE40A8B1896E15F72F315C6FF8A0EF8F08DAA9F54F38DC1F6BF352AF130"
+    },
+    {
+      "path": "miniprogram/storage/snapshot.ts",
+      "hash": "671DF617A995B01B55E672A1A15C52372539AAE53D7C13395E0FF3BF6BB14FDE"
+    },
+    {
+      "path": "miniprogram/utils/date.ts",
+      "hash": "2E2FCA0AC2390D74FA00ADB1A379D6A70427C84CD39DEAECB3B422BF9AE299BD"
+    },
+    {
+      "path": "miniprogram/utils/flutter-csv.ts",
+      "hash": "18F6550AB16E3F8A7002C2A870591A00D5F32425755E979F9231CF19276FECFC"
+    },
+    {
+      "path": "miniprogram/utils/format.ts",
+      "hash": "A8C7F92F9AE526589C3E1EF72FFE5614D71696F06573D55E6F6CA51E4A0A0946"
+    }
+  ],
+  "note": "Freeze is enforced by content hashes in UI integration checks, not file permission changes. No business rule refactoring for UI convenience."
+}

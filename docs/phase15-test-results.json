@@ -1,0 +1,80 @@
+{
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "name": "CSV 预览报告计数、零无效、无持久化写入",
+      "status": "PASS"
+    },
+    {
+      "name": "完整CSV→AppState→Storage→新Repository回读",
+      "status": "PASS"
+    },
+    {
+      "name": "业务汇总沿用原Flutter SQL口径，不触发重算",
+      "status": "PASS"
+    },
+    {
+      "name": "无效数值拒绝整份并保留旧Storage",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV语法错误不伪造四表计数",
+      "status": "PASS"
+    },
+    {
+      "name": "关系错误有明确拒绝原因且不落库",
+      "status": "PASS"
+    },
+    {
+      "name": "未知表/列/段外内容均显示警告",
+      "status": "PASS"
+    },
+    {
+      "name": "预览后Storage变化会拒绝过期导入",
+      "status": "PASS"
+    },
+    {
+      "name": "导入主快照保存失败明确报告且旧状态保留",
+      "status": "PASS"
+    },
+    {
+      "name": "导入保存上一版；显式恢复保留原关系",
+      "status": "PASS"
+    },
+    {
+      "name": "归档、软删资产排除汇总但保留总行数",
+      "status": "PASS"
+    },
+    {
+      "name": "真实wx选文件和UTF-8读文件 API 模拟",
+      "status": "PASS"
+    },
+    {
+      "name": "选文件取消显示原因和粘贴替代入口",
+      "status": "PASS"
+    },
+    {
+      "name": "UTF-8读文件失败不会调用导入",
+      "status": "PASS"
+    },
+    {
+      "name": "验证页粘贴预览/导入/回读/编辑失效",
+      "status": "PASS"
+    },
+    {
+      "name": "提交已成功但回读失败时不误报未写入",
+      "status": "PASS"
+    },
+    {
+      "name": "CLI读取样本不改输入文件；明确标注内存Storage",
+      "status": "PASS"
+    },
+    {
+      "name": "CLI坏输入拒绝，禁止把输出写入原Flutter项目",
+      "status": "PASS"
+    }
+  ]
+}

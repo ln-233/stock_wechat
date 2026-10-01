@@ -1,0 +1,19 @@
+{
+  "name": "stock-wechat-phase1",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build:test && node tests/run.cjs",
+    "oracle": "node tools/flutter-oracle.cjs",
+    "verify:csv": "npm run build:test && node tools/verify-csv.cjs",
+    "test:acceptance": "npm run build:test && node tests/phase15.cjs",
+    "test:ui": "npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "miniprogram-api-typings": "4.1.0"
+  }
+}
+

@@ -1,0 +1,13 @@
+<view class="navigation-space" style="height:{{layout.totalHeight}}px"></view>
+<view class="navigation" style="padding-top:{{layout.statusHeight}}px">
+  <view class="navigation-row {{back ? 'with-divider' : ''}}" style="height:{{layout.barHeight}}px">
+    <button class="navigation-button left" catchtap="leftTap" disabled="{{busy}}" aria-label="{{back ? '返回' : '菜单'}}">
+      <image class="navigation-icon" src="{{back ? '/assets/icons/back.svg' : '/assets/icons/menu.svg'}}" mode="aspectFit" />
+    </button>
+    <text class="navigation-title" style="left:{{layout.titleCenter}}px">{{title}}</text>
+    <button wx:if="{{refresh}}" class="navigation-button refresh" style="left:{{layout.actionLeft}}px" catchtap="refreshTap" disabled="{{busy}}" aria-label="刷新">
+      <image class="navigation-icon" src="/assets/icons/refresh.svg" mode="aspectFit" />
+    </button>
+  </view>
+</view>
+

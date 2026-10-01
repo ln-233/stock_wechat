@@ -1,0 +1,488 @@
+{
+  "total": 120,
+  "passed": 120,
+  "failed": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "name": "Dart ↔ TypeScript create",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript create",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript multiple_buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript multiple_buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript partial_sell",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript partial_sell",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript dividend",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript dividend",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript one_lot_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript one_lot_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript all_cleared",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript all_cleared",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript rollback_older_partial_after_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript rollback_older_partial_after_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript rollback_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript rollback_full",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript rollback_all",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript rollback_all",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript rename",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript rename",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript delete_buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript delete_buy",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart ↔ TypeScript delete_asset",
+      "status": "PASS"
+    },
+    {
+      "name": "Flutter SQL ↔ TypeScript delete_asset",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 0",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 30",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 31",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 365",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 -1",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 价格日期天数 -365",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 负半天向零截断",
+      "status": "PASS"
+    },
+    {
+      "name": "最小页可复用业务回归",
+      "status": "PASS"
+    },
+    {
+      "name": "创建名称 trim 与重名",
+      "status": "PASS"
+    },
+    {
+      "name": "空名称拒绝且无提交",
+      "status": "PASS"
+    },
+    {
+      "name": "默认参数/状态 watching",
+      "status": "PASS"
+    },
+    {
+      "name": "一笔买入汇总原始精度",
+      "status": "PASS"
+    },
+    {
+      "name": "持仓按播种价排序；同价按原 ID",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝卖出数量 0",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝卖出数量 -1",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝卖出数量 1.5",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝卖出数量 101",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝卖出数量 9007199254740992",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝买入价格 0",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝买入价格 -1",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝买入价格 Infinity",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝买入价格 NaN",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝未来日期输入",
+      "status": "PASS"
+    },
+    {
+      "name": "无效日期拒绝，无溢出自动纠正",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出一份边界",
+      "status": "PASS"
+    },
+    {
+      "name": "全部卖出残量/dr/清仓",
+      "status": "PASS"
+    },
+    {
+      "name": "撤回部分卖出恢复数量与收益",
+      "status": "PASS"
+    },
+    {
+      "name": "撤回全部卖出保留两种价格",
+      "status": "PASS"
+    },
+    {
+      "name": "手动删除买入后撤回按 dr 覆盖数量",
+      "status": "PASS"
+    },
+    {
+      "name": "重复撤回拒绝且不重复增量",
+      "status": "PASS"
+    },
+    {
+      "name": "分红单笔成本/价格与数量",
+      "status": "PASS"
+    },
+    {
+      "name": "分红允许负买价；不更改历史卖出快照",
+      "status": "PASS"
+    },
+    {
+      "name": "分红仅有效买入；清仓分红无数据变化",
+      "status": "PASS"
+    },
+    {
+      "name": "零分红仍重算有效记录",
+      "status": "PASS"
+    },
+    {
+      "name": "负分红拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "100% 下跌参数允许播种为零",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝参数 0/3",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝参数 15/0",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝参数 101/3",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝参数 15/101",
+      "status": "PASS"
+    },
+    {
+      "name": "拒绝参数 -1/3",
+      "status": "PASS"
+    },
+    {
+      "name": "参数更新涵盖软删参数行；读取首条有效行",
+      "status": "PASS"
+    },
+    {
+      "name": "默认参数回退：参数表为空仍能买入",
+      "status": "PASS"
+    },
+    {
+      "name": "首页读取不重算，进入详情才重算",
+      "status": "PASS"
+    },
+    {
+      "name": "进入详情 1e-6 差异门槛",
+      "status": "PASS"
+    },
+    {
+      "name": "归档字段保存；两类列表排除",
+      "status": "PASS"
+    },
+    {
+      "name": "清仓要求有效卖出存在",
+      "status": "PASS"
+    },
+    {
+      "name": "清仓以有效余量总和0判断，非记录数",
+      "status": "PASS"
+    },
+    {
+      "name": "删除资产软删三个集合，保留卖出",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出历史按原日期文本降序，同日 ID 次序",
+      "status": "PASS"
+    },
+    {
+      "name": "所有字段重启持久化，无缓存依赖",
+      "status": "PASS"
+    },
+    {
+      "name": "主快照写入失败不落半笔交易",
+      "status": "PASS"
+    },
+    {
+      "name": "备份写入失败阻止主提交",
+      "status": "PASS"
+    },
+    {
+      "name": "失败写入不消耗 ID",
+      "status": "PASS"
+    },
+    {
+      "name": "事务抛错回滚内存",
+      "status": "PASS"
+    },
+    {
+      "name": "revision 拒绝过期提交",
+      "status": "PASS"
+    },
+    {
+      "name": "损坏主快照不静默清空，显式恢复上一版",
+      "status": "PASS"
+    },
+    {
+      "name": "主快照丢失但备份存在时阻止初始化覆盖",
+      "status": "PASS"
+    },
+    {
+      "name": "校验和修改检测",
+      "status": "PASS"
+    },
+    {
+      "name": "容量失败保留原快照",
+      "status": "PASS"
+    },
+    {
+      "name": "JSON 完整备份恢复保留 dr/archived/关系",
+      "status": "PASS"
+    },
+    {
+      "name": "未来 schemaVersion 拒绝，不覆盖",
+      "status": "PASS"
+    },
+    {
+      "name": "损坏关系与 ID 序列拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "四表 CSV 多行/逗号/双引号/软删/归档/关系",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV CRLF/BOM/表顺序变化",
+      "status": "PASS"
+    },
+    {
+      "name": "旧版 CSV 补默认元数据字段",
+      "status": "PASS"
+    },
+    {
+      "name": "空表 CSV 保留四个表头",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 合并遵循相同 ID 替换及追加",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 数值坏值拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 空数值无法区分 NULL 明确拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 孤立关系拒绝且原状态不变",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 未闭合引号拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 缺表拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 重复段拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 表头重复/列数不一致拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 缺空表表头拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 不允许非有限/非安全整数",
+      "status": "PASS"
+    },
+    {
+      "name": "开发验证命名空间独立",
+      "status": "PASS"
+    },
+    {
+      "name": "工程结构与所有页面资源匹配",
+      "status": "PASS"
+    },
+    {
+      "name": "验证页 App/Page 和真实 wx 适配 API 模拟",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 对照夹具与当前参考源码哈希匹配",
+      "status": "PASS"
+    },
+    {
+      "name": "参数缺失时仍用本次输入重算，与 Flutter 页面一致",
+      "status": "PASS"
+    },
+    {
+      "name": "日期保持 SQLite BINARY 文本排序（点/横杠混合）",
+      "status": "PASS"
+    },
+    {
+      "name": "新旧字段映射包含所有表字段与时间戳",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV 参数默认值与未知列兼容警告",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 98.21249999999999",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 101.14875",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 1.2345",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 -1.2345",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 1.0005",
+      "status": "PASS"
+    },
+    {
+      "name": "Dart 三位格式化 -0.0001",
+      "status": "PASS"
+    },
+    {
+      "name": "默认卖出价按三位文本解析，持久化买入价格不截断",
+      "status": "PASS"
+    }
+  ]
+}
