@@ -1,0 +1,136 @@
+{
+  "origin": "Actual WeChat DevTools via Computer Use",
+  "processing": "Phone rectangle crop only; no drawing, reconstruction, resizing or retouching",
+  "captures": [
+    {
+      "source": "01_asset_detail_devtools.png",
+      "sourceSha256": "4ed20f9421d6e637b2f17ab6e333156ff01fc425a8be5de47a6d9b753dfee3e2",
+      "output": "01_asset_detail.png",
+      "outputSha256": "ad2c3e6f19a811b3e6c90f7f8e0b5369365144e04e8190a286584f99b28d2514",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "02_add_operation_devtools.png",
+      "sourceSha256": "fe2ab5e021d4315014ff859a5af555b7561f14709ff76624305ff469391ad2c9",
+      "output": "02_add_operation.png",
+      "outputSha256": "4606842da10ac692a2d5e072fa5f8e1c2913a796d4e7b2a09ee36ecf28c11c96",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "03_buy_devtools.png",
+      "sourceSha256": "4f823ed1311123659c9ae446c2a21033817188fa8bfc1dd63a62627276d45f1e",
+      "output": "03_buy.png",
+      "outputSha256": "6bf887d0f79d27f881bb60615449af14fdb679653aab308530b6ec121e0f834d",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "04_sell_devtools.png",
+      "sourceSha256": "da3afa56bfdac9694b280973c3c445c86952ed8e62ffb46f3ab55f46bd00f171",
+      "output": "04_sell.png",
+      "outputSha256": "c120546e77d9f1aea619ce01ca7bf82b2609cd38dd4504b119e0c1dbddd82249",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "05_dividend_devtools.png",
+      "sourceSha256": "37b8196ec1f42a1789efe6cdf295391dc5cd27171c51d7ab06ea21af074d2b5c",
+      "output": "05_dividend.png",
+      "outputSha256": "e621ba18652f971e1b97123c4f20c518aceac0baef74516da2716d0be147db5e",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "06_parameters_devtools.png",
+      "sourceSha256": "93244e24580148af6af70a2f0c0f1cc339abdbfa0d8ae66a83d3fc84ae09758f",
+      "output": "06_parameters.png",
+      "outputSha256": "e22b4ae6be75267c1d1d98892e4d5295c9496813a71219007fec69dc3fd52368",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "07_phase2a_home_regression_devtools.png",
+      "sourceSha256": "652e1fd6d85e8b5e903dfe84d34f52cd740141e8c9eb718dc4410b41ba2323b9",
+      "output": "07_phase2a_home_regression.png",
+      "outputSha256": "a9ec4d3935c5984aefd5a6453a5f46b571aeb560bc4246f64575538a6444ffb8",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "08_phase2a_drawer_regression_devtools.png",
+      "sourceSha256": "6b79d6e503b799505a28be9c949cdc610e8559c857e2aae759a56ba63080b2a7",
+      "output": "08_phase2a_drawer_regression.png",
+      "outputSha256": "2f95d49122545b15671a5a9513c3cb9e20269d3c450c2dda92cdf6bde9a424e3",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "09_phase2a_add_asset_regression_devtools.png",
+      "sourceSha256": "9e47d3ba3f5d849b8814f2ca176abad0581414a87cee958e3f5a84410432b2bb",
+      "output": "09_phase2a_add_asset_regression.png",
+      "outputSha256": "f059af18ee3f016ccdbfc22afa0cf81b1eb83edcc6388167df5da9d2ab9cb882",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "source": "10_compile_console_devtools.png",
+      "sourceSha256": "bfd1f79fbc2313357853699e771294b4b40e758f09ca0c969f01eb37cdfa525b",
+      "output": "10_compile_console.png",
+      "outputSha256": "c581eedc2828a991b0c83d08bf2fa00e5f595afec702456a6bb087912916ef4a",
+      "cropBounds": [
+        773,
+        90,
+        1054,
+        697
+      ],
+      "sourceUnchanged": true
+    }
+  ]
+}

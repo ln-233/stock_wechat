@@ -1,15 +1,83 @@
-/* Flutter source tokens; primary/gradient and panel tint tuned to screenshot #2.
-   rpx uses the screenshot content width as a responsive ratio, never 1 px = 1 rpx. */
+/* Flutter six-image baseline; Round-01 comparison uses phone content width,
+   excluding the device frame. Values still require Round-02 render review. */
 page{
- --color-page:#F6F7FB;--color-primary:#4A64FF;--color-primary-dark:#3B56F2;--color-primary-light:#667CFF;
+ --color-page:#F6F7FB;--color-primary:#4F63F6;--color-primary-dark:#4054E8;--color-primary-light:#6A7BFF;
  --color-text:#172033;--color-muted:#7B8499;--color-border:#E9ECF3;
  --color-danger:#FF4D67;--color-success:#12A66A;--color-soft-blue:#F0F3FF;--color-soft-green:#EFFAF4;--color-soft-red:#FFEEF2;
  --color-data-panel:#FAFBFF;--color-input:#F8F9FD;--color-add-icon:#E8ECFF;
+ --color-card:#fff;--color-drawer:#F5F5FD;--color-drawer-mask:rgba(0,0,0,.54);--color-glow:rgba(255,255,255,.12);
  --gradient-portfolio:linear-gradient(135deg,var(--color-primary-dark),var(--color-primary-light));
  --space-xs:10rpx;--space-sm:16rpx;--space-card-gap:24rpx;--space-page:32rpx;--space-add-page:40rpx;
  --radius-card:36rpx;--radius-overview:40rpx;--radius-panel:28rpx;--radius-input:24rpx;--radius-button:28rpx;--radius-pill:999rpx;
+ --radius-fab:32rpx;--radius-drawer:48rpx;--radius-menu:36rpx;
  --shadow-card:0 16rpx 32rpx rgba(0,0,0,.04);--shadow-overview:0 16rpx 36rpx rgba(79,99,246,.10);--shadow-fab:0 5rpx 10rpx rgba(23,32,51,.22);
- --font-nav:38rpx;--font-overview-title:36rpx;--font-overview-label:26rpx;--font-overview-number:44rpx;
+ --font-nav:38rpx;--font-overview-title:36rpx;--font-overview-label:30rpx;--font-overview-number:44rpx;
  --font-asset-name:34rpx;--font-label:24rpx;--font-value:28rpx;--font-chip:24rpx;
+ --font-section:28rpx;--font-menu-title:32rpx;--font-helper:28rpx;--font-drawer-title:44rpx;
+ --font-add-title:38rpx;--font-input:38rpx;--font-button:36rpx;--font-fab:32rpx;
  --weight-title:600;--weight-label:400;--weight-number:500;
+ /* Compatibility aliases: approved values remain unchanged. */
+ --icon-xs:32rpx;--icon-sm:36rpx;--icon-control:40rpx;--icon-md:44rpx;--icon-action:48rpx;--icon-lg:52rpx;--icon-xl:68rpx;--icon-display:104rpx;
+ --icon-navigation:var(--icon-lg);--icon-inline:var(--icon-sm);--icon-list-leading:var(--icon-action);--icon-list-trailing:var(--icon-sm);--icon-button:var(--icon-sm);--icon-fab:var(--icon-action);--icon-empty:var(--icon-xl);
+ --space-2:8rpx;--space-3:12rpx;--space-action:20rpx;--space-card-padding:28rpx;--space-form:48rpx;
+ --font-record-label:28rpx;--font-record-value:30rpx;--font-action:28rpx;--font-cleared-label:20rpx;--font-cleared-value:26rpx;
+ --button-height-default:96rpx;--button-height-form:88rpx;--button-height-compact:80rpx;--button-height-add:104rpx;--button-height-fab:112rpx;
+ --button-icon-gap:var(--space-sm);--button-fab-gap:var(--space-action);--button-action-radius:40rpx;
+ --date-block-width:112rpx;--date-block-height:136rpx;--date-block-radius:var(--radius-input);
+ --color-surface:var(--color-card);--color-secondary-text:var(--color-muted);--color-danger-action:var(--color-danger);--color-cleared-panel:#FAFBFE;
+ /* OPT-017 semantic typography aliases: preserve approved computed values. */
+ --type-display:var(--font-drawer-title);
+ --type-display-large:48rpx;
+ --type-navigation-title:var(--font-nav);
+ --type-section-title:var(--font-overview-title);
+ --type-card-title:32rpx;
+ --type-home-card-title:var(--font-asset-name);
+ --type-body:28rpx;
+ --type-primary-value:30rpx;
+ --type-home-value:var(--font-value);
+ --type-label:var(--font-label);
+ --type-caption:24rpx;
+ --type-error:26rpx;
+ --type-label-secondary:26rpx;
+ --type-form-title:32rpx;
+ --type-button:var(--font-action);
+ --type-primary-button:var(--font-button);
+ --type-fab-button:var(--font-fab);
+ --type-chip:var(--font-chip);
+ --type-empty-title:40rpx;
+ --type-input-name:var(--font-input);
+ --type-record-label:var(--font-record-label);
+ --type-cleared-label:var(--font-cleared-label);
+ --type-cleared-value:var(--font-cleared-value);
+ --type-overview-label:var(--font-overview-label);
+ --type-menu-section:var(--font-section);
+ --type-family-system:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+ --type-weight-regular:400;
+ --type-weight-medium:500;
+ --type-weight-semibold:600;
+ --type-weight-bold:700;
+ --type-weight-heavy:800;
+ --type-weight-native-bold:bold;
+ --type-line-icon:1;
+ --type-line-fab:1.2;
+ --type-line-display:1.25;
+ --type-line-record:1.3;
+ --type-line-body:1.4;
+ --type-line-helper:1.5;
+ --type-line-paragraph:1.55;
+ --type-line-error:1.6;
+ --type-line-verify:1.8;
+ --type-line-chip:32rpx;
+ --type-line-home-label:34rpx;
+ --type-line-home-value:42rpx;
+ --type-line-label:40rpx;
+ --type-line-input:44rpx;
+ --type-line-overview-title:48rpx;
+ --type-line-nav-content:52rpx;
+ --type-line-icon-button:60rpx;
+ --type-line-button-compact:var(--button-height-compact);
+ --type-line-button-form:var(--button-height-form);
+ --type-line-button-default:var(--button-height-default);
+ --type-line-button-add:var(--button-height-add);
+ --type-line-natural:normal;
 }

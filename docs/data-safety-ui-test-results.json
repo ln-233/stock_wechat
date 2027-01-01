@@ -1,0 +1,217 @@
+{
+  "suite": "Data Safety progressive disclosure / live V2 Page",
+  "total": 52,
+  "passed": 52,
+  "failed": 0,
+  "nativeRendering": "PENDING USER TRUE DEVICE UI REVIEW",
+  "results": [
+    {
+      "name": "Pure presentation VALID_ACTIVE has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation RECOVERY_REQUIRED has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation CONFLICT has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation WRITE_LOCKED has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation MANIFEST_CORRUPTED has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation ACTIVE_CORRUPTED has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation MIGRATION_REQUIRED has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation LEGACY_MODE has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation NO_VALID_STATE has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation MIGRATION_CONFLICT has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Pure presentation PUBLISH_STATUS_UNKNOWN has human text and correct disclosure",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous chip VALID / no enum leak",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous chip MISSING / no enum leak",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous chip INVALID / no enum leak",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous chip UNAVAILABLE / no enum leak",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown shared gate overrides WRITE_LOCKED view and missing status stays conservative",
+      "status": "PASS"
+    },
+    {
+      "name": "Normal actual Page shows available chip, human health, details and secondary restore only",
+      "status": "PASS"
+    },
+    {
+      "name": "Read-only detail expands only four user counts; toggling never writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore still native Modal, risk moves there, cancel zero business/previous/revision/pref writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore confirm / reverse restore preserve actual publisher business semantics",
+      "status": "PASS"
+    },
+    {
+      "name": "Healthy initial install without previous remains simple / no restore or diagnostics",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid previous with healthy active has unavailable chip, no destructive automatic repair",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrupt Manifest exposes concise human diagnostics / keeps existing version selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Conflict actual same-generation different content retains readonly version choice",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown live publish callback renders human uncertainty / reconcile clears diagnostics without replay",
+      "status": "PASS"
+    },
+    {
+      "name": "Unavailable get remains readonly and shows reconcile; no silent missing/initialization",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrupt active retains precise human state and external recovery without fabricated export",
+      "status": "PASS"
+    },
+    {
+      "name": "Both slots invalid / missing Manifest preserves external CSV recovery and no fabricated export",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid legacy current / valid legacy previous keeps existing native recovery confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Abnormal native version ActionSheet / Modal cancellation preserves all bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Abnormal external CSV picker cancel is still neutral, same data, no red error",
+      "status": "PASS"
+    },
+    {
+      "name": "External Backup all four counts/primary export/three-file caption survive with simple text",
+      "status": "PASS"
+    },
+    {
+      "name": "Export-only route still hides the entire recovery card",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV generation/direct TAP/share cancel remain untouched and zero snapshot writes",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV generation/direct TAP/share canceled remain untouched and zero snapshot writes",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV generation/direct TAP/share cancelled remain untouched and zero snapshot writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual font 1 presentation + details + cancelled restore change no preference/business bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual font 3 presentation + details + cancelled restore change no preference/business bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual font 5 presentation + details + cancelled restore change no preference/business bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 1 / 320px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 1 / 375px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 1 / 430px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 3 / 320px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 3 / 375px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 3 / 430px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 5 / 320px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 5 / 375px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Font 5 / 430px static flow budget (native review still pending)",
+      "status": "PASS"
+    },
+    {
+      "name": "Only page/presentation changes; six Snapshot V2 modules and all other production bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Prior Snapshot V2 frozen/audit baselines and approved screenshot bytes retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Native recovery/export/share methods unchanged byte-for-byte; restore changed only Modal text",
+      "status": "PASS"
+    },
+    {
+      "name": "WXML exposes no raw snapshot enum/reason/token; diagnostics only within state-gated container",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+> 最新阶段：Phase 2A-R 原生 UI 视觉恢复已实现，等待新截图人工验收。首页已删除原先新增的持仓数量/成本/收益展示，恢复 Flutter 渐变总览、双层资产卡、汉堡 Drawer 和悬浮添加按钮；添加页按原源码恢复。下文是此前 Phase2A 交付记录，外观说明以 [phase2ar-report.md](phase2ar-report.md) 为准。本轮不进入 Phase2B。
+
 # Phase 2A 交付报告
 
 Phase 2A 代码及自动化检查完成。新页面状态 **READY FOR MANUAL TEST**；微信编译/渲染、真实资产首页对照和真正关闭重开仍为 **PENDING**。本轮停止，不进入 Phase 2B。
@@ -142,3 +144,4 @@ Flutter 原项目：本轮修改/新增/删除均 **0**。7176 个原文件哈�
 - tests/phase2a.cjs
 - tools/check-ui-resources.py
 - tools/phase2a-audit.cjs
+

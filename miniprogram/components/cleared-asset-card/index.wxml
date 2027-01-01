@@ -1,0 +1,12 @@
+<view class="cleared-card" style="{{fontStyle}}" bindtap="openHistory" hover-class="cleared-card-pressed" hover-start-time="20" hover-stay-time="80" aria-role="button" aria-label="{{asset.name}}，查看卖出记录">
+  <view class="card-heading">
+    <view class="card-copy"><text class="asset-name">{{asset.name}}</text></view>
+    <button class="reopen-button" catchtap="reopen" hover-class="reopen-button-pressed" hover-stop-propagation="{{true}}" aria-label="重新开仓：{{asset.name}}"><app-icon semantic="add" level="sm" tone="primary" /><text>重新开仓</text></button>
+  </view>
+  <view class="metric-panel">
+    <view class="metric"><text class="metric-label">卖出次数</text><text class="metric-value">{{asset.sellCount}}</text></view>
+    <view class="metric"><text class="metric-label">累计卖出数量</text><text class="metric-value">{{asset.soldQuantity}}</text></view>
+    <view class="metric metric-profit"><text class="metric-label">累计盈亏</text><text class="metric-value {{asset.profitClass}}">{{asset.profit}}</text></view>
+    <view class="metric metric-date"><text class="metric-label">最近卖出日期</text><text class="metric-value">{{asset.latestSellDate}}</text></view>
+  </view>
+</view>

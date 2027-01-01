@@ -1,4 +1,5 @@
-const fs=require('fs'),path=require('path'),assert=require('assert/strict'),cp=require('child_process');
+require('./storage-v2-legacy.cjs');
+const fs=require('./storage-v2-legacy.cjs').historicalFs(require('fs')),path=require('path'),assert=require('assert/strict'),cp=require('child_process');
 const root=path.resolve(__dirname,'..'),load=p=>require(path.join(root,'.test-build',p));
 const {VerificationService,tableCounts,verificationSummary}=load('services/verification-service.js');
 const {AssetRepository}=load('repositories/asset-repository.js'),{SnapshotStorage}=load('storage/snapshot.js'),{MemoryStorage}=load('storage/adapter.js');
@@ -24,12 +25,12 @@ await test('预览后Storage变化会拒绝过期导入',()=>{const e=setup(),p=
 await test('导入主快照保存失败明确报告且旧状态保留',()=>{const e=setup();e.service.createAsset('已有数据');const p=e.verify.prepareCsv(csv),before=e.storage.exportJson();e.adapter.failKey=e.storage.key;const r=e.verify.importPrepared(p);assert.equal(r.storageCommitted,false);assert(r.result.includes('提交失败'));assert.equal(e.storage.exportJson(),before);});
 await test('导入保存上一版；显式恢复保留原关系',()=>{const e=setup();e.service.createAsset('原数据');const before=e.service.getState();e.verify.importPrepared(e.verify.prepareCsv(csv));assert.deepEqual(e.storage.recoverBackup(),before);});
 await test('归档、软删资产排除汇总但保留总行数',()=>{const p=setup().verify.prepareCsv(csvFor(oracle.snapshots.delete_asset));assert.equal(p.report.summary.assetCount,2);assert.equal(p.report.summary.visibleAssetCount,1);assert.equal(p.report.summary.totalHoldingQuantity,0);assert.equal(p.report.summary.realizedProfit,0);assert.equal(p.report.counts.sell_record,4);});
-await test('真实wx选文件和UTF-8读文件 API 模拟',async()=>{global.wx={chooseMessageFile:o=>o.success({tempFiles:[{name:'database_data.csv',path:'/tmp/backup.csv'}]}),getFileSystemManager:()=>({readFile:o=>{assert.equal(o.filePath,'/tmp/backup.csv');assert.equal(o.encoding,'utf8');o.success({data:csv});}})};const result=await chooseCsvText();assert.equal(result.text,csv);assert.equal(result.name,'database_data.csv');delete global.wx;});
-await test('选文件取消显示原因和粘贴替代入口',async()=>{global.wx={chooseMessageFile:o=>o.fail({errMsg:'cancel'})};await assert.rejects(chooseCsvText(),/粘贴/);delete global.wx;});
-await test('UTF-8读文件失败不会调用导入',async()=>{global.wx={chooseMessageFile:o=>o.success({tempFiles:[{name:'bad.csv',path:'/tmp/bad.csv'}]}),getFileSystemManager:()=>({readFile:o=>o.fail({errMsg:'read failed'})})};await assert.rejects(chooseCsvText(),/读取失败/);delete global.wx;});
+await test('真实wx选文件和UTF-8读文件 API 模拟',async()=>{global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),chooseMessageFile:o=>o.success({tempFiles:[{name:'database_data.csv',path:'/tmp/backup.csv'}]}),getFileSystemManager:()=>({readFile:o=>{assert.equal(o.filePath,'/tmp/backup.csv');assert.equal(o.encoding,'utf8');o.success({data:csv});}})};const result=await chooseCsvText();assert.equal(result.text,csv);assert.equal(result.name,'database_data.csv');delete global.wx;});
+await test('选文件取消显示原因和粘贴替代入口',async()=>{global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),chooseMessageFile:o=>o.fail({errMsg:'cancel'})};await assert.rejects(chooseCsvText(),/粘贴/);delete global.wx;});
+await test('UTF-8读文件失败不会调用导入',async()=>{global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),chooseMessageFile:o=>o.success({tempFiles:[{name:'bad.csv',path:'/tmp/bad.csv'}]}),getFileSystemManager:()=>({readFile:o=>o.fail({errMsg:'read failed'})})};await assert.rejects(chooseCsvText(),/读取失败/);delete global.wx;});
 await test('验证页粘贴预览/导入/回读/编辑失效',()=>{
  const values=new Map();let config;
- global.wx={getStorageSync:key=>values.get(key)||'',setStorageSync:(key,value)=>values.set(key,value),showModal:o=>o.success({confirm:true})};global.Page=c=>config=c;
+ global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),getStorageSync:key=>values.get(key)||'',setStorageSync:(key,value)=>values.set(key,value),showModal:o=>o.success({confirm:true})};global.Page=c=>config=c;
  const page=path.join(root,'.test-build/pages/verify/index.js');delete require.cache[page];require(page);
  const instance={...config,data:{...config.data},setData(patch){Object.assign(this.data,patch);}};
  instance.onLoad();assert.equal(instance.data.repositoryStatus,'loadState 成功');instance.onCsvInput({detail:{value:csv}});instance.previewCsv();assert.equal(instance.data.canImport,true);assert.equal(values.size,0);instance.importCsv();assert.equal(instance.data.canImport,false);assert.equal(instance.data.assetCount,2);assert.equal(instance.data.summary.totalHoldingQuantity,110);assert(values.has('stock.wechat.phase1.verify'));assert(!values.has('stock.wechat.v1'));

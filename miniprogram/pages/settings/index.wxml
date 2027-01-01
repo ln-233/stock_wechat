@@ -1,0 +1,34 @@
+<view class="settings-page" style="{{fontStyle}}">
+  <flutter-nav title="设置" back="{{true}}" busy="{{saving}}" font-style="{{fontStyle}}" bind:back="back" />
+  <view class="settings-content">
+    <view class="preference-card">
+      <view class="settings-title">字体大小</view>
+      <view class="settings-description">调整应用内文字显示大小</view>
+      <view class="current-level">当前：{{draftLabel}}</view>
+      <slider class="font-slider" min="1" max="5" step="1" value="{{draftLevel}}" show-value="{{false}}" disabled="{{saving}}" activeColor="#4F63F6" backgroundColor="#E9ECF3" block-color="#4F63F6" block-size="24" bindchanging="changeDraft" bindchange="changeDraft" aria-label="字体大小" />
+      <view class="font-labels"><text wx:for="{{levels}}" wx:key="*this" class="font-label {{draftLevel === index + 1 ? 'selected' : ''}}">{{item}}</text></view>
+    </view>
+    <view class="preview-card">
+      <view class="settings-title">字体大小预览</view>
+      <view class="settings-description">示例界面，仅用于预览</view>
+      <view class="mini-preview" style="{{previewStyle}}">
+        <view class="preview-navigation">我的资产</view>
+        <view class="preview-heading"><text class="preview-asset-name">中证红利ETF</text><text class="preview-chip">持仓中</text></view>
+        <view class="preview-body">资产信息示例</view>
+        <view class="preview-panel">
+          <view class="preview-metric"><text class="preview-label">持仓数量</text><text class="preview-value">28400</text></view>
+          <view class="preview-metric"><text class="preview-label">平均成本</text><text class="preview-value">1.562</text></view>
+          <view class="preview-metric"><text class="preview-label">收割价</text><text class="preview-value harvest">1.557</text></view>
+          <view class="preview-metric"><text class="preview-label">播种价</text><text class="preview-value sowing">1.526</text></view>
+        </view>
+        <view class="preview-caption">用于预览辅助文字大小</view>
+        <view class="preview-button">示例按钮</view>
+      </view>
+    </view>
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+    <view class="settings-actions">
+      <button class="restore-button" bindtap="restoreStandard" disabled="{{saving}}">恢复标准</button>
+      <button class="save-button" bindtap="save" disabled="{{saving || draftLevel === savedLevel}}" loading="{{saving}}">保存</button>
+    </view>
+  </view>
+</view>

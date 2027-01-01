@@ -1,0 +1,42 @@
+{
+  "phase": "2A Final Computer Use",
+  "referenceFileCount": 7175,
+  "referenceModified": [],
+  "referenceAdded": [],
+  "referenceRemoved": [],
+  "agentReferenceWrites": 0,
+  "gitStatusUnchanged": true,
+  "coreModified": [],
+  "protectedModified": [],
+  "projectChanged": [
+    "docs/visual/wechat-actual/round-02/README.md",
+    "miniprogram/components/asset-card/index.wxml",
+    "miniprogram/components/asset-card/index.wxss",
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "miniprogram/components/flutter-drawer/index.wxss",
+    "miniprogram/pages/verify/index.wxml"
+  ],
+  "projectAdded": [
+    "docs/phase2a-final-cu-baseline.json",
+    "docs/phase2a-final-cu-safety-audit.json",
+    "docs/visual/phase2a-final-cu-acceptance.log",
+    "docs/visual/phase2a-final-cu-business.log",
+    "docs/visual/phase2a-final-cu-console.txt",
+    "docs/visual/phase2a-final-cu-csv-import.log",
+    "docs/visual/phase2a-final-cu-report.md",
+    "docs/visual/phase2a-final-cu-strict.log",
+    "docs/visual/phase2a-final-cu-ui.log",
+    "docs/visual/wechat-actual/round-02/01_wechat_home.png",
+    "docs/visual/wechat-actual/round-02/01_wechat_home_devtools.png",
+    "docs/visual/wechat-actual/round-02/05b_wechat_drawer_bottom.png",
+    "docs/visual/wechat-actual/round-02/05b_wechat_drawer_bottom_devtools.png",
+    "docs/visual/wechat-actual/round-02/05_wechat_drawer.png",
+    "docs/visual/wechat-actual/round-02/05_wechat_drawer_devtools.png",
+    "docs/visual/wechat-actual/round-02/06c_wechat_add_asset_input_focus.png",
+    "docs/visual/wechat-actual/round-02/06c_wechat_add_asset_input_focus_devtools.png",
+    "docs/visual/wechat-actual/round-02/06_wechat_add_asset.png",
+    "docs/visual/wechat-actual/round-02/06_wechat_add_asset_devtools.png",
+    "tools/phase2a-final-cu-audit.cjs"
+  ],
+  "note": "Only UI, adapter, native components, icon resources, tests and documentation may change. Codex-created Git refs are reported separately if present."
+}

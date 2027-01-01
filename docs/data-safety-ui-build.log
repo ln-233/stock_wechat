@@ -1,0 +1,5 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+

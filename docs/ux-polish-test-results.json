@@ -1,0 +1,128 @@
+{
+  "suite": "UX Polish Addendum",
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Original 13 WXSS / 82 rules preserved; approved new Settings/Data Safety styles isolated",
+      "status": "PASS"
+    },
+    {
+      "name": "Ten semantic typography levels have active tokens; no raw font size/weight/line-height outside tokens",
+      "status": "PASS"
+    },
+    {
+      "name": "System font fallback unchanged; no font files/downloads; no new numeric feature usage",
+      "status": "PASS"
+    },
+    {
+      "name": "Drawer stays mounted, opens by class and closes by transform/opacity with delayed visibility",
+      "status": "PASS"
+    },
+    {
+      "name": "Drawer open/close property controls presentation with no timer or Storage write",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask close emits once; repeated close is ignored until prop acknowledgement",
+      "status": "PASS"
+    },
+    {
+      "name": "Menu emits once during animation and preserves action payload/native scroll-view",
+      "status": "PASS"
+    },
+    {
+      "name": "Rapid reopening follows latest open prop; late repeated clicks do not corrupt state",
+      "status": "PASS"
+    },
+    {
+      "name": "Home repeated hamburger/mask requests do not issue duplicate setData or writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Drawer exact approved motions allowed; unrelated offsets still rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Threshold is exactly one shared 150ms UI constant",
+      "status": "PASS"
+    },
+    {
+      "name": "<150ms completion never shows Loading; no artificial minimum duration",
+      "status": "PASS"
+    },
+    {
+      "name": "Pending first load shows existing loading state only at 150ms, then direct content",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing data refresh remains visible even beyond threshold",
+      "status": "PASS"
+    },
+    {
+      "name": "Initial failure shows error, not fake empty; retry completes normally",
+      "status": "PASS"
+    },
+    {
+      "name": "Refresh failure preserves last valid data with visible error",
+      "status": "PASS"
+    },
+    {
+      "name": "New request invalidates stale completion and owns exactly one timer",
+      "status": "PASS"
+    },
+    {
+      "name": "Unload cancels timers and ignores late completion; cannot restart disposed instance",
+      "status": "PASS"
+    },
+    {
+      "name": "home: initial shell then synchronous local content without loading flash/write",
+      "status": "PASS"
+    },
+    {
+      "name": "asset-detail: initial shell then synchronous local content without loading flash/write",
+      "status": "PASS"
+    },
+    {
+      "name": "sell-history: initial shell then synchronous local content without loading flash/write",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets: initial shell then synchronous local content without loading flash/write",
+      "status": "PASS"
+    },
+    {
+      "name": "verify: initial shell then synchronous local content without loading flash/write",
+      "status": "PASS"
+    },
+    {
+      "name": "Home onShow/pull down keep content ready and never toggle Loading",
+      "status": "PASS"
+    },
+    {
+      "name": "Page initial read failure never exposes seeded Home empty VM; retry recovers",
+      "status": "PASS"
+    },
+    {
+      "name": "Page refresh failure retains last valid Home view",
+      "status": "PASS"
+    },
+    {
+      "name": "All reading pages stop UI reads/timers after unload",
+      "status": "PASS"
+    },
+    {
+      "name": "Add has no content loader; operation button busy/duplicate guards and native navigation preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Static WXML/resource/events validation passes after readiness guards and mounted Drawer",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen services/Domain/Repository/Storage/CSV/VM and approved images byte unchanged",
+      "status": "PASS"
+    }
+  ]
+}

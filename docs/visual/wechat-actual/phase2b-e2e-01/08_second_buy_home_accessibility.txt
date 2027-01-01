@@ -1,0 +1,10 @@
+Window: "stock-wechat-phase1", App: 微信开发者工具.exe.
+	0 窗格 stock-wechat-phase1 Secondary Actions: Raise
+		1 窗格 (disabled)
+		2 窗格
+			3 窗格
+				4 窗格
+					5 窗格
+						6 窗格
+							7 窗格
+							8 窗格

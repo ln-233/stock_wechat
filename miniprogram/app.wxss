@@ -1,12 +1,12 @@
 @import "./styles/tokens.wxss";
-page{background:var(--color-page);color:var(--color-text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:28rpx}
-.screen{padding:var(--space-page);box-sizing:border-box}.title{font-size:40rpx;font-weight:600;word-break:break-all}.subtitle{font-size:34rpx;font-weight:600;margin-bottom:24rpx}.muted{color:var(--color-muted);line-height:1.55}.number{font-variant-numeric:tabular-nums}
+page{background:var(--color-page);color:var(--color-text);font-family:var(--type-family-system);font-size:var(--type-body)}
+.screen{padding:var(--space-page);box-sizing:border-box}.title{font-size:var(--type-empty-title);font-weight:var(--type-weight-semibold);word-break:break-all}.subtitle{font-size:var(--type-home-card-title);font-weight:var(--type-weight-semibold);margin-bottom:24rpx}.muted{color:var(--color-muted);line-height:var(--type-line-paragraph)}.number{font-variant-numeric:tabular-nums}
 .panel{background:#fff;border:1rpx solid var(--color-border);border-radius:var(--radius-card);padding:32rpx;margin-bottom:var(--space-card-gap);box-shadow:var(--shadow-card)}
 .empty{text-align:center;padding:64rpx 32rpx}.empty button{margin-top:28rpx}
-button{box-sizing:border-box;font-size:28rpx;border-radius:var(--radius-button);min-height:96rpx;line-height:96rpx}
+button{box-sizing:border-box;font-size:var(--type-button);border-radius:var(--radius-button);min-height:96rpx;line-height:var(--type-line-button-default)}
 button::after{border-color:var(--color-border);border-radius:var(--radius-button)}
 .primary{background:var(--color-primary);color:#fff}.primary::after{border:0}
 .text-button{background:transparent;color:var(--color-primary)}.text-button::after{border:0}
-.error{color:var(--color-danger);font-size:26rpx;word-break:break-all;line-height:1.6;margin-top:16rpx}
+.error{color:var(--color-danger);font-size:var(--type-error);word-break:break-all;line-height:var(--type-line-error);margin-top:16rpx}
 .button-row{display:flex;gap:20rpx;margin-top:28rpx}.button-row button{flex:1;margin:0}
-.name-input{border:1rpx solid var(--color-border);border-radius:var(--radius-input);padding:24rpx;font-size:30rpx;height:56rpx;margin-top:20rpx;background:var(--color-input)}
+.name-input{border:1rpx solid var(--color-border);border-radius:var(--radius-input);padding:24rpx;font-size:var(--type-primary-value);height:56rpx;margin-top:20rpx;background:var(--color-input)}

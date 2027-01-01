@@ -1,0 +1,412 @@
+{
+  "suite": "Phase 2D-A CSV Export & Safe Backup UX",
+  "total": 101,
+  "passed": 101,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Pure serializer never reads Storage or mutates source",
+      "status": "PASS"
+    },
+    {
+      "name": "All four sections use deterministic WeChat order",
+      "status": "PASS"
+    },
+    {
+      "name": "All 33 headers and original column order exist",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty state preserves four headers and can parse back",
+      "status": "PASS"
+    },
+    {
+      "name": "Rows are ID ASC without sorting input arrays in place",
+      "status": "PASS"
+    },
+    {
+      "name": "Archived assets and IDs are included",
+      "status": "PASS"
+    },
+    {
+      "name": "Soft-deleted rows in all four tables are included",
+      "status": "PASS"
+    },
+    {
+      "name": "Chinese and comma fields round-trip unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Quotes are escaped by doubling, no backslash escaping",
+      "status": "PASS"
+    },
+    {
+      "name": "LF in names and CRLF in timestamps round-trip",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty strings and leading/trailing whitespace are preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Raw precision is retained for price and parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "Negative cost/price source value is exported without recalculation",
+      "status": "PASS"
+    },
+    {
+      "name": "Metadata, preferences and filter flags are excluded",
+      "status": "PASS"
+    },
+    {
+      "name": "UTF-8 has no BOM; record CRLF and marker LF match Flutter writer structure",
+      "status": "PASS"
+    },
+    {
+      "name": "Maximum valid safe ID leaves room for nextIds",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid state is rejected before serialization",
+      "status": "PASS"
+    },
+    {
+      "name": "Export → existing parser matches every field of every row in all 33 columns",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared and reopened histories retain original relationships",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate names retain independent overview IDs, never merge",
+      "status": "PASS"
+    },
+    {
+      "name": "Semantic comparator rejects changed values even with equal counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Semantic comparator rejects changed flags and timestamps",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy fixture remains accepted and reparses after export",
+      "status": "PASS"
+    },
+    {
+      "name": "Deterministic repeated export of reparsed candidate is identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Export into isolated existing Formal Import pipeline preserves all business values",
+      "status": "PASS"
+    },
+    {
+      "name": "Generation writes USER_DATA_PATH-owned UTF-8 file and validates readback, zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview reads current summary without file or business writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Unavailable official outlet blocks file generation before writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Serialization failure causes zero file/business writes",
+      "status": "PASS"
+    },
+    {
+      "name": "mkdir file failure has diagnostic stage and zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "list file failure has diagnostic stage and zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "write file failure has diagnostic stage and zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "read file failure has diagnostic stage and zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "corrupt file failure has diagnostic stage and zero business/preference writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Generated artifact reservation uses only memory after file validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Native outlet cancellation is neutral; existing artifact can be sent again",
+      "status": "PASS"
+    },
+    {
+      "name": "Share failure preserves actual native errMsg and all business/preference bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Generated artifact reservation never re-reads files or business state on TAP",
+      "status": "PASS"
+    },
+    {
+      "name": "Foreign/forged artifacts cannot reserve a generated-file send",
+      "status": "PASS"
+    },
+    {
+      "name": "Retention stays at three owned files and protects unrelated files",
+      "status": "PASS"
+    },
+    {
+      "name": "Same-second generation never overwrites a prior export",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleanup failure aborts without growing owned exports",
+      "status": "PASS"
+    },
+    {
+      "name": "Busy guard rejects concurrent generation and allows later retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Recreated pages/exporters cannot race writes or retention in the same directory",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous missing returns MISSING without repair writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid previous uses frozen checksum/schema/relationship validation and raw counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrupt previous checksum is INVALID, never repaired",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed/non-string previous is INVALID",
+      "status": "PASS"
+    },
+    {
+      "name": "Future schema previous is INVALID despite valid checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "Orphan relationship previous is INVALID despite valid checksum",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous read failure is UNAVAILABLE and causes no rollback/commit attempt",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid previous is readable even when current is corrupt, current bytes stay unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Preflight counts dr across all four tables, archived assets and duplicate groups",
+      "status": "PASS"
+    },
+    {
+      "name": "Preflight without duplicate names has no duplicate warning",
+      "status": "PASS"
+    },
+    {
+      "name": "Formal preview plus supplemental preflight leaves current, previous and preferences byte identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid preflight rejects without current write",
+      "status": "PASS"
+    },
+    {
+      "name": "Data Safety page initializes saved font without preference/business write",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous preview expand/collapse is read-only; no Restore method or Modal",
+      "status": "PASS"
+    },
+    {
+      "name": "Page result stays FILE GENERATED until native outlet success",
+      "status": "PASS"
+    },
+    {
+      "name": "Page native outlet cancel is not an error and retry remains usable",
+      "status": "PASS"
+    },
+    {
+      "name": "Page outlet error never claims external backup ready",
+      "status": "PASS"
+    },
+    {
+      "name": "Unload during export ignores late setData and never auto-shares",
+      "status": "PASS"
+    },
+    {
+      "name": "Home native CSV picker cancellation is neutral with zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Home preflight is displayed before confirmation with original four counts/names/warnings",
+      "status": "PASS"
+    },
+    {
+      "name": "Home preflight Cancel discards candidate and writes nothing",
+      "status": "PASS"
+    },
+    {
+      "name": "Home final native confirmation Cancel leaves all formal/UI bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Only existing user final confirmation invokes original Formal Import commit",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/Preview/Preflight preserve font preference level 1",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/Preview/Preflight preserve font preference level 3",
+      "status": "PASS"
+    },
+    {
+      "name": "Export/Preview/Preflight preserve font preference level 5",
+      "status": "PASS"
+    },
+    {
+      "name": "Drawer safety/export routes use the existing close/unfreeze owner and no writes",
+      "status": "PASS"
+    },
+    {
+      "name": "No Recovery button, new Snapshot commit, UI preference write, Cloud or live WXS",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen/core/previous evidence and all non-authorized existing production remain hash locked",
+      "status": "PASS"
+    },
+    {
+      "name": "New page resources and event bindings pass static validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Package only adds phase2d-a suite, with zero new dependency",
+      "status": "PASS"
+    },
+    {
+      "name": "Gesture Stage 1 has IDLE/GENERATING/FILE_GENERATED and never opens native share",
+      "status": "PASS"
+    },
+    {
+      "name": "FILE_GENERATED exposes a native bindtap send button with generated filename and summary",
+      "status": "PASS"
+    },
+    {
+      "name": "Native send receives the Stage-1 validated path/name before returning from TAP",
+      "status": "PASS"
+    },
+    {
+      "name": "Send TAP performs zero file/Storage/Repository reads and no revalidation",
+      "status": "PASS"
+    },
+    {
+      "name": "Send handler is synchronous with no await/async/file/read/validate preparation",
+      "status": "PASS"
+    },
+    {
+      "name": "Native share call is not inside Promise/then/timer/nextTick/function wrappers",
+      "status": "PASS"
+    },
+    {
+      "name": "Native success alone sets EXTERNAL_BACKUP_READY and repeat-send retains the artifact",
+      "status": "PASS"
+    },
+    {
+      "name": "Native cancel records SHARE_CANCELLED and returns to FILE_GENERATED without red error",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancel retry uses the same path without regenerating or rereading CSV",
+      "status": "PASS"
+    },
+    {
+      "name": "Real fail/throw records SHARE_FAILED and preserves file/summary for direct retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Every native share outcome has zero business/previous/revision writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Share success/cancel/error preserve separate saved font preference",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated tap during SHARING is ignored until callback, then can retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Native send reservation prevents concurrent export cleanup and releases on cancel",
+      "status": "PASS"
+    },
+    {
+      "name": "Unload during native send ignores late callbacks and releases only once",
+      "status": "PASS"
+    },
+    {
+      "name": "Generated summary remains the file summary after onShow reads changed current data",
+      "status": "PASS"
+    },
+    {
+      "name": "Live native fail \"shareFileMessage:fail cancel\" is neutral and preserves retry/lock/bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Live native fail \"shareFileMessage:fail canceled\" is neutral and preserves retry/lock/bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Live native fail \"shareFileMessage:fail cancelled\" is neutral and preserves retry/lock/bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Live native fail \"  SHAREFILEMESSAGE:FAIL CANCELED  \" is neutral and preserves retry/lock/bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Live genuine fail \"shareFileMessage:fail permission denied\" remains diagnostic SHARE_FAILED",
+      "status": "PASS"
+    },
+    {
+      "name": "Live genuine fail \"shareFileMessage:fail cannot cancel due to permission error\" remains diagnostic SHARE_FAILED",
+      "status": "PASS"
+    },
+    {
+      "name": "Live genuine fail \"chooseMessageFile:fail canceled\" remains diagnostic SHARE_FAILED",
+      "status": "PASS"
+    },
+    {
+      "name": "Live genuine fail \"shareFileMessage:fail canceled by administrator\" remains diagnostic SHARE_FAILED",
+      "status": "PASS"
+    },
+    {
+      "name": "Share-only classifier safely rejects absent/malformed errMsg without throwing",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual Page fail callback calls the share-only pure classifier, not chooser logic",
+      "status": "PASS"
+    }
+  ]
+}

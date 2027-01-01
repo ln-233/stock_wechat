@@ -1,0 +1,30 @@
+Window: "项目列表", App: 微信开发者工具.exe.
+	0 窗格 项目列表 Secondary Actions: Raise
+		11 文档 Value: file:///G:/project/%E5%BE%AE%E4%BF%A1web%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7/resources/app.asar/html/electron-entrance.html?devid=entrance&proxyPort=42048&userDataPath=C%3A%255CUsers%255Cadmin%255CAppData%255CLocal%255C%25E5%25BE%25AE%25E4%25BF%25A1%25E5%25BC%2580%25E5%258F%2591%25E8%2580%2585%25E5%25B7%25A5%25E5%2585%25B7%255CUser%2520Data%255Cf520ab8450e1f2c926d3b5286a669967&appVersion=2.02.2608080&appVersionType=0 ID: 535024
+			12 链接
+			13 链接
+			14 文本 小程序
+			15 文本 小游戏
+			16 文本 多端应用
+			17 文本 代码片段
+			18 文本 公众号网页
+			19 文本 其他
+			27 图像 林钊扬
+			20 文本 小程序
+			21 文本 编辑、调试小程序
+			22 编辑 (settable, string) 搜索
+			23 链接 导入
+			24 链接 管理
+			26 文本 G:\Project\stock_wechat
+		2 窗格 (disabled)
+		3 窗格
+			4 窗格
+				5 窗格
+					6 窗格
+						7 窗格
+							8 窗格
+							9 窗格
+
+Document text: ```
+小程序 小游戏 多端应用 代码片段  公众号网页  其他   小程序编辑、调试小程序     导入  管理         stock-wechat-phase1 G:\Project\stock_wechat
+```

@@ -1,0 +1,11 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:csv-import
+> npm run build:test && node tests/csv-import-bugfix.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"bugfix":18,"passed":18,"failed":0}

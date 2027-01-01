@@ -1,0 +1,662 @@
+{
+  "capturedAt": "2026-10-03T14:24:21.606Z",
+  "configs": {
+    "project.config.json": {
+      "description": "个人离线资产记录工具 Phase 1",
+      "miniprogramRoot": "miniprogram/",
+      "compileType": "miniprogram",
+      "appid": "wx97ea4f727c0f951e",
+      "projectname": "stock-wechat-phase1",
+      "setting": {
+        "es6": true,
+        "enhance": true,
+        "minified": false,
+        "useCompilerPlugins": [
+          "typescript"
+        ],
+        "urlCheck": true,
+        "postcss": false,
+        "compileWorklet": false,
+        "uglifyFileName": false,
+        "uploadWithSourceMap": true,
+        "packNpmManually": false,
+        "packNpmRelationList": [],
+        "minifyWXSS": true,
+        "minifyWXML": true,
+        "localPlugins": false,
+        "disableUseStrict": false,
+        "condition": false,
+        "babelSetting": {
+          "ignore": [],
+          "disablePlugins": [],
+          "outputPath": ""
+        }
+      },
+      "packOptions": {
+        "ignore": [],
+        "include": []
+      },
+      "condition": {
+        "miniprogram": {
+          "list": [
+            {
+              "scene": null,
+              "launchMode": "default",
+              "pathName": "pages/home/index",
+              "name": "Phase2B只读验收",
+              "query": "inspect=1"
+            }
+          ]
+        }
+      },
+      "simulatorPluginLibVersion": {},
+      "editorSetting": {}
+    },
+    "project.private.config.json": {
+      "projectname": "stock-wechat-phase1",
+      "setting": {
+        "compileHotReLoad": true,
+        "urlCheck": true,
+        "coverView": false,
+        "lazyloadPlaceholderEnable": false,
+        "skylineRenderEnable": false,
+        "preloadBackgroundData": false,
+        "autoAudits": false,
+        "useApiHook": true,
+        "showShadowRootInWxmlPanel": false,
+        "useStaticServer": false,
+        "useLanDebug": false,
+        "showES6CompileOption": false,
+        "checkInvalidKey": true,
+        "ignoreDevUnusedFiles": true,
+        "bigPackageSizeSupport": false
+      },
+      "libVersion": "3.17.3",
+      "condition": {
+        "miniprogram": {
+          "list": [
+            {
+              "name": "Phase2B只读验收",
+              "pathName": "pages/home/index",
+              "query": "inspect=1",
+              "scene": null,
+              "launchMode": "default"
+            }
+          ]
+        }
+      }
+    },
+    "miniprogram/app.json": {
+      "pages": [
+        "pages/home/index",
+        "pages/add-asset/index",
+        "pages/asset-detail/index",
+        "pages/verify/index",
+        "pages/sell-history/index",
+        "pages/cleared-assets/index"
+      ],
+      "window": {
+        "navigationBarTitleText": "我的资产",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F6F7FB",
+        "backgroundTextStyle": "dark"
+      },
+      "sitemapLocation": "sitemap.json"
+    }
+  },
+  "files": [
+    {
+      "path": "project.config.json",
+      "hash": "38dac011b2bb408037d57236b5dc6429c1960bad169b014661cc420d1ff9edec"
+    },
+    {
+      "path": "project.private.config.json",
+      "hash": "60a4e1d43bccc3e75a5edf5ca400468df10a0cb82e860611691a8203c00fa5e9"
+    },
+    {
+      "path": "miniprogram/app.json",
+      "hash": "10e506879068410cdeda2b7f10844045df2d218840e7f42f9363bd5e09d7b44a"
+    },
+    {
+      "path": "miniprogram/app.ts",
+      "hash": "1ab645c73bcea61604f9cc4805a752ab9ba8fb66813d8c57cad34328c0ce4109"
+    },
+    {
+      "path": "miniprogram/app.wxss",
+      "hash": "ae120c3f35b0763e9503b7b104373e45243a53783901babc4d1eeeddbac85683"
+    },
+    {
+      "path": "miniprogram/assets/icons/archive-primary.svg",
+      "hash": "b2e6121a51309e11510966ebc3fb3b4e173080b22bbd2c5eae6ab8039fcabf83"
+    },
+    {
+      "path": "miniprogram/assets/icons/archive.svg",
+      "hash": "22ddcdae133e0a0955fbf924d6dfa52822a6f58aefe1c5abf44db5406345c7d1"
+    },
+    {
+      "path": "miniprogram/assets/icons/auto-graph-white.svg",
+      "hash": "6605b125571c75c7736204a6e92bb7e13c1a1135f6828ad12153fdae1914bff4"
+    },
+    {
+      "path": "miniprogram/assets/icons/back.svg",
+      "hash": "7d15a3fbab668b216a1dc0abf2b1f6e4d9091ed11874fc7074b3df2fb63d2d70"
+    },
+    {
+      "path": "miniprogram/assets/icons/calendar.svg",
+      "hash": "931aa713e95abd0fc5713f7d2e42c560c5d6212779345c1d8f113e4929334c86"
+    },
+    {
+      "path": "miniprogram/assets/icons/export.svg",
+      "hash": "50b634474009bdd2e98dc5187719c542f34faa5aa9bd902caa5ab0b3be57f3c3"
+    },
+    {
+      "path": "miniprogram/assets/icons/history-danger.svg",
+      "hash": "5a86e86e7264cb39b9a4e28d0e2fb0c78ef0df419c8b09810c7c8481924e6550"
+    },
+    {
+      "path": "miniprogram/assets/icons/import.svg",
+      "hash": "20f22f325d20474a7de837d41353c04f1a23f5eb3a871d639a10ff03f93da0d6"
+    },
+    {
+      "path": "miniprogram/assets/icons/info.svg",
+      "hash": "761e131eb88a3c1c980d902cfbe6fbe1b5e8be50797aaa89b7f92640d2a9d05e"
+    },
+    {
+      "path": "miniprogram/assets/icons/layers.svg",
+      "hash": "210b9226d56cc6eadcbf264192d8bcb9b2038deb457cfcbf23ee5904c91b6ff2"
+    },
+    {
+      "path": "miniprogram/assets/icons/menu.svg",
+      "hash": "d26c4986299e6092905dcfa70d2a5d193a0ec0c1f92e60349475dbe1b939f320"
+    },
+    {
+      "path": "miniprogram/assets/icons/more.svg",
+      "hash": "4da81f0185f1ecc450f9ac17f384ca007df2e99d5daa6e23cab7c5c8251e5b58"
+    },
+    {
+      "path": "miniprogram/assets/icons/plus.svg",
+      "hash": "f72e98636caa46da94531d61781255d27d894fb7238cd5a4204490db2466926d"
+    },
+    {
+      "path": "miniprogram/assets/icons/refresh.svg",
+      "hash": "9b67a7059203daba4aab4612ce35098be997160feb263e2d115b0e9cd842100d"
+    },
+    {
+      "path": "miniprogram/assets/icons/search.svg",
+      "hash": "3b5c33f79df94266c1a5e2033dc60144f6abb226fb7b92bb01e6142622a60f47"
+    },
+    {
+      "path": "miniprogram/assets/icons/settings.svg",
+      "hash": "e01238231355df453fbfc9b0e4eea748b6e99a28f5aac8157d026f82a6890886"
+    },
+    {
+      "path": "miniprogram/assets/icons/star-outline.svg",
+      "hash": "b0fab625df2266fba39311a54930a9c7e721958af065e369f40606e843dd96dc"
+    },
+    {
+      "path": "miniprogram/assets/icons/star.svg",
+      "hash": "1d557e5bf22247d93a8fcc5f94c0dd44dab8648e33919b83a0f6f1b0a9b1532f"
+    },
+    {
+      "path": "miniprogram/assets/icons/trend-primary.svg",
+      "hash": "686e4ada911e7b1d016c3990cc8557ebf446e65ba146633db8844bea38da1b42"
+    },
+    {
+      "path": "miniprogram/assets/icons/trend-white.svg",
+      "hash": "9b0883f71e00e2dbbabeaec1cb61d86965c3386bed57dfb9e22367cc86c5e682"
+    },
+    {
+      "path": "miniprogram/assets/icons/undo-danger.svg",
+      "hash": "cb3b57e188165aa833c29f3712d276ee3f2aa6bc8b7eebabcb29a2d22074e3e6"
+    },
+    {
+      "path": "miniprogram/assets/icons/update.svg",
+      "hash": "c989b2fc942ba4897ffdd5056a1c7331ea8ee164aa646963c6ba0613e17867cc"
+    },
+    {
+      "path": "miniprogram/assets/icons/wallet.svg",
+      "hash": "0a6161c04884e0c9532f97594120d60f6fb38c6839def82d49ad73cd320dc311"
+    },
+    {
+      "path": "miniprogram/assets/icons/warning.svg",
+      "hash": "2e80859f53e4185612a6daf1de28da7ed68c54ea878d4bbd394afe120b288823"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/add--primary.png",
+      "hash": "1d2ddbb8f0e73e087b70cdee9d1d70161f4a7059aa174ba6f90e4c0295f37dbc"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/add--white.png",
+      "hash": "fa78f12ab728bb5c17ca69d6d35ffb6fc320e802822217ca0c740f8741005897"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/arrow-left--text.png",
+      "hash": "31ea5eea08478a878e41275b9617e7763a0a5ef32ef833083714eb720ac148d0"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/calendar--muted.png",
+      "hash": "6433b2c1f7251f1fe162e3d90002da9a6da5f052f200ce8a75bd3280e8b96ada"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/check--success.png",
+      "hash": "e0edf6fe33ef7cd3bd41424e36e7cdd18a24378a47fd5aab63df2df43c7b684f"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/chevron-right--muted.png",
+      "hash": "236bb9c6b3bf16325bcfa5dd7022114bd127162fb04bf13953e0688500ec688c"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/chevron-right--text.png",
+      "hash": "2d11e62842bb2acf443bdfcb7bce0cd1a7184fc628640187cff4f272d131370d"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/close--muted.png",
+      "hash": "a06107ef1d321ed9a236bd496786afd2fe07d8b4878e0f75670af2caa725a692"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/delete--danger.png",
+      "hash": "081dea8ec368cced932c7d17f96aebfb16d7b38c204282a936d28aaf51ecb22f"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/download--primary.png",
+      "hash": "badca533b6d862f6dcb843e69c741d0299d848745b19fbb7e3e32c8414042d59"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/edit--text.png",
+      "hash": "3567b9d739bddc9c4550e543d899ed6a8cf62d8349bf69b7b9beac88714171fe"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/ellipsis--text.png",
+      "hash": "5e0eccd5cc0c1b7ccf03c8e08a7ef21bc4a6eb77d55fddbd2ea40c395323891e"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/error-circle--danger.png",
+      "hash": "b76b6ea01b87f55355b212085b10eeecb7fc404641cd87f0e905a3ffda9a8915"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/error-triangle--danger.png",
+      "hash": "2d5825f0f85c9fbc490d57e3422ba8d0f81a890206d01c6d45c2b383d6c8801d"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/file--primary.png",
+      "hash": "81e81971c3c2d3af04655fd40d485c689ab78dede2d722c1d49cf25f323542f2"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/filter--muted.png",
+      "hash": "94729cb37608f9764087b6ecb5cb4bae021de395ab7f145e08df90837be173e5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder--primary.png",
+      "hash": "26ba9f65d1f81af43c658b3e22e6007fd3ff895993f4e02e4ef2868d8671ecc5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder-export--primary.png",
+      "hash": "a993779a5b5e7f7113b91a6706de7c05338783677ea80ee4bffb4cbb43e2fdf7"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder-import--primary.png",
+      "hash": "356e5df6c8c764abba42e2841f4cc65862a5c4b257b0278ad50e105f27eb9ba8"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--danger.png",
+      "hash": "7f54da770a23a259e92cead3b0cc2902861af769adfe087293f9eefea785f5c1"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--primary.png",
+      "hash": "0aff610467bd23caf9e4befbbc4c94d7a2b16ec8ed3518a5d07d336b0ce089bd"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--white.png",
+      "hash": "67c25cc521df9f6ab5e46690b59e61f58501208f2a400d9715aa75445f3660ff"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/info-circle-filled--primary.png",
+      "hash": "30e401cc6ec1baf788db3c4e499c217255d8308b8d929ff6d99593289384cf02"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/LICENSE.txt",
+      "hash": "b3dbcb89dcf4a11abf1b70d043795a3da0c458af16fefd2ff315d9ff5875312f"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/refresh--primary.png",
+      "hash": "1ca44476f192bbf188c5c036ec5d74d93ce617fa1e2a9b292b4250c4ea22aae2"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/refresh--text.png",
+      "hash": "74d70495d4838e5aa4bd2e8c0ef6fb3dc5f619186afc01acbe1aaf5a47b2cd54"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/rollback--danger.png",
+      "hash": "7b994a09ad9c2ceb9bdeca6c13fa8e6ae3f60924eba8e35abcbbd16882e5ccef"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/search--muted.png",
+      "hash": "b1ece994a00dfd46d3c6d96a087a87e8c51b45b0b77ff04f33353c57335a54e8"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/setting--primary.png",
+      "hash": "5b0b37fe21d6935f5c5b8965a7b93b14ff8abedfe13bc62b337df8e0c325f93b"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/star--text.png",
+      "hash": "7a58459fcb1e361cdecb4da686fbd5fb9aed0a85474be85bf0922b7d7ef54de5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/star-filled--primary.png",
+      "hash": "499bf3645c40f64a957c152156f8f8b39c4648a32a6c42a9e6baffff13b3fe6f"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/time--muted.png",
+      "hash": "64a3c9dc41d57bb28eca08f431bcb11753b05f9ad53bcce3dc03189958f0eecb"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/upload--primary.png",
+      "hash": "31d4e8164b9ebaa096880e2ad2af0c308ac65b8c8b69c7e77744340342fa73c3"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/view-list--text.png",
+      "hash": "01e3af9c7a03b97feefbeec07123957caf175baf2a33c1185a27738782a10afb"
+    },
+    {
+      "path": "miniprogram/components/app-icon/config.ts",
+      "hash": "71c4a71e56c8313f0f0e8c5a578a2008e9312abd9a4b6bc0c0aae2b10f736a05"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.json",
+      "hash": "6bcc2e9e536384851fcfbdd823aee8ae4331243636adc4a656a64a44d9cf9318"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.ts",
+      "hash": "f60ced01087bccb26e0e0f96e8a18fe26a3293c47eae65a7b0523a7dd2007882"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.wxml",
+      "hash": "3d5f83beaf30d2496d032612f996a55ef24a64614d0ab79052d8db5fe6a7a159"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.wxss",
+      "hash": "3682df97c888af3750643233c32055ebc11eae331c439d5358d0ee62c6a52ae5"
+    },
+    {
+      "path": "miniprogram/components/app-icon/resolve.ts",
+      "hash": "63789ce50d6527420e056a62c07e8fc464388303336800418ff8128cd3840f7b"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.json",
+      "hash": "a91ea8acdeb9f57f64b3421baa61638b4b1f1918e5638801479b45f6fd16c25a"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.ts",
+      "hash": "371cbe57e42617ca407cc465931ef744e3462932858137132172d62f63834a7d"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.wxml",
+      "hash": "6f32da67bae51a150cf5ea3a4f95854deec0a5634414767bc4881ff4fc3c29ce"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.wxss",
+      "hash": "3336d6693ab8147bb018afff165cfd5e278151215698126752292a5b8ed50d6e"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.json",
+      "hash": "a91ea8acdeb9f57f64b3421baa61638b4b1f1918e5638801479b45f6fd16c25a"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.ts",
+      "hash": "9bc33f6dd90629daf2f526ca4c84b35f02b0c4bcc06d668cc61adf898b7725b2"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.wxml",
+      "hash": "f06bff3d79b33ac3c60e362eaa2c0e8bbedcdd3ebba67be46615e6b155a70c0e"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.wxss",
+      "hash": "de532754d3a75933ce4977acde34499508c879a6d3a421947e35661f1f4289f5"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.json",
+      "hash": "a91ea8acdeb9f57f64b3421baa61638b4b1f1918e5638801479b45f6fd16c25a"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.ts",
+      "hash": "b1234a44622dc185a52c7c7df876ec7ff020351144292840bf41120f1ac700dc"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.wxml",
+      "hash": "1351e22deeee16705cc6e1baedfa70f2ae189d782e3dcd0f945a1e9227c31108"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.wxss",
+      "hash": "498c4416d76193dba001b2366672102887f58d384b7149ae4d754bc2754c6613"
+    },
+    {
+      "path": "miniprogram/domain/operations.ts",
+      "hash": "a820c976cc3b70692afe9501e33d1896010d9c1b2a164490edab1c42634ad9c0"
+    },
+    {
+      "path": "miniprogram/domain/prices.ts",
+      "hash": "90ec5109f3ab9af352046b4cafbdcb9b6bc13d9c62ed079ca7f866f324a9e8c4"
+    },
+    {
+      "path": "miniprogram/domain/queries.ts",
+      "hash": "b754a7d0cd34eac8fe5308c77c5277d5a1d4f185e45873144e78a448d3049c13"
+    },
+    {
+      "path": "miniprogram/domain/regression.ts",
+      "hash": "f4f722e189809466e1b95402ccafcde47c91b5710682a642f5628bb320ce6524"
+    },
+    {
+      "path": "miniprogram/formatters/display.ts",
+      "hash": "1796d53814f1572738f3bf8680aadbfa1a28c56d07915de60a8103243b697723"
+    },
+    {
+      "path": "miniprogram/models/state.ts",
+      "hash": "bedf5bc1fc7a74fe14695e3eb175aa4b0ec0304c5ce61d23659b9b445da74ac1"
+    },
+    {
+      "path": "miniprogram/models/validate.ts",
+      "hash": "0e8120d86cfd9788a444c1d131a8fcc38d23271feadfdc44a2f704620bafba2b"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.json",
+      "hash": "a7d3f57216b38e88c97310afdd699873c7579c1e06110b6ffbb76f096851da8e"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.ts",
+      "hash": "3f15990783433cfc422fd16dd64707bd3db0b9082886e1c2b6b7e6979ad5e9a6"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.wxml",
+      "hash": "466e3a7ca14ac7a46566f6d50c471b5650abedc93335a3d5f432c45bad82165e"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.wxss",
+      "hash": "e39e7775577ea0c7a6546130a3db3826204382f69bc73b4d6c3f2c43b13f2cf1"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.json",
+      "hash": "4ae5c7cea52820dfe4b99a704269a6bb617d978e6ed6218649acc2651e04c194"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.ts",
+      "hash": "8af1db902d7877196fc68f62a0f09fe05c2aed0846cf8e859518ba77699b17a3"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.wxml",
+      "hash": "b3583607bd0a936919879e9e74ec01c54f46e6ce03eb9cfb75a3def32ad53df6"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.wxss",
+      "hash": "b8d22cbe25e799557fc55639512018b03df0d760b0979f0eca263980685420e3"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.json",
+      "hash": "4ae5c7cea52820dfe4b99a704269a6bb617d978e6ed6218649acc2651e04c194"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.ts",
+      "hash": "2ca02f3e6c6a5a5f1600c7dad81744dc7d3b749996e08fa5b27762234ef2d58e"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.wxml",
+      "hash": "a3c29971d13519e640d12e0e9d9512a74bb7aca23d048dc0d65326c7713d5539"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.wxss",
+      "hash": "16bb4f8210a6f22e3f8ff4c1795268465e0691aadb695e53804159127dc71a02"
+    },
+    {
+      "path": "miniprogram/pages/home/index.json",
+      "hash": "230eea54c6694d03e5a7425e60c47829fd2f685e2756789aead00b5e9ccd8ad0"
+    },
+    {
+      "path": "miniprogram/pages/home/index.ts",
+      "hash": "1b4823079646ba62c05ac38b95e380522bd665d0bb5dde03525a7412da53bb02"
+    },
+    {
+      "path": "miniprogram/pages/home/index.wxml",
+      "hash": "148a31b543fd264b33e8dc83a9e4c4e47ea6abeccd0d68dca5dea7ad747c5d53"
+    },
+    {
+      "path": "miniprogram/pages/home/index.wxss",
+      "hash": "9bde9d89a0d2e17b526dcdb6487437c8f5ec152c734b053d80e49f767f91363c"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.json",
+      "hash": "4ae5c7cea52820dfe4b99a704269a6bb617d978e6ed6218649acc2651e04c194"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.ts",
+      "hash": "a7c96dac53a5fa0207d2f14af110d723c68835c9d2d1c2ca9ac74b5683556a03"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.wxml",
+      "hash": "deca3a0a478aad96f345d0a41ddaaf7916d03a0735f2183730aefa2f72304fd8"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.wxss",
+      "hash": "d5802f1993522ae732821c7eb1727c073c7a02cfa24cbc6671ba8d2e4a164025"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.json",
+      "hash": "c2c69e24eda120bc31ead1b2d3cda2899b269a527c7fe30a13f7085ee3d74338"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.ts",
+      "hash": "a0943c2896c0a83d8030a328d954b9f11b0574402a7ae5ac86aab1dc243ba5ff"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.wxml",
+      "hash": "496f2d6341f3800d9ed689a1f32cc1aaafb0ff6c5f940a17148ebf4a30bfb7ee"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.wxss",
+      "hash": "6f23dcabcca189611bc5c4c2070e6fe768d284bffca2b8a3fa2d3bb3dddcf47c"
+    },
+    {
+      "path": "miniprogram/repositories/asset-repository.ts",
+      "hash": "11320d51601544508d1bd1b95be0c384d89284de5545d9e2926182575cfe52c0"
+    },
+    {
+      "path": "miniprogram/services/asset-service.ts",
+      "hash": "5bfd5fb34a619d0e3390d7d5db54f6694bb36d843109428139215b59bb0a4d23"
+    },
+    {
+      "path": "miniprogram/services/formal-csv-import-service.ts",
+      "hash": "454c669ce0a39fd2d93d8cf3237b2da04ae35df5e518d3674a491791b24e0aae"
+    },
+    {
+      "path": "miniprogram/services/import-debug.ts",
+      "hash": "6069d3dc491d96906da09b5f68af9c87d1a73983fc4944fbf6cd7414c1f553d5"
+    },
+    {
+      "path": "miniprogram/services/import-readback.ts",
+      "hash": "f80b698d92a09d28f7d80372849d7250d6fd1b79abb4c4c063788146b0c6b950"
+    },
+    {
+      "path": "miniprogram/services/storage-namespaces.ts",
+      "hash": "e5aa11b05081602742b47d7cc11b561494b4f365cdaee4240fe9ced6798398fd"
+    },
+    {
+      "path": "miniprogram/services/ui-asset-service.ts",
+      "hash": "002febd6450d955e0ae44928bb104acd548c00cb8866fcae14099bc02afefbab"
+    },
+    {
+      "path": "miniprogram/services/ui-context.ts",
+      "hash": "a94202dd6dcbfef827f111c2633ad0c98f9a8fdae5d78c86207a0a148f67fb68"
+    },
+    {
+      "path": "miniprogram/services/ui-detail-service.ts",
+      "hash": "8a2a5eed2713b061a9eee0dcbfb1b96e0ceaed71fc5b9d8c1b4c017256da4d56"
+    },
+    {
+      "path": "miniprogram/services/ui-history-service.ts",
+      "hash": "ac44e5bdc472b10f24ff66774e81f4b35212e4250227e7c5b034a1c20965c929"
+    },
+    {
+      "path": "miniprogram/services/verification-service.ts",
+      "hash": "6c2555999d28d995245b0c4ec5a516079b4c1c53b1faa2e987d50494adf79667"
+    },
+    {
+      "path": "miniprogram/services/verified-transfer-service.ts",
+      "hash": "2e7248885630467f10e27bc5933449ecf353dc8dd1f230107c4009dc6f1a2600"
+    },
+    {
+      "path": "miniprogram/sitemap.json",
+      "hash": "a2236782365cae9b019a3081ef41fa3bfdbe092588a069fd8844f0e37b7a26f9"
+    },
+    {
+      "path": "miniprogram/storage/adapter.ts",
+      "hash": "1fe6c22184cbe80145ca056261722f5116eb9dffc1fb4161a99e77e1e51a5bf7"
+    },
+    {
+      "path": "miniprogram/storage/migrations.ts",
+      "hash": "c0178ce40a8b1896e15f72f315c6ff8a0ef8f08daa9f54f38dc1f6bf352af130"
+    },
+    {
+      "path": "miniprogram/storage/snapshot.ts",
+      "hash": "671df617a995b01b55e672a1a15c52372539aae53d7c13395e0ff3bf6bb14fde"
+    },
+    {
+      "path": "miniprogram/styles/tokens.wxss",
+      "hash": "60d099fba109ab7314ae49c6dc8073c47aa4e4e0e6ee31e02ee61242f532dcbd"
+    },
+    {
+      "path": "miniprogram/ui-adapter/navigation-layout.ts",
+      "hash": "c9975c084598d801df630df290bbca7d6ef041f254a27025edc53add00fd6cd2"
+    },
+    {
+      "path": "miniprogram/ui-adapter/operation-form.ts",
+      "hash": "1af075a07a4f26944882455b3dae70df3809b952ce7d8c6b22cdd2e4a5f7a262"
+    },
+    {
+      "path": "miniprogram/utils/date.ts",
+      "hash": "2e2fca0ac2390d74fa00adb1a379d6a70427c84cd39deaecb3b422bf9ae299bd"
+    },
+    {
+      "path": "miniprogram/utils/flutter-csv.ts",
+      "hash": "18f6550ab16e3f8a7002c2a870591a00d5f32425755e979f9231cf19276fecfc"
+    },
+    {
+      "path": "miniprogram/utils/format.ts",
+      "hash": "a8c7f92f9ae526589c3e1ef72ffe5614d71696f06573d55e6f6ca51e4a0a0946"
+    },
+    {
+      "path": "miniprogram/utils/verification-file.ts",
+      "hash": "3bb73a71831227914aeb5991c86253ed2e7f4da392fb84368612607b1c9682d1"
+    },
+    {
+      "path": "miniprogram/view-model/detail.ts",
+      "hash": "313cf2ab5b23cc6902f66c249e7f13db10a0ae5b13b28a4a669e18d0c5c501b3"
+    },
+    {
+      "path": "miniprogram/view-model/history.ts",
+      "hash": "dcf29720aa81f8ab5437e7efc917101ebe537788af7d3ff5aa0134bb698eccc3"
+    },
+    {
+      "path": "miniprogram/view-model/home.ts",
+      "hash": "656cb4c25773bc24620916b5babd607e9da01d013f4d1dbdcf2fc1c3bb0f3db9"
+    }
+  ]
+}

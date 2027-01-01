@@ -1,9 +1,10 @@
 :host{display:block;flex-shrink:0}
-.navigation{position:fixed;top:0;left:0;right:0;background:#fff;z-index:30;box-sizing:border-box}
+.navigation{position:fixed;top:0;left:0;right:0;background:var(--color-card);z-index:30;box-sizing:border-box}
 .navigation-row{position:relative;display:flex;align-items:center;box-sizing:border-box}
 .navigation-button{position:absolute;display:flex;align-items:center;justify-content:center;padding:0;margin:0;width:44px;height:44px;min-height:44px;background:transparent;border-radius:50%}
 .navigation-button::after{border:0}.left{left:8px;top:50%;transform:translateY(-50%)}.refresh{top:50%;transform:translateY(-50%)}
-.navigation-icon{width:46rpx;height:46rpx;max-width:26px;max-height:26px}
-.navigation-title{position:absolute;top:50%;transform:translate(-50%,-50%);font-size:var(--font-nav);font-weight:500;line-height:1.3;white-space:nowrap;color:var(--color-text)}
+
+.navigation-title{position:absolute;top:50%;transform:translate(-50%,-50%);font-size:var(--type-navigation-title);font-weight:var(--type-weight-medium);line-height:var(--type-line-record);white-space:nowrap;color:var(--color-text)}
 
 .with-divider{border-bottom:1rpx solid var(--color-border)}
+.navigation-title{overflow:hidden;text-overflow:ellipsis}

@@ -1,0 +1,663 @@
+{
+  "date": "2026-10-04",
+  "status": "PHASE 2D-B SNAPSHOT V2 IMPLEMENTATION COMPLETE",
+  "authorization": "user IMPLEMENT SNAPSHOT V2; approved four frozen design documents; minimum AssetRepository unfreeze",
+  "scope": "G:/Project/stock_wechat only; before baseline 785 files; excludes node_modules/.git/.test-build",
+  "files": {
+    "added": [
+      {
+        "path": "docs/snapshot-v2-desktop-measurement.json",
+        "beforeHash": null,
+        "afterHash": "1700956C7C768C437F37F6EDA30CCF68D1BD1E4C0A36452DA808889123154FC8"
+      },
+      {
+        "path": "docs/snapshot-v2-desktop-measurement.log",
+        "beforeHash": null,
+        "afterHash": "61D515A35C745BC0997F0E678B6DF6D777C07AFBF9C77EA146F767777738569C"
+      },
+      {
+        "path": "docs/snapshot-v2-file-inventory.md",
+        "beforeHash": null,
+        "afterHash": null
+      },
+      {
+        "path": "docs/snapshot-v2-git-audit.log",
+        "beforeHash": null,
+        "afterHash": "330010243DB1FA930F3F348554800BE8A6460F42DA5B0530E124E59C2348B60B"
+      },
+      {
+        "path": "docs/snapshot-v2-git-status.log",
+        "beforeHash": null,
+        "afterHash": "E9A07BD50C3CEA51F7306524E3FA8B5659B892C644F4CE991A15F99F65569F0D"
+      },
+      {
+        "path": "docs/snapshot-v2-implementation-audit.json",
+        "beforeHash": null,
+        "afterHash": null
+      },
+      {
+        "path": "docs/snapshot-v2-implementation-baseline.json",
+        "beforeHash": null,
+        "afterHash": "86E40FE7D8CB63467D7F885919169812265CDC41A09D13BD600B18F362A8ECDD"
+      },
+      {
+        "path": "docs/snapshot-v2-implementation-report.md",
+        "beforeHash": null,
+        "afterHash": "D4275B97DEC9BD6AB61BFEA702676CB4CFCEE98CFD0A49CA12C97B32FC3A0EEC"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-results.json",
+        "beforeHash": null,
+        "afterHash": "472CF5296D322DA029617AAD70BA00BD96B849718E72DD668B768557E87D55F0"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-acceptance.log",
+        "beforeHash": null,
+        "afterHash": "2B840BBA874203EC3A2D25F45EF73BCE50DCF76302A00A40D1F379869D75829C"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-batch02-revision01.log",
+        "beforeHash": null,
+        "afterHash": "20FA73153581754162FF8CD29705D15A0799BF1B16557FFEEA31D62E57B93A0C"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-csv-import.log",
+        "beforeHash": null,
+        "afterHash": "14875FCFF2F0ED9EF9073A8FE61CE78F3CAB1FC02A8DCC9F0535B6123E907EC3"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-drawer-interaction.log",
+        "beforeHash": null,
+        "afterHash": "E7BB9BDC0E49BBDEAB200758AEEC85B9A9730F958292338F11B155331DC3B9D7"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-drawer-revision02.log",
+        "beforeHash": null,
+        "afterHash": "7FE71115DFFF79448128FF95A819F9EEAF4FAE871145B9D91BB74F73EE7569E6"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-drawer-swipe.log",
+        "beforeHash": null,
+        "afterHash": "B26FE6EC9993AC562F613C375085B94AC1C70D222CE4FCF973823352250BC4C9"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-filter-motion.log",
+        "beforeHash": null,
+        "afterHash": "18B1A2852EA65B244465BF0753DE9DBC04108D574FCB281EF9817CF0F1D1A9B3"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-font-settings.log",
+        "beforeHash": null,
+        "afterHash": "E76F42F4E329949CD7BD8BF9F7A9079006773CCFF2866CA51835068C39383013"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-phase2b.log",
+        "beforeHash": null,
+        "afterHash": "FE2EEFB881F39DB30533892D47C79FD67038A75D6CDDC96B89BF50D69CD70105"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-phase2c.log",
+        "beforeHash": null,
+        "afterHash": "0A1BBB52241D7DC966D344B66E359A16F87298701D5A70FC47126051EEC7E6AA"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-phase2d-a.log",
+        "beforeHash": null,
+        "afterHash": "8D94441D70F54DFB93015460D8AEB1D1F4CF962AEB57B2E624A6034005BEFB99"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-ui-optimization.log",
+        "beforeHash": null,
+        "afterHash": "545203BF861E5CE1FF39D8AA21A35F13B0DC07A629D74A9E6E630194B38031E5"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-ui-system.log",
+        "beforeHash": null,
+        "afterHash": "3087E2AA638DCFA0D5C8C90F6C8E0EA80E6FBD60AB2F04C42398BF26F3F89F9C"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-ui.log",
+        "beforeHash": null,
+        "afterHash": "0731033CD6E86693650CD5C63B271ED3A969A3D92E7C132AC35E4C47FD905FDF"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test-ux-polish.log",
+        "beforeHash": null,
+        "afterHash": "8FF166F913253283B9C9D5B1A3C2AFCF29AE379B95F66CBF8C6F082F1505624B"
+      },
+      {
+        "path": "docs/snapshot-v2-regression-test.log",
+        "beforeHash": null,
+        "afterHash": "84C655972DD9858854E0E73A20824BAD26B7D59BA0B97397F4EAFCA8EFA99E58"
+      },
+      {
+        "path": "docs/snapshot-v2-resource-check.json",
+        "beforeHash": null,
+        "afterHash": "D3BAA62FDCDA9E52C0F0662632AEAC869A81BD154912E26FC4103792119A5A58"
+      },
+      {
+        "path": "docs/snapshot-v2-storage-regression.log",
+        "beforeHash": null,
+        "afterHash": "B3AA58EDF120C1758A8BF6D877F9DFCCF643992EE54B74F641B0BCD413D01CF6"
+      },
+      {
+        "path": "docs/snapshot-v2-test-results.json",
+        "beforeHash": null,
+        "afterHash": "BE5A12B87FF0D964F8F5D4FB3178B1E7FB0F06D6EC8BFC3D36F7E49C44B7CBB3"
+      },
+      {
+        "path": "docs/snapshot-v2-typecheck.log",
+        "beforeHash": null,
+        "afterHash": "07F3DAE9D919D72C7B69BB7C213B1E4E84C00164CF3D3F3AA9AE227A7B5B6A0C"
+      },
+      {
+        "path": "miniprogram/services/snapshot-recovery-service.ts",
+        "beforeHash": null,
+        "afterHash": "2CB44FD326A95E301A143C937C2A571B459E908C824A8F4ECA1335A15B77A294"
+      },
+      {
+        "path": "miniprogram/storage/snapshot-state-store.ts",
+        "beforeHash": null,
+        "afterHash": "D48B2E0B2A204BE9AC3890AD34FCF4EA9D044372D969E1EEEE1D298E89253511"
+      },
+      {
+        "path": "miniprogram/storage/snapshot-v2-codec.ts",
+        "beforeHash": null,
+        "afterHash": "760DB8E6A75F5E2ECE0BF964E6AFC841C92B8C44D1419253E8C7D160C261B88D"
+      },
+      {
+        "path": "miniprogram/storage/snapshot-v2-migration.ts",
+        "beforeHash": null,
+        "afterHash": "8473BB0DBB40E1B0049538EBE1E12F567428CDDD22654F9B631D6F154957E8AD"
+      },
+      {
+        "path": "miniprogram/storage/snapshot-v2-reconcile.ts",
+        "beforeHash": null,
+        "afterHash": "6B321ACC73C1B9824E53537AC3728CD60A055F566DF5B1D01F15256935891CBB"
+      },
+      {
+        "path": "miniprogram/storage/snapshot-v2-store.ts",
+        "beforeHash": null,
+        "afterHash": "BBDB167F99A9CF234A83083D31D905526A7C377B440D7EB16195A407DC881041"
+      },
+      {
+        "path": "tests/storage-v2-fault.cjs",
+        "beforeHash": null,
+        "afterHash": "A540095E3BD181695AC1B12A2FED9D2E104971CB19DD9B81605BADB5928D1642"
+      },
+      {
+        "path": "tests/storage-v2-legacy.cjs",
+        "beforeHash": null,
+        "afterHash": "DC222B8239BEC8BB19BC8910AADCBE142BA089A210249303CC6E09B1252B2BC7"
+      },
+      {
+        "path": "tests/storage-v2-measure.cjs",
+        "beforeHash": null,
+        "afterHash": "4E3FF804948DECC497CA8E5AECEA0A364A0B353C4E41D9D826D9C15EFE87CBDD"
+      },
+      {
+        "path": "tests/storage-v2.cjs",
+        "beforeHash": null,
+        "afterHash": "0D2CF3E984F956652A97B2606639C8BD46FB184891315BF415CDA41967090A15"
+      }
+    ],
+    "modified": [
+      {
+        "path": "AGENTS.md",
+        "beforeHash": "3DBB87652480857D8C14DFC2B45090583AA3E1BD1D94C15956C0CD8088707338",
+        "afterHash": "68BC0F76B527E6399234BE6CA4B64C4B9E611B5A333B92BAA178B8139E7ED1EF"
+      },
+      {
+        "path": "docs/UI_SPEC.md",
+        "beforeHash": "78A2A57DFFD465AF76DDC2611C3953A036F533D06B60843CDB77C62E52965438",
+        "afterHash": "74341C0C92D9BBA35880D1560B2F28AD49EFA795B14BFD13E8F1CA89FEA326B7"
+      },
+      {
+        "path": "docs/component-inventory.md",
+        "beforeHash": "02BAF0E406540C34CA14D3A04992991965CF80AC2080D0AB9B58D06CD960DBC3",
+        "afterHash": "E6B8E669ED1C8EE5B826D0B6FC1598CA0DC6327AD5A7795DED08D93E2284143D"
+      },
+      {
+        "path": "docs/data-safety-model.md",
+        "beforeHash": "71278C15F3FAEA567AB7441FE3CD252792EE2B4D538274DDF5BA335D7DD193A9",
+        "afterHash": "DABD0953C34DDC5F2C7884273C7B22CC71C3B217F201142569DA8B8AF316ECBF"
+      },
+      {
+        "path": "docs/phase2d-plan.md",
+        "beforeHash": "321F13DAA1C46DDA8E132782680422E6807055EF0AC286A7B6A1CAA94E0E53C5",
+        "afterHash": "7B30E750D815C3C029E6F62F3C2282A60BF9E644C910F0555FA8969C5307DC1A"
+      },
+      {
+        "path": "docs/phase2d-report.md",
+        "beforeHash": "6CDCAD9688E9CD73FDAFF485FD0EBC3E792A4F157CF33D630E1C5C4E2F9F7980",
+        "afterHash": "F225617957596A04F6A6ED431D68C041E104672B098BB66A3983306DB720FA77"
+      },
+      {
+        "path": "docs/snapshot-v2-architecture.md",
+        "beforeHash": "6618B2C1105EE4144F374C01579B2B0D4E5088F508DE18D189DDD3BDAA474B48",
+        "afterHash": "802C4A3A850CCBF04200524D4291D2F143821B630784602D4C1F8DA6044976EF"
+      },
+      {
+        "path": "docs/snapshot-v2-failure-matrix.md",
+        "beforeHash": "450B46DDBE279122E89DE1F402E0AA23673E194E2478EF5B851CB8E86582C6D3",
+        "afterHash": "3CBFBD3DE3DC498329421913A2002A1903965B5014CA826242DB3C00A3B30372"
+      },
+      {
+        "path": "docs/snapshot-v2-migration-plan.md",
+        "beforeHash": "9ED0209E8E40B476E316FEB3869266EE6F31082195E973E478FA3DBBBF681EDB",
+        "afterHash": "204DBE5E6EED3A6BDC73F2F6D7763F964214187F8CE067C6A35A89F226FB489C"
+      },
+      {
+        "path": "docs/snapshot-v2-test-plan.md",
+        "beforeHash": "59DC2A897CBD862C0174AF6C84C5FEBBDB7552C85AE97F229152F29DB79C5E12",
+        "afterHash": "B3B3B81ED4910B7FF60D303E7EF2830F7CA9CDDFFB588270FF4F64B3AE84560E"
+      },
+      {
+        "path": "miniprogram/app.ts",
+        "beforeHash": "E3C3F57247622F07315B66B42A47E1BAA279D22EFF13E24AF2110630B4C07216",
+        "afterHash": "B116D108D28613FD5E654ED45E2B4BD17FEE4943D976DBB0871665CA6C7A6CF5"
+      },
+      {
+        "path": "miniprogram/pages/add-asset/index.ts",
+        "beforeHash": "006C3E213978566C035CEFCF6EAD289F2FC569F9910A2DFCC08DDF3C42B6F677",
+        "afterHash": "14211D5940D8615E86B79570627790E4B42FC2EF78B4E00EA11074284A0C5383"
+      },
+      {
+        "path": "miniprogram/pages/add-asset/index.wxml",
+        "beforeHash": "404879073F0A6AF028E29F872F817BB6D6A62868EB0713D9B3CF45D0F83148A5",
+        "afterHash": "EB0BF21DFF1615A7E35CD421A706DC17788F6344C94F701D6C8B6F7A19E840A6"
+      },
+      {
+        "path": "miniprogram/pages/asset-detail/index.ts",
+        "beforeHash": "930AED087AEDFD4D4E9C7D6D0AF3DAED3822272D31F4763CBD856D7D2F8A467F",
+        "afterHash": "57765B1027EF915CAE0829896E1991FC7990B7AC499F6161FDA98F6C6D954566"
+      },
+      {
+        "path": "miniprogram/pages/asset-detail/index.wxml",
+        "beforeHash": "C13E0057F888646F2752C0B361F38A2B996E29A389C7E9B8D7B240CA31C4F906",
+        "afterHash": "931281EAF284AD798DB0A03252ADFBAEEF3B5F9582CC252781508B40C55BFD35"
+      },
+      {
+        "path": "miniprogram/pages/data-safety/index.ts",
+        "beforeHash": "A7499B67A97CFF87D27F81E2340ADAB904B04FF0A52D2FDE4CF3EEA27F7C3068",
+        "afterHash": "935069BFE449D6C717E94CFD7282C41474CAD956B4DD9E29ABA0A82A410020EF"
+      },
+      {
+        "path": "miniprogram/pages/data-safety/index.wxml",
+        "beforeHash": "6E0A8A427DDB0DA8F2A08C41819D85E82E81DFAE0998A79FF2827944C6AB38BC",
+        "afterHash": "41C315BCBC33A79AD6A522F45D3707496F357D33492A74229D47C0D609BD3712"
+      },
+      {
+        "path": "miniprogram/pages/home/index.ts",
+        "beforeHash": "F453901CBD89C5B21D53CBEA1B5C30023BAB43730B14EB2C6DE3148429BF4572",
+        "afterHash": "2A5227403F59F3CE462B0684BB7003166696A3434224546722F9438B7820BD00"
+      },
+      {
+        "path": "miniprogram/pages/home/index.wxml",
+        "beforeHash": "5F99FEB3F52EBBA26B920F53EC99964AED38D7642D4FAA063A0C3B5C7457167C",
+        "afterHash": "9B6EE11CFE9B19B6820C73FAE45853BD6030BBD3547797C67B232B8ED08ABBBD"
+      },
+      {
+        "path": "miniprogram/pages/sell-history/index.ts",
+        "beforeHash": "A61E2B00E3E6F3BCBA54DE4BB508549DB50FD1931692D1A21D6654C1726F153F",
+        "afterHash": "2FE71C194BBC56A68DA24073A7F6C9C4095C37DDEC94A7D3930B5C83A23563CD"
+      },
+      {
+        "path": "miniprogram/pages/sell-history/index.wxml",
+        "beforeHash": "B1C3F25B01D0582E37CE33E6BB78B7F2D3A7124BF746B0D961A3BCE15FBCAFEC",
+        "afterHash": "4F9F73B8180C98B8EC20ED16ABF6C646258FB8E798CD2B2CEAA3F34A191B57E8"
+      },
+      {
+        "path": "miniprogram/repositories/asset-repository.ts",
+        "beforeHash": "11320D51601544508D1BD1B95BE0C384D89284DE5545D9E2926182575CFE52C0",
+        "afterHash": "91D7EECD29EF42FC43F30B71B7D35462BAE41C0575E26A2D394FA9B17A8BD2A9"
+      },
+      {
+        "path": "miniprogram/services/data-safety-service.ts",
+        "beforeHash": "A4AC25EF33E93F07DED159B2F3419F9473E8086D5FC379C5D591D29DF91AFCD5",
+        "afterHash": "B1AF92544866F5B332AAB9DB93F96DBFD9F1221CF821D176A88821F7AE143A98"
+      },
+      {
+        "path": "miniprogram/services/formal-csv-import-service.ts",
+        "beforeHash": "454C669CE0A39FD2D93D8CF3237B2DA04AE35DF5E518D3674A491791B24E0AAE",
+        "afterHash": "24A62ADA9C0B8564B9C9658635C9498CB0F94B8D8459B3FEA9C996A21EC69796"
+      },
+      {
+        "path": "miniprogram/services/ui-context.ts",
+        "beforeHash": "A94202DD6DCBFEF827F111C2633AD0C98F9A8FDAE5D78C86207A0A148F67FB68",
+        "afterHash": "17FDD1679845F82254C1F235CC57EAA573016AA6F73483177795A84B483D680D"
+      },
+      {
+        "path": "miniprogram/services/verified-transfer-service.ts",
+        "beforeHash": "2E7248885630467F10E27BC5933449ECF353DC8DD1F230107C4009DC6F1A2600",
+        "afterHash": "C4CF36915A65433C96A04811DC1C620A15EC914AF8BA7A4DA6EA093B7E7108CB"
+      },
+      {
+        "path": "package.json",
+        "beforeHash": "6EF0270BDEDDD1A293CE773518816CCC114FD579DE79A251B760DE746A2BC188",
+        "afterHash": "38363A19AE67B95E16511B7DFDD469299300F335BBE6D4F75C7D65B3E21856FC"
+      },
+      {
+        "path": "tests/batch02-revision01.cjs",
+        "beforeHash": "F4D69B84DBD3B14B7A4A30501908F24A057189377938AC7F4B659E9FBF8D8430",
+        "afterHash": "B25EE3E710FDB7C31D9663092C1DDBF3B0932C75807EFD0A7B3889619C3E5B46"
+      },
+      {
+        "path": "tests/csv-import-bugfix.cjs",
+        "beforeHash": "DBCE4CBFB2E77F25B853283624D66147B81EB52FA61BDA53D21B1197363B2D69",
+        "afterHash": "36F078379F46A4513E86BDCD2FCE38C21F946E7E485C1B39163420B12899D439"
+      },
+      {
+        "path": "tests/drawer-interaction.cjs",
+        "beforeHash": "50C8645192C13F444B7095DCF7D36BD2AE67242B4BF2FE277F0C95BE81269BE7",
+        "afterHash": "A57F8488B4ED0E82A803E135526ABC6EFF7FB978E0DFE3937602A93CD29F43B8"
+      },
+      {
+        "path": "tests/drawer-revision02-compat.cjs",
+        "beforeHash": "A4DAE9E677BDBFFA5EA4049725E76F3BC60112AE23141FF8DDE37C64B8244206",
+        "afterHash": "E2C495FE3DB68B262115954E52564A134D8A432EE21327A5CAEF7E2A8BDE9076"
+      },
+      {
+        "path": "tests/drawer-revision02-fixture.cjs",
+        "beforeHash": "D45EA96482F248126190E878DF6DA2CA913E13270624DA86B1A6CB1904C36737",
+        "afterHash": "3BDF169300C9D2815AF90B5728530CA724DD40CB4BC24977DFFF19032D9F43CF"
+      },
+      {
+        "path": "tests/drawer-revision02.cjs",
+        "beforeHash": "1F5DDF686B2EEC93921F2104CCA95AD2C780FCD7EDBD15679B2A5AFDB1B51D58",
+        "afterHash": "D27282E6161BF111E099B1A219485850515325D36BA6F4A415CB7FED01FAAA7A"
+      },
+      {
+        "path": "tests/drawer-swipe.cjs",
+        "beforeHash": "25B234B4F91B5EFCDC68B1196ED33D9DEFA0AA975721738E49F70DDD80EA99F3",
+        "afterHash": "5013AFB167D8556C202EBA1FA1C1D401438FC4A75DBD89D486374FC781C5507A"
+      },
+      {
+        "path": "tests/font-settings.cjs",
+        "beforeHash": "CA86C42DA650EAF99CC77BC215F1E2646173A86A9ADA7B017C4212720B287ED1",
+        "afterHash": "E8E69A834108AEED641FD69B5BB106E3701370909641CAFBA302167FD249DE25"
+      },
+      {
+        "path": "tests/font-size-compat.cjs",
+        "beforeHash": "CB57EE67347A646373AF9187B56F67281839D6E6642C4011B9324460A9B096BA",
+        "afterHash": "02D3407227B2FAD5ECFA5DE7B1F0C9EEAFCCDC1280F3BD74766A6434ADF56011"
+      },
+      {
+        "path": "tests/home-filter-motion.cjs",
+        "beforeHash": "9EDD39320A5938AC296035744116580B9ADDCA0AE0D7AC03B8A60926C5FE1D93",
+        "afterHash": "46AA99001F94F29B8963B67888923A315F6809DA63061A5173C861450ECDA7EF"
+      },
+      {
+        "path": "tests/overview-motion-compat.cjs",
+        "beforeHash": "7AF709BC4E6C15A40D2DBE9BEE236CB94B698E251E7F92920EC076CA92EBB48F",
+        "afterHash": "19B27E612CF18821E07B361E1EB58E25C729AA75D742F024AE93837540184A76"
+      },
+      {
+        "path": "tests/phase15.cjs",
+        "beforeHash": "C1128F6CC6412B0A36F1BDA0E3464011BCF1A3987EF3BCFCC2582DC8304451FC",
+        "afterHash": "EEFD631F5EF8F8190A5E97485BF2E10D42CD76A7685EE457236CD44C94459FCB"
+      },
+      {
+        "path": "tests/phase2a.cjs",
+        "beforeHash": "502F6689FF6E0414E4CA0E30C77E6B6725FA606B844E3BA7B240296F35A868D2",
+        "afterHash": "D86D388A15BB8E0E46E65474165C9CD22812E1E921555103B0CBFE75CB1EC21E"
+      },
+      {
+        "path": "tests/phase2ar.cjs",
+        "beforeHash": "25D840584F838061C26E91EC54DD282DE51D10F99907587A655CF68626E19991",
+        "afterHash": "66CDA8DF88258655E1D4AEE606BA981A6E5E87465AF9747B8DC28036C98DF763"
+      },
+      {
+        "path": "tests/phase2b.cjs",
+        "beforeHash": "5962593C7AB61B3A0E41B3BD557886B586EE6459231EEE4919A2C3EE94FB2BC6",
+        "afterHash": "31F24C4BE210FFD7768904180F1E6614389063AC604E86D0B8140002E6EE0D68"
+      },
+      {
+        "path": "tests/phase2c.cjs",
+        "beforeHash": "EA251F18F0B7DBF411C2DF5772B7F15600FEDD390B8AF568CB870BCBA2FE6E96",
+        "afterHash": "5C0723EE8C2BA14EFB0FF6B36465B1135FA957542794CD185F6F3D6E2365EE54"
+      },
+      {
+        "path": "tests/phase2da-compat.cjs",
+        "beforeHash": "EFEAAE6EAE9CA8F2003C3544957D917871C0A970287D0BDA457784F4438FA5CD",
+        "afterHash": "7228350B32EBA2E51676F962807E6294E6B98FECCA9A3F955A301408B2C1E22E"
+      },
+      {
+        "path": "tests/phase2da.cjs",
+        "beforeHash": "E432FA91840AF2F7A4CDEE6AFE05E74BC4EC1B0A23054C1286568D2267C47D70",
+        "afterHash": "5C4491A32C5C930C8C3A27F66077B33F6FA84A0255097B15F3E9A0C704756919"
+      },
+      {
+        "path": "tests/run.cjs",
+        "beforeHash": "885118EBCCCE6E820FEEF867DC78FEF654C61713955BF988171E9D90CE88A4AF",
+        "afterHash": "66F17B0F5800F20011AF3D597D0D913258C60C7C60987881A2436C9486312A75"
+      },
+      {
+        "path": "tests/ui-optimization.cjs",
+        "beforeHash": "82D88DCF4D3C8C1963DDD8F60CFA1E627236B2EEE124F2CBDB4A4FFD003732CC",
+        "afterHash": "77D5467E559BE07B0473F82E6028847E8FFD0DC266EC062C1544C68129F6E368"
+      },
+      {
+        "path": "tests/ui-system.cjs",
+        "beforeHash": "F9E357B7CFE15EB1479332EFF613EE421C161D95C9A8DBB0FBBC13A2458C6691",
+        "afterHash": "1F28AD87FCC237442B7A26AC56FCC04B3C3B1FD17B15A7C62D5D2D2CE1D2748D"
+      },
+      {
+        "path": "tests/ux-polish.cjs",
+        "beforeHash": "41D21302A07AD026E06204AFAE6665295A26EC75127E9421310925FD5C6BC152",
+        "afterHash": "260906E1589D9348F115F2E63A3C56016870483113524B29791411FF5056004C"
+      }
+    ],
+    "deleted": [],
+    "selfHashExclusion": "This audit and generated inventory do not hash themselves; other listed hashes are actual final bytes"
+  },
+  "counts": {
+    "beforeFiles": 785,
+    "afterFiles": 824,
+    "added": 39,
+    "modified": 49,
+    "deleted": 0,
+    "productionAdded": 6,
+    "productionModified": 16,
+    "frozenModified": 1,
+    "frozenUnchanged": 13,
+    "flutterOriginalAgentWrites": 0
+  },
+  "production": {
+    "added": [
+      "miniprogram/services/snapshot-recovery-service.ts",
+      "miniprogram/storage/snapshot-state-store.ts",
+      "miniprogram/storage/snapshot-v2-codec.ts",
+      "miniprogram/storage/snapshot-v2-migration.ts",
+      "miniprogram/storage/snapshot-v2-reconcile.ts",
+      "miniprogram/storage/snapshot-v2-store.ts"
+    ],
+    "modified": [
+      "miniprogram/app.ts",
+      "miniprogram/pages/add-asset/index.ts",
+      "miniprogram/pages/add-asset/index.wxml",
+      "miniprogram/pages/asset-detail/index.ts",
+      "miniprogram/pages/asset-detail/index.wxml",
+      "miniprogram/pages/data-safety/index.ts",
+      "miniprogram/pages/data-safety/index.wxml",
+      "miniprogram/pages/home/index.ts",
+      "miniprogram/pages/home/index.wxml",
+      "miniprogram/pages/sell-history/index.ts",
+      "miniprogram/pages/sell-history/index.wxml",
+      "miniprogram/repositories/asset-repository.ts",
+      "miniprogram/services/data-safety-service.ts",
+      "miniprogram/services/formal-csv-import-service.ts",
+      "miniprogram/services/ui-context.ts",
+      "miniprogram/services/verified-transfer-service.ts"
+    ],
+    "snapshotStorageModified": 0,
+    "domainModified": 0,
+    "businessSchemaModified": 0,
+    "csvParserSerializerModified": 0,
+    "uiPreferenceModified": 0,
+    "drawerModified": 0,
+    "fontModified": 0
+  },
+  "frozen": [
+    {
+      "path": "miniprogram/domain/operations.ts",
+      "historicalHash": "A820C976CC3B70692AFE9501E33D1896010D9C1B2A164490EDAB1C42634AD9C0",
+      "currentHash": "A820C976CC3B70692AFE9501E33D1896010D9C1B2A164490EDAB1C42634AD9C0",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/domain/prices.ts",
+      "historicalHash": "90EC5109F3AB9AF352046B4CAFBDCB9B6BC13D9C62ED079CA7F866F324A9E8C4",
+      "currentHash": "90EC5109F3AB9AF352046B4CAFBDCB9B6BC13D9C62ED079CA7F866F324A9E8C4",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/domain/queries.ts",
+      "historicalHash": "B754A7D0CD34EAC8FE5308C77C5277D5A1D4F185E45873144E78A448D3049C13",
+      "currentHash": "B754A7D0CD34EAC8FE5308C77C5277D5A1D4F185E45873144E78A448D3049C13",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/domain/regression.ts",
+      "historicalHash": "F4F722E189809466E1B95402CCAFCDE47C91B5710682A642F5628BB320CE6524",
+      "currentHash": "F4F722E189809466E1B95402CCAFCDE47C91B5710682A642F5628BB320CE6524",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/models/state.ts",
+      "historicalHash": "BEDF5BC1FC7A74FE14695E3EB175AA4B0EC0304C5CE61D23659B9B445DA74AC1",
+      "currentHash": "BEDF5BC1FC7A74FE14695E3EB175AA4B0EC0304C5CE61D23659B9B445DA74AC1",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/models/validate.ts",
+      "historicalHash": "0E8120D86CFD9788A444C1D131A8FCC38D23271FEADFDC44A2F704620BAFBA2B",
+      "currentHash": "0E8120D86CFD9788A444C1D131A8FCC38D23271FEADFDC44A2F704620BAFBA2B",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/repositories/asset-repository.ts",
+      "historicalHash": "11320D51601544508D1BD1B95BE0C384D89284DE5545D9E2926182575CFE52C0",
+      "currentHash": "91D7EECD29EF42FC43F30B71B7D35462BAE41C0575E26A2D394FA9B17A8BD2A9",
+      "changed": true,
+      "authorized": true
+    },
+    {
+      "path": "miniprogram/services/asset-service.ts",
+      "historicalHash": "5BFD5FB34A619D0E3390D7D5DB54F6694BB36D843109428139215B59BB0A4D23",
+      "currentHash": "5BFD5FB34A619D0E3390D7D5DB54F6694BB36D843109428139215B59BB0A4D23",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/storage/adapter.ts",
+      "historicalHash": "1FE6C22184CBE80145CA056261722F5116EB9DFFC1FB4161A99E77E1E51A5BF7",
+      "currentHash": "1FE6C22184CBE80145CA056261722F5116EB9DFFC1FB4161A99E77E1E51A5BF7",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/storage/migrations.ts",
+      "historicalHash": "C0178CE40A8B1896E15F72F315C6FF8A0EF8F08DAA9F54F38DC1F6BF352AF130",
+      "currentHash": "C0178CE40A8B1896E15F72F315C6FF8A0EF8F08DAA9F54F38DC1F6BF352AF130",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/storage/snapshot.ts",
+      "historicalHash": "671DF617A995B01B55E672A1A15C52372539AAE53D7C13395E0FF3BF6BB14FDE",
+      "currentHash": "671DF617A995B01B55E672A1A15C52372539AAE53D7C13395E0FF3BF6BB14FDE",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/utils/date.ts",
+      "historicalHash": "2E2FCA0AC2390D74FA00ADB1A379D6A70427C84CD39DEAECB3B422BF9AE299BD",
+      "currentHash": "2E2FCA0AC2390D74FA00ADB1A379D6A70427C84CD39DEAECB3B422BF9AE299BD",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/utils/flutter-csv.ts",
+      "historicalHash": "18F6550AB16E3F8A7002C2A870591A00D5F32425755E979F9231CF19276FECFC",
+      "currentHash": "18F6550AB16E3F8A7002C2A870591A00D5F32425755E979F9231CF19276FECFC",
+      "changed": false,
+      "authorized": false
+    },
+    {
+      "path": "miniprogram/utils/format.ts",
+      "historicalHash": "A8C7F92F9AE526589C3E1EF72FFE5614D71696F06573D55E6F6CA51E4A0A0946",
+      "currentHash": "A8C7F92F9AE526589C3E1EF72FFE5614D71696F06573D55E6F6CA51E4A0A0946",
+      "changed": false,
+      "authorized": false
+    }
+  ],
+  "stopHistory": {
+    "docs/phase2d-plan.md": {
+      "expected": "016DC996B1314B8645C18A04FB134FB732953D4478F7BA97CED5432832B10796",
+      "actual": "016DC996B1314B8645C18A04FB134FB732953D4478F7BA97CED5432832B10796",
+      "status": "UNCHANGED"
+    },
+    "docs/phase2d-report.md": {
+      "expected": "87C64FE64F4F0BD9E38B1E789A608917A100D8BD2CDF126A9142DBEEF8FC2DD7",
+      "actual": "87C64FE64F4F0BD9E38B1E789A608917A100D8BD2CDF126A9142DBEEF8FC2DD7",
+      "status": "UNCHANGED"
+    },
+    "docs/data-safety-model.md": {
+      "expected": "EDD4E7E880D6E2E5139EA9F6F3CA9741C6E935F4ACB6F418AFDE7BC6CDF7A268",
+      "actual": "EDD4E7E880D6E2E5139EA9F6F3CA9741C6E935F4ACB6F418AFDE7BC6CDF7A268",
+      "status": "UNCHANGED"
+    },
+    "docs/csv-export-format.md": {
+      "expected": "B3C2AD824270E23790CA8AF7DD74A17C2A688F8F80AE5420E63FD4E536744667",
+      "actual": "B3C2AD824270E23790CA8AF7DD74A17C2A688F8F80AE5420E63FD4E536744667",
+      "status": "UNCHANGED"
+    }
+  },
+  "historicalAuditJsonModified": 0,
+  "automation": {
+    "existing": {
+      "passed": 794,
+      "failed": 0,
+      "commands": 16,
+      "status": "ACTUALLY RERUN",
+      "backend": "versioned V1 runtime/static regressions; original assertions and fixtures unchanged; live V2 tested separately"
+    },
+    "storageV2": {
+      "passed": 266,
+      "failed": 0,
+      "backend": "actual production V2 publisher/reconciler/context/App/Page callbacks + operation faults and cold reconstruction"
+    },
+    "typeScriptStrict": "PASS / actual npm run typecheck",
+    "staticResources": {
+      "status": "PASS",
+      "pages": 8,
+      "wxmlFiles": 13
+    }
+  },
+  "native": {
+    "snapshotV2TrueDevice": "PENDING USER REVIEW",
+    "phase2daTrueDevice": "prior user confirmed PASS, not a new V2 claim",
+    "computerUse": "NONE",
+    "drawerSwipe": "SUSPENDED"
+  },
+  "limits": [
+    "failed candidate may consume old previous",
+    "valid candidate without sufficient head/anchor evidence cannot be proven published; readonly explicit selection",
+    "no CAS/fsync/ACID/physical durability guarantee",
+    "desktop near-cap synchronous cost is material; true-device performance unmeasured"
+  ],
+  "git": {
+    "diffStatAndStatus": "docs/snapshot-v2-git-audit.log",
+    "porcelainStatus": "docs/snapshot-v2-git-status.log",
+    "scope": "cumulative dirty working tree predates this turn; use beforeHashes and this audit for exact task scope",
+    "diffStatSummary": " 60 files changed, 1257 insertions(+), 266 deletions(-)",
+    "statusEntries": 327
+  }
+}

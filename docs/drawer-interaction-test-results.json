@@ -1,0 +1,126 @@
+{
+  "suite": "Drawer Interaction Fix - Menu/Scroll wiring (Swipe suspended)",
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "results": [
+    {
+      "name": "REAL WXML contract: direct native menu binding, shell/scroll ownership, mask and page-meta",
+      "status": "PASS"
+    },
+    {
+      "name": "Contract rejects a menu routed through WXS",
+      "status": "PASS"
+    },
+    {
+      "name": "Contract rejects missing mask touch isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "Contract rejects page-meta outside first root node",
+      "status": "PASS"
+    },
+    {
+      "name": "Hamburger uses live Home binding and atomically locks page",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask native tap closes and atomically restores root scrolling",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings native menu -> Component -> real Home route, lock restored",
+      "status": "PASS"
+    },
+    {
+      "name": "Import native menu reaches existing native chooser, cancel writes nothing",
+      "status": "PASS"
+    },
+    {
+      "name": "Export native menu closes and routes to read-only Export, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Developer Verify menu retains native route and closes",
+      "status": "PASS"
+    },
+    {
+      "name": "Developer transfer menu invokes existing read-only preview",
+      "status": "PASS"
+    },
+    {
+      "name": "Release and userMode cannot activate developer menus",
+      "status": "PASS"
+    },
+    {
+      "name": "Closing lock is acknowledged on prop change; repeated independent menus work",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated same tap after close cannot dispatch another action",
+      "status": "PASS"
+    },
+    {
+      "name": "Busy Home cannot open or acquire scroll lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Home becoming busy after open still acknowledges close, avoiding a stuck pending menu lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Idempotent close also repairs stale scroll-lock state",
+      "status": "PASS"
+    },
+    {
+      "name": "Open Drawer prevents pull-down business reload and stops native indicator",
+      "status": "PASS"
+    },
+    {
+      "name": "Closed Drawer restores original pull-down reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Root freeze wiring uses one captured offset, closed pull-down and page-meta remain native",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask has only tap/move responsibilities; move remains no-op without page writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Native vertical scroll-view has no unconditional touch interceptor",
+      "status": "PASS"
+    },
+    {
+      "name": "Left/right/cancel cannot interfere with taps while Swipe is disconnected",
+      "status": "PASS"
+    },
+    {
+      "name": "No active touchmove bridge, setData loop, timer or new gesture library",
+      "status": "PASS"
+    },
+    {
+      "name": "Temporary diagnostic records menu/close state only in development",
+      "status": "PASS"
+    },
+    {
+      "name": "Native components/resource check and Settings route/static JSON remain valid",
+      "status": "PASS"
+    },
+    {
+      "name": "Only authorized presentation wiring changes from repair baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings/Typography/Reopen/Cleared/Filter/Core/evidence remain byte locked",
+      "status": "PASS"
+    }
+  ],
+  "trueDevice": {
+    "menu": "TRUE DEVICE FAIL (pre-fix); RE-REVIEW PENDING",
+    "scroll": "TRUE DEVICE FAIL (pre-fix); RE-REVIEW PENDING",
+    "swipe": "TRUE DEVICE FAIL; SUSPENDED UNTIL GATES A/B PASS"
+  },
+  "limit": "Real WXML parsed and its bound handlers dispatched in a model. Native tap delivery, scroll isolation, pull-down physics and scrollTop preservation still require true-device gates."
+}

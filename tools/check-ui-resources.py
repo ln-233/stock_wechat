@@ -22,6 +22,19 @@ for file in sorted(mini.rglob("*.wxml")):
     namespaces = " ".join(f'xmlns:{prefix}="urn:wxml:{prefix}"' for prefix in sorted(prefixes))
     ET.fromstring(f"<root {namespaces}>{source_xml}</root>")
     ts = file.with_suffix(".ts").read_text(encoding="utf-8")
+    wxs_modules = {}
+    for tag in re.findall(r"<wxs\b[^>]*>", source):
+        attributes = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+        if "src" not in attributes or "module" not in attributes:
+            raise ValueError(f"WXS must declare a local src and module: {file}")
+        wxs_path = (file.parent / attributes["src"]).resolve()
+        if not wxs_path.is_relative_to(mini.resolve()) or not wxs_path.is_file() or wxs_path.suffix != ".wxs":
+            raise ValueError(f"Missing/nonlocal WXS resource: {wxs_path}")
+        wxs_modules[attributes["module"]] = wxs_path.read_text(encoding="utf-8")
+    for module_name, handler in re.findall(r'(?:bind|catch|capture-bind:|change:)[\w:-]*="{{\s*([\w]+)\.([\w]+)\s*}}"', source):
+        wxs_source = wxs_modules.get(module_name, "")
+        if not re.search(r"\b" + re.escape(handler) + r"\s*:\s*" + re.escape(handler) + r"\b", wxs_source) or not re.search(r"function\s+" + re.escape(handler) + r"\s*\(", wxs_source):
+            raise ValueError(f"Missing exported WXS handler {module_name}.{handler} in {file}")
     for event, handler in re.findall(r'((?:bind|catch)(?::|[a-z])[\w-]*)="([A-Za-z_][\w]*)"', source):
         if not re.search(r"\b" + re.escape(handler) + r"\s*\(", ts):
             raise ValueError(f"Missing event handler {event}={handler} in {file}")

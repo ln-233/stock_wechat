@@ -1,0 +1,49 @@
+{
+  "appId": "wx97ea4f727c0f951e",
+  "key": "stock.wechat.v1",
+  "checksum": "78659af5",
+  "schemaVersion": 1,
+  "metadata": {
+    "revision": 8,
+    "nextIds": {
+      "stockOverviews": 5,
+      "buyRecords": 45,
+      "sellRecords": 23,
+      "parameterRecords": 5
+    }
+  },
+  "asset": {
+    "id": 4,
+    "stockName": "UI_TEST_PERSISTENCE",
+    "archived": 0,
+    "dr": 0,
+    "createdAt": "2026-10-02T00:07:17.345",
+    "updatedAt": "2026-10-02T00:09:32.506"
+  },
+  "parameterRecords": [
+    {
+      "id": 4,
+      "overviewId": 4,
+      "annualPercentageRate": 0.15,
+      "dropStep": 0.97,
+      "dr": 0,
+      "createdAt": "2026-10-02T00:07:17.345",
+      "updatedAt": "2026-10-02T00:07:17.345"
+    }
+  ],
+  "buyRecords": [
+    {
+      "id": 44,
+      "overviewId": 4,
+      "buyDate": "2026.10.02",
+      "buyPrice": 10,
+      "sellPrice": 10.125,
+      "residualQuantity": 100,
+      "nextBuyPrice": 9.82125,
+      "dr": 0,
+      "createdAt": "2026-10-02T00:09:32.506",
+      "updatedAt": "2026-10-02T00:09:32.506"
+    }
+  ],
+  "sellRecords": []
+}

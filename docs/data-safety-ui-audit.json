@@ -1,0 +1,443 @@
+{
+  "date": "2026-10-04",
+  "status": "DATA SAFETY UI OPTIMIZATION CODE COMPLETE",
+  "review": "WAITING FOR USER TRUE DEVICE UI REVIEW",
+  "scope": "UI / INFORMATION HIERARCHY ONLY",
+  "root": "G:/Project/stock_wechat",
+  "counts": {
+    "beforeFiles": 824,
+    "afterFiles": 854,
+    "added": 30,
+    "modified": 8,
+    "deleted": 0,
+    "productionAdded": 1,
+    "productionModified": 3,
+    "frozenCoreModified": 0,
+    "snapshotV2Modified": 0,
+    "repositoryModified": 0,
+    "storageModified": 0,
+    "csvExportShareModified": 0,
+    "drawerModified": 0,
+    "homeModified": 0,
+    "fontPreferenceModified": 0,
+    "flutterOriginalAgentWrites": 0
+  },
+  "files": {
+    "added": [
+      {
+        "path": "docs/data-safety-ui-audit.json",
+        "beforeSha": null,
+        "afterSha": null
+      },
+      {
+        "path": "docs/data-safety-ui-baseline.json",
+        "beforeSha": null,
+        "afterSha": "9D868F7F5614AF5BF6E93A07E4D4079BEF072C6E34323C314BCBB814B6C6228C"
+      },
+      {
+        "path": "docs/data-safety-ui-build.log",
+        "beforeSha": null,
+        "afterSha": "9383C45D86F0BDF9DF8C17AF6EA69FF3F94AF1B722829EAB61B5F3D10CCF2C3B"
+      },
+      {
+        "path": "docs/data-safety-ui-file-inventory.md",
+        "beforeSha": null,
+        "afterSha": null
+      },
+      {
+        "path": "docs/data-safety-ui-regression-results.json",
+        "beforeSha": null,
+        "afterSha": "120C201F4DAEB96FD35F19348B755CA21CF30509A115A1A27EEA0B6E0727B8DD"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-acceptance.log",
+        "beforeSha": null,
+        "afterSha": "2B840BBA874203EC3A2D25F45EF73BCE50DCF76302A00A40D1F379869D75829C"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-batch02-revision01.log",
+        "beforeSha": null,
+        "afterSha": "20FA73153581754162FF8CD29705D15A0799BF1B16557FFEEA31D62E57B93A0C"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-csv-import.log",
+        "beforeSha": null,
+        "afterSha": "14875FCFF2F0ED9EF9073A8FE61CE78F3CAB1FC02A8DCC9F0535B6123E907EC3"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-drawer-interaction.log",
+        "beforeSha": null,
+        "afterSha": "E7BB9BDC0E49BBDEAB200758AEEC85B9A9730F958292338F11B155331DC3B9D7"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-drawer-revision02.log",
+        "beforeSha": null,
+        "afterSha": "7FE71115DFFF79448128FF95A819F9EEAF4FAE871145B9D91BB74F73EE7569E6"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-drawer-swipe.log",
+        "beforeSha": null,
+        "afterSha": "B26FE6EC9993AC562F613C375085B94AC1C70D222CE4FCF973823352250BC4C9"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-filter-motion.log",
+        "beforeSha": null,
+        "afterSha": "18B1A2852EA65B244465BF0753DE9DBC04108D574FCB281EF9817CF0F1D1A9B3"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-font-settings.log",
+        "beforeSha": null,
+        "afterSha": "E76F42F4E329949CD7BD8BF9F7A9079006773CCFF2866CA51835068C39383013"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-phase2b.log",
+        "beforeSha": null,
+        "afterSha": "FE2EEFB881F39DB30533892D47C79FD67038A75D6CDDC96B89BF50D69CD70105"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-phase2c.log",
+        "beforeSha": null,
+        "afterSha": "0A1BBB52241D7DC966D344B66E359A16F87298701D5A70FC47126051EEC7E6AA"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-phase2d-a.log",
+        "beforeSha": null,
+        "afterSha": "8D94441D70F54DFB93015460D8AEB1D1F4CF962AEB57B2E624A6034005BEFB99"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-storage-v2.log",
+        "beforeSha": null,
+        "afterSha": "B3AA58EDF120C1758A8BF6D877F9DFCCF643992EE54B74F641B0BCD413D01CF6"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-ui-optimization.log",
+        "beforeSha": null,
+        "afterSha": "545203BF861E5CE1FF39D8AA21A35F13B0DC07A629D74A9E6E630194B38031E5"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-ui-system.log",
+        "beforeSha": null,
+        "afterSha": "3087E2AA638DCFA0D5C8C90F6C8E0EA80E6FBD60AB2F04C42398BF26F3F89F9C"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-ui.log",
+        "beforeSha": null,
+        "afterSha": "0731033CD6E86693650CD5C63B271ED3A969A3D92E7C132AC35E4C47FD905FDF"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test-ux-polish.log",
+        "beforeSha": null,
+        "afterSha": "8FF166F913253283B9C9D5B1A3C2AFCF29AE379B95F66CBF8C6F082F1505624B"
+      },
+      {
+        "path": "docs/data-safety-ui-regression-test.log",
+        "beforeSha": null,
+        "afterSha": "84C655972DD9858854E0E73A20824BAD26B7D59BA0B97397F4EAFCA8EFA99E58"
+      },
+      {
+        "path": "docs/data-safety-ui-report.md",
+        "beforeSha": null,
+        "afterSha": "D92EFF44F50C7DC5E82E75C98633953B82929402E1D414A371939B9F900536DC"
+      },
+      {
+        "path": "docs/data-safety-ui-resource-check.json",
+        "beforeSha": null,
+        "afterSha": "D3BAA62FDCDA9E52C0F0662632AEAC869A81BD154912E26FC4103792119A5A58"
+      },
+      {
+        "path": "docs/data-safety-ui-test-results.json",
+        "beforeSha": null,
+        "afterSha": "580BD6AEFE0A962B9F3C693B57A65147F6BA49F890450FEA4B2E6198F2A94467"
+      },
+      {
+        "path": "docs/data-safety-ui-test.log",
+        "beforeSha": null,
+        "afterSha": "DDEF9AB5320BAB41C07BD6EC066E6B3AC52945ABFBBECC9ADEE55FE6D7029F81"
+      },
+      {
+        "path": "docs/data-safety-ui-typecheck.log",
+        "beforeSha": null,
+        "afterSha": "07F3DAE9D919D72C7B69BB7C213B1E4E84C00164CF3D3F3AA9AE227A7B5B6A0C"
+      },
+      {
+        "path": "miniprogram/ui-adapter/data-safety-presentation.ts",
+        "beforeSha": null,
+        "afterSha": "4F5509DE6CE090B65FCDE576C610B2023A54C1936702FC482D877B330E3ADBDC"
+      },
+      {
+        "path": "tests/data-safety-ui-source.cjs",
+        "beforeSha": null,
+        "afterSha": "951294E9BC6C340939D1567DCEB39B3CE3B11755F3116185A0CAAD2A7E15B925"
+      },
+      {
+        "path": "tests/data-safety-ui.cjs",
+        "beforeSha": null,
+        "afterSha": "90EBBB18B59597395D81829835944B72AE61B845E94CF96DD9593CE470BAA486"
+      }
+    ],
+    "modified": [
+      {
+        "path": "AGENTS.md",
+        "beforeSha": "68BC0F76B527E6399234BE6CA4B64C4B9E611B5A333B92BAA178B8139E7ED1EF",
+        "afterSha": "4422D9080E69E7720C11D83AC852CE895E59DF2D94182E0F826AA5A0A4D305FA"
+      },
+      {
+        "path": "docs/UI_SPEC.md",
+        "beforeSha": "74341C0C92D9BBA35880D1560B2F28AD49EFA795B14BFD13E8F1CA89FEA326B7",
+        "afterSha": "3B3E68DF66724CF41704801CB951A727E078FE8230C100AF6C4007DA051E9352"
+      },
+      {
+        "path": "docs/component-inventory.md",
+        "beforeSha": "E6B8E669ED1C8EE5B826D0B6FC1598CA0DC6327AD5A7795DED08D93E2284143D",
+        "afterSha": "6E2069D0616253DC62B5359CF27DED0E5EB038F0CE0D7C2AB7AA0D3548709A40"
+      },
+      {
+        "path": "miniprogram/pages/data-safety/index.ts",
+        "beforeSha": "935069BFE449D6C717E94CFD7282C41474CAD956B4DD9E29ABA0A82A410020EF",
+        "afterSha": "855899303FB4B65D3FA1765AD79934328010EC0D822B61ADBDA1EB28314F407A"
+      },
+      {
+        "path": "miniprogram/pages/data-safety/index.wxml",
+        "beforeSha": "41C315BCBC33A79AD6A522F45D3707496F357D33492A74229D47C0D609BD3712",
+        "afterSha": "D0C8795F0C8F1B1BECF53A1B20D4ED07CBCA82AA8C9454C327A7075F25C477A2"
+      },
+      {
+        "path": "miniprogram/pages/data-safety/index.wxss",
+        "beforeSha": "CF2073EADB9694182C723CBDE45E9A6BAAE0F7BD8AE0CD7D7D9F9C50D9D1D0D3",
+        "afterSha": "EADB1C8BF061E591E9B47C285958FAA5AB4A3AA3E10B359D9792EC5ADD5EA430"
+      },
+      {
+        "path": "tests/storage-v2-legacy.cjs",
+        "beforeSha": "DC222B8239BEC8BB19BC8910AADCBE142BA089A210249303CC6E09B1252B2BC7",
+        "afterSha": "DE9AE2EF71C3C0BA3764A6E8CBC30CCC125568C6529EF77A629C8C888700BB9C"
+      },
+      {
+        "path": "tests/storage-v2.cjs",
+        "beforeSha": "0D2CF3E984F956652A97B2606639C8BD46FB184891315BF415CDA41967090A15",
+        "afterSha": "07F891A27BC9F281D2ED4B8FCA8814A2C073F80356B9CF9A657C5CAC9FE1F400"
+      }
+    ],
+    "deleted": [],
+    "selfHashExclusion": "Audit/inventory list themselves without recursively hashing their own bytes"
+  },
+  "protectedProduction": {
+    "miniprogram\\ui-adapter\\drawer-presentation.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\loading-presentation.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\history-danger.svg": "UNCHANGED",
+    "miniprogram\\assets\\icons\\search.svg": "UNCHANGED",
+    "miniprogram\\pages\\home\\index.wxml": "UNCHANGED",
+    "miniprogram\\services\\ui-detail-service.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\import-file-picker.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\chevron-right--text.png": "UNCHANGED",
+    "miniprogram\\components\\flutter-drawer\\index.ts": "UNCHANGED",
+    "miniprogram\\services\\verified-transfer-service.ts": "UNCHANGED",
+    "miniprogram\\components\\asset-card\\index.wxml": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\error-triangle--danger.png": "UNCHANGED",
+    "miniprogram\\utils\\flutter-csv-export.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\settings.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\folder--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\star-filled--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\archive-primary.svg": "UNCHANGED",
+    "miniprogram\\utils\\verification-file.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\add--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\trend-primary.svg": "UNCHANGED",
+    "miniprogram\\formatters\\display.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\rollback--danger.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\wallet.svg": "UNCHANGED",
+    "miniprogram\\pages\\asset-detail\\index.json": "UNCHANGED",
+    "miniprogram\\sitemap.json": "UNCHANGED",
+    "miniprogram\\components\\flutter-drawer\\index.wxss": "UNCHANGED",
+    "miniprogram\\pages\\asset-detail\\index.wxss": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\index.wxml": "UNCHANGED",
+    "miniprogram\\components\\flutter-nav\\index.wxml": "UNCHANGED",
+    "miniprogram\\pages\\settings\\index.json": "UNCHANGED",
+    "miniprogram\\pages\\asset-detail\\index.wxml": "UNCHANGED",
+    "miniprogram\\utils\\format.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\refresh.svg": "UNCHANGED",
+    "miniprogram\\view-model\\home.ts": "UNCHANGED",
+    "miniprogram\\domain\\regression.ts": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\index.json": "UNCHANGED",
+    "miniprogram\\components\\asset-card\\index.json": "UNCHANGED",
+    "miniprogram\\styles\\tokens.wxss": "UNCHANGED",
+    "miniprogram\\storage\\snapshot-v2-codec.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\export.svg": "UNCHANGED",
+    "miniprogram\\ui-adapter\\import-preflight.ts": "UNCHANGED",
+    "miniprogram\\pages\\home\\index.json": "UNCHANGED",
+    "miniprogram\\assets\\icons\\menu.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\filter--muted.png": "UNCHANGED",
+    "miniprogram\\storage\\snapshot.ts": "UNCHANGED",
+    "miniprogram\\view-model\\history.ts": "UNCHANGED",
+    "miniprogram\\pages\\sell-history\\index.wxss": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\close--muted.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\check--success.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\time--muted.png": "UNCHANGED",
+    "miniprogram\\storage\\snapshot-v2-reconcile.ts": "UNCHANGED",
+    "miniprogram\\services\\import-readback.ts": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\config.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\upload--primary.png": "UNCHANGED",
+    "miniprogram\\ui-adapter\\reopen-navigation.ts": "UNCHANGED",
+    "miniprogram\\storage\\snapshot-v2-store.ts": "UNCHANGED",
+    "miniprogram\\pages\\cleared-assets\\index.wxss": "UNCHANGED",
+    "miniprogram\\pages\\cleared-assets\\index.wxml": "UNCHANGED",
+    "miniprogram\\pages\\verify\\index.wxss": "UNCHANGED",
+    "miniprogram\\components\\flutter-nav\\index.json": "UNCHANGED",
+    "miniprogram\\components\\cleared-asset-card\\index.wxml": "UNCHANGED",
+    "miniprogram\\assets\\icons\\archive.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\ellipsis--text.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\trend-white.svg": "UNCHANGED",
+    "miniprogram\\models\\validate.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\arrow-left--text.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\search--muted.png": "UNCHANGED",
+    "miniprogram\\components\\flutter-nav\\index.wxss": "UNCHANGED",
+    "miniprogram\\app.wxss": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\refresh--text.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\auto-graph-white.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\chevron-right--muted.png": "UNCHANGED",
+    "miniprogram\\app.ts": "UNCHANGED",
+    "miniprogram\\components\\asset-card\\index.wxss": "UNCHANGED",
+    "miniprogram\\ui-adapter\\ui-preferences.ts": "UNCHANGED",
+    "miniprogram\\domain\\prices.ts": "UNCHANGED",
+    "miniprogram\\pages\\settings\\index.wxml": "UNCHANGED",
+    "miniprogram\\services\\ui-context.ts": "UNCHANGED",
+    "miniprogram\\storage\\snapshot-state-store.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\operation-form.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\navigation-layout.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\plus.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\edit--text.png": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\index.ts": "UNCHANGED",
+    "miniprogram\\pages\\cleared-assets\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\folder-import--primary.png": "UNCHANGED",
+    "miniprogram\\utils\\date.ts": "UNCHANGED",
+    "miniprogram\\services\\app-environment.ts": "UNCHANGED",
+    "miniprogram\\components\\cleared-asset-card\\index.json": "UNCHANGED",
+    "miniprogram\\pages\\cleared-assets\\index.json": "UNCHANGED",
+    "miniprogram\\services\\storage-namespaces.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\star.svg": "UNCHANGED",
+    "miniprogram\\pages\\settings\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\undo-danger.svg": "UNCHANGED",
+    "miniprogram\\storage\\adapter.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\calendar.svg": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\add--white.png": "UNCHANGED",
+    "miniprogram\\pages\\sell-history\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\more.svg": "UNCHANGED",
+    "miniprogram\\services\\data-safety-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\settings\\index.wxss": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\download--primary.png": "UNCHANGED",
+    "miniprogram\\components\\flutter-drawer\\swipe.wxs": "UNCHANGED",
+    "miniprogram\\domain\\queries.ts": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\index.wxss": "UNCHANGED",
+    "miniprogram\\models\\state.ts": "UNCHANGED",
+    "miniprogram\\domain\\operations.ts": "UNCHANGED",
+    "miniprogram\\services\\asset-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\sell-history\\index.wxml": "UNCHANGED",
+    "miniprogram\\view-model\\detail.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\view-list--text.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\info.svg": "UNCHANGED",
+    "miniprogram\\pages\\verify\\index.json": "UNCHANGED",
+    "miniprogram\\components\\asset-card\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\history--danger.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\back.svg": "UNCHANGED",
+    "miniprogram\\ui-adapter\\export-file-port.ts": "UNCHANGED",
+    "miniprogram\\components\\flutter-nav\\index.ts": "UNCHANGED",
+    "miniprogram\\app.json": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\history--white.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\folder-export--primary.png": "UNCHANGED",
+    "miniprogram\\repositories\\asset-repository.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\star--text.png": "UNCHANGED",
+    "miniprogram\\ui-adapter\\share-file-cancel.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\delete--danger.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\LICENSE.txt": "UNCHANGED",
+    "miniprogram\\pages\\add-asset\\index.ts": "UNCHANGED",
+    "miniprogram\\storage\\snapshot-v2-migration.ts": "UNCHANGED",
+    "miniprogram\\pages\\add-asset\\index.wxml": "UNCHANGED",
+    "miniprogram\\pages\\asset-detail\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\setting--primary.png": "UNCHANGED",
+    "miniprogram\\ui-adapter\\font-profiles.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\font-presentation.ts": "UNCHANGED",
+    "miniprogram\\components\\flutter-drawer\\index.json": "UNCHANGED",
+    "miniprogram\\services\\ui-asset-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\verify\\index.ts": "UNCHANGED",
+    "miniprogram\\services\\csv-export-service.ts": "UNCHANGED",
+    "miniprogram\\ui-adapter\\data-safety-navigation.ts": "UNCHANGED",
+    "miniprogram\\assets\\icons\\warning.svg": "UNCHANGED",
+    "miniprogram\\services\\verification-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\sell-history\\index.json": "UNCHANGED",
+    "miniprogram\\assets\\icons\\update.svg": "UNCHANGED",
+    "miniprogram\\utils\\flutter-csv.ts": "UNCHANGED",
+    "miniprogram\\services\\ui-history-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\add-asset\\index.wxss": "UNCHANGED",
+    "miniprogram\\components\\app-icon\\resolve.ts": "UNCHANGED",
+    "miniprogram\\pages\\add-asset\\index.json": "UNCHANGED",
+    "miniprogram\\pages\\verify\\index.wxml": "UNCHANGED",
+    "miniprogram\\assets\\icons\\star-outline.svg": "UNCHANGED",
+    "miniprogram\\services\\formal-csv-import-service.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\error-circle--danger.png": "UNCHANGED",
+    "miniprogram\\storage\\migrations.ts": "UNCHANGED",
+    "miniprogram\\components\\cleared-asset-card\\index.wxss": "UNCHANGED",
+    "miniprogram\\services\\snapshot-recovery-service.ts": "UNCHANGED",
+    "miniprogram\\pages\\data-safety\\index.json": "UNCHANGED",
+    "miniprogram\\pages\\home\\index.wxss": "UNCHANGED",
+    "miniprogram\\pages\\home\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\info-circle-filled--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\history--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\icons\\layers.svg": "UNCHANGED",
+    "miniprogram\\components\\flutter-drawer\\index.wxml": "UNCHANGED",
+    "miniprogram\\assets\\icons\\import.svg": "UNCHANGED",
+    "miniprogram\\services\\import-debug.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\calendar--muted.png": "UNCHANGED",
+    "miniprogram\\components\\cleared-asset-card\\index.ts": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\file--primary.png": "UNCHANGED",
+    "miniprogram\\assets\\tdesign\\refresh--primary.png": "UNCHANGED"
+  },
+  "stopHistory": {
+    "docs/phase2d-plan.md": {
+      "actual": "016DC996B1314B8645C18A04FB134FB732953D4478F7BA97CED5432832B10796",
+      "status": "UNCHANGED"
+    },
+    "docs/phase2d-report.md": {
+      "actual": "87C64FE64F4F0BD9E38B1E789A608917A100D8BD2CDF126A9142DBEEF8FC2DD7",
+      "status": "UNCHANGED"
+    },
+    "docs/data-safety-model.md": {
+      "actual": "EDD4E7E880D6E2E5139EA9F6F3CA9741C6E935F4ACB6F418AFDE7BC6CDF7A268",
+      "status": "UNCHANGED"
+    },
+    "docs/csv-export-format.md": {
+      "actual": "B3C2AD824270E23790CA8AF7DD74A17C2A688F8F80AE5420E63FD4E536744667",
+      "status": "UNCHANGED"
+    }
+  },
+  "priorSnapshotV2Audits": "original SHA unchanged; current UI baseline is separate",
+  "tests": {
+    "existingV1Regression": {
+      "passed": 794,
+      "failed": 0,
+      "note": "versioned V1 runtime/static regressions, not all tests on V2"
+    },
+    "actualSnapshotV2": {
+      "passed": 266,
+      "failed": 0
+    },
+    "newUiLiveCallbacks": {
+      "passed": 52,
+      "failed": 0
+    },
+    "total": 1112,
+    "typeScriptStrict": "PASS",
+    "resourceCheck": {
+      "status": "PASS",
+      "pages": 8,
+      "wxmlFiles": 13
+    }
+  },
+  "presentation": {
+    "internalEnumRendered": false,
+    "normalDiagnostics": false,
+    "abnormalCapabilitiesRemoved": 0,
+    "normalRestore": "secondary outlined native button / original native Modal callback",
+    "details": "original four-table readonly counts",
+    "fontValidation": "levels 1/3/5 tokens and static flow budgets; native layout remains pending"
+  },
+  "computerUse": "NONE",
+  "trueDeviceVisualPassClaimed": false
+}

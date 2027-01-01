@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-03",
+  "scope": "Static migration audit; no tests or GUI executed",
+  "flutter": {
+    "modified": [],
+    "added": [],
+    "removed": []
+  },
+  "wechatOutsideDocs": {
+    "modified": [],
+    "added": [],
+    "removed": []
+  }
+}

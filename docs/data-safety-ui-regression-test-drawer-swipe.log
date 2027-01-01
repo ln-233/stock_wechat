@@ -1,0 +1,11 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:drawer-swipe
+> npm run build:test && node tests/drawer-swipe.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"Drawer Swipe-to-Close (dormant model regression; live swipe suspended)","total":32,"passed":32,"failed":0}

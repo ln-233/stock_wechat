@@ -1,0 +1,38 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ui
+> npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[CSV_IMPORT] transfer commit { started: true, targetNamespace: 'stock.wechat.v1' }
+[CSV_IMPORT] transfer readback {
+  namespace: 'stock.wechat.v1',
+  schemaVersion: 1,
+  assetCount: 1,
+  buyCount: 0,
+  sellCount: 0,
+  parameterCount: 1
+}
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[CSV_IMPORT] transfer commit { started: true, targetNamespace: 'stock.wechat.v1' }
+{"total":41,"passed":41,"failed":0}
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+{"phase":"2A-R","total":6,"passed":6,"failed":0}

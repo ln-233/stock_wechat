@@ -1,0 +1,11 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ui-optimization
+> npm run build:test && node tests/ui-optimization.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"UI Optimization Batch 01 + Batch 02 regression","total":62,"passed":62,"failed":0}

@@ -1,0 +1,50 @@
+<view class="safety-page" style="{{fontStyle}}">
+  <flutter-nav title="{{title}}" back="{{true}}" busy="{{busy}}" font-style="{{fontStyle}}" bind:back="back" />
+  <view class="safety-content">
+    <view class="safety-card">
+      <view class="safety-title">外部备份</view>
+      <view class="safety-description">建议定期导出 CSV 保存到微信之外。</view>
+      <view class="safety-description">包含全部资产和历史记录。</view>
+      <view wx:if="{{sourceError}}" class="error">{{sourceError}}</view>
+      <view wx:if="{{generatedSummary || summary}}" class="summary-panel">
+        <view class="summary-cell"><text class="summary-label">资产</text><text class="summary-value">{{generatedSummary ? generatedSummary.counts.stock_overview : summary.counts.stock_overview}}</text></view>
+        <view class="summary-cell"><text class="summary-label">买入记录</text><text class="summary-value">{{generatedSummary ? generatedSummary.counts.buy_record : summary.counts.buy_record}}</text></view>
+        <view class="summary-cell"><text class="summary-label">卖出记录</text><text class="summary-value">{{generatedSummary ? generatedSummary.counts.sell_record : summary.counts.sell_record}}</text></view>
+        <view class="summary-cell"><text class="summary-label">参数记录</text><text class="summary-value">{{generatedSummary ? generatedSummary.counts.parameter_record : summary.counts.parameter_record}}</text></view>
+      </view>
+      <button class="primary safety-button" bindtap="generate" disabled="{{busy || !ready || !outletAvailable}}" loading="{{exportState === 'GENERATING'}}">导出 CSV</button>
+      <view wx:if="{{!outletAvailable}}" class="safety-description">当前微信文件出口不可用，请更新微信后重试。</view>
+      <view wx:if="{{fileName}}" class="file-result">
+        <view class="file-name">{{fileName}}</view>
+        <view class="file-status">{{fileStatus}}</view>
+        <view wx:if="{{!externalReady}}" class="safety-description">文件生成后，请通过下方文件出口转发并保存。</view>
+        <button class="safety-button" bindtap="shareFile" disabled="{{busy || !outletAvailable}}" loading="{{exportState === 'SHARING'}}">{{exportState === 'EXTERNAL_BACKUP_READY' ? '再次发送' : exportState === 'SHARE_FAILED' ? '重新发送' : '发送 CSV 文件'}}</button>
+      </view>
+      <view wx:if="{{notice}}" class="safety-description">{{notice}}</view>
+      <view wx:if="{{error}}" class="error">{{error}}</view>
+      <view class="safety-caption">本机仅保留最近 3 份导出文件，长期备份请自行保存。</view>
+    </view>
+    <view wx:if="{{!exportOnly}}" class="safety-card">
+      <view class="point-heading">
+        <view class="safety-title">本机恢复点</view>
+        <text class="point-chip {{recoveryUi.chipTone}}">{{recoveryUi.chip}}</text>
+      </view>
+      <view class="safety-description">{{recoveryUi.description}}</view>
+      <view class="point-health">{{recoveryUi.stateLabel}}</view>
+      <button wx:if="{{recoveryUi.showDetails}}" class="text-button point-details" bindtap="previewPrevious" aria-expanded="{{previousExpanded}}">{{previousExpanded ? '收起详情' : '查看详情'}}</button>
+      <view wx:if="{{previousExpanded && previous.status === 'VALID'}}" class="summary-panel">
+        <view class="summary-cell"><text class="summary-label">资产</text><text class="summary-value">{{previous.summary.counts.stock_overview}}</text></view>
+        <view class="summary-cell"><text class="summary-label">买入记录</text><text class="summary-value">{{previous.summary.counts.buy_record}}</text></view>
+        <view class="summary-cell"><text class="summary-label">卖出记录</text><text class="summary-value">{{previous.summary.counts.sell_record}}</text></view>
+        <view class="summary-cell"><text class="summary-label">参数记录</text><text class="summary-value">{{previous.summary.counts.parameter_record}}</text></view>
+      </view>
+      <button wx:if="{{canRestore}}" class="safety-button point-restore" bindtap="restorePrevious" disabled="{{busy}}">恢复上一版本</button>
+      <view wx:if="{{recoveryUi.showDiagnostics}}" class="point-diagnostics">
+        <button class="safety-button" bindtap="reconcileSnapshot" disabled="{{busy}}">重新核对本地数据</button>
+        <button wx:if="{{canRestoreLegacy}}" class="safety-button" bindtap="restoreLegacyPrevious" disabled="{{busy}}">核对并恢复旧版上一版本</button>
+        <button wx:if="{{snapshotLocked && recoveryCandidates.length}}" class="safety-button" bindtap="selectRecovery" disabled="{{busy}}">核对并选择恢复版本</button>
+        <button wx:if="{{snapshotLocked}}" class="safety-button" bindtap="chooseRecoveryCsv" disabled="{{busy}}">从外部 CSV 核对恢复</button>
+      </view>
+    </view>
+  </view>
+</view>

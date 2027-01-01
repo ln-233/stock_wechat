@@ -1,0 +1,534 @@
+{
+  "family": "TDesign Icons",
+  "version": "0.4.7",
+  "renderer": "@resvg/resvg-js@2.6.2",
+  "pixels": 192,
+  "source": "https://github.com/Tencent/tdesign-icons",
+  "license": "MIT",
+  "semantics": {
+    "add": {
+      "name": "add",
+      "level": "action",
+      "tone": "white",
+      "sources": {
+        "white": "/assets/tdesign/add--white.png",
+        "primary": "/assets/tdesign/add--primary.png"
+      }
+    },
+    "delete": {
+      "name": "delete",
+      "level": "sm",
+      "tone": "danger",
+      "sources": {
+        "danger": "/assets/tdesign/delete--danger.png"
+      }
+    },
+    "edit": {
+      "name": "edit",
+      "level": "sm",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/edit--text.png"
+      }
+    },
+    "back": {
+      "name": "arrow-left",
+      "level": "navigation",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/arrow-left--text.png"
+      }
+    },
+    "forward": {
+      "name": "chevron-right",
+      "level": "sm",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/chevron-right--muted.png",
+        "text": "/assets/tdesign/chevron-right--text.png"
+      }
+    },
+    "more": {
+      "name": "ellipsis",
+      "level": "sm",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/ellipsis--text.png"
+      }
+    },
+    "history": {
+      "name": "history",
+      "level": "sm",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/history--primary.png",
+        "white": "/assets/tdesign/history--white.png",
+        "danger": "/assets/tdesign/history--danger.png"
+      }
+    },
+    "undo": {
+      "name": "rollback",
+      "level": "sm",
+      "tone": "danger",
+      "sources": {
+        "danger": "/assets/tdesign/rollback--danger.png"
+      }
+    },
+    "setting": {
+      "name": "setting",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/setting--primary.png"
+      }
+    },
+    "search": {
+      "name": "search",
+      "level": "lg",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/search--muted.png"
+      }
+    },
+    "refresh": {
+      "name": "refresh",
+      "level": "navigation",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/refresh--text.png"
+      }
+    },
+    "info": {
+      "name": "info-circle-filled",
+      "level": "xs",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/info-circle-filled--primary.png"
+      }
+    },
+    "warning": {
+      "name": "error-triangle",
+      "level": "sm",
+      "tone": "danger",
+      "sources": {
+        "danger": "/assets/tdesign/error-triangle--danger.png"
+      }
+    },
+    "calendar": {
+      "name": "calendar",
+      "level": "sm",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/calendar--muted.png"
+      }
+    },
+    "star": {
+      "name": "star",
+      "level": "navigation",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/star--text.png"
+      }
+    },
+    "star-selected": {
+      "name": "star-filled",
+      "level": "navigation",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/star-filled--primary.png"
+      }
+    },
+    "upload": {
+      "name": "upload",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/upload--primary.png"
+      }
+    },
+    "download": {
+      "name": "download",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/download--primary.png"
+      }
+    },
+    "import": {
+      "name": "folder-import",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/folder-import--primary.png"
+      }
+    },
+    "export": {
+      "name": "folder-export",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/folder-export--primary.png"
+      }
+    },
+    "file": {
+      "name": "file",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/file--primary.png"
+      }
+    },
+    "archive": {
+      "name": "folder",
+      "level": "xl",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/folder--primary.png"
+      }
+    },
+    "check": {
+      "name": "check",
+      "level": "control",
+      "tone": "success",
+      "sources": {
+        "success": "/assets/tdesign/check--success.png"
+      }
+    },
+    "error": {
+      "name": "error-circle",
+      "level": "sm",
+      "tone": "danger",
+      "sources": {
+        "danger": "/assets/tdesign/error-circle--danger.png"
+      }
+    },
+    "close": {
+      "name": "close",
+      "level": "md",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/close--muted.png"
+      }
+    },
+    "menu": {
+      "name": "view-list",
+      "level": "navigation",
+      "tone": "text",
+      "sources": {
+        "text": "/assets/tdesign/view-list--text.png"
+      }
+    },
+    "update": {
+      "name": "refresh",
+      "level": "action",
+      "tone": "primary",
+      "sources": {
+        "primary": "/assets/tdesign/refresh--primary.png"
+      }
+    },
+    "time": {
+      "name": "time",
+      "level": "sm",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/time--muted.png"
+      }
+    },
+    "filter": {
+      "name": "filter",
+      "level": "sm",
+      "tone": "muted",
+      "sources": {
+        "muted": "/assets/tdesign/filter--muted.png"
+      }
+    }
+  },
+  "colors": {
+    "text": "#172033",
+    "muted": "#7B8499",
+    "primary": "#4F63F6",
+    "danger": "#FF4D67",
+    "success": "#12A66A",
+    "white": "#FFFFFF"
+  },
+  "levels": {
+    "xs": 32,
+    "sm": 36,
+    "control": 40,
+    "md": 44,
+    "action": 48,
+    "lg": 52,
+    "xl": 68,
+    "display": 104,
+    "navigation": 52
+  },
+  "resources": [
+    {
+      "file": "add--white.png",
+      "name": "add",
+      "tone": "white",
+      "sourceHash": "9291461518103d5f1f0c9957c2e9c52f78efae3ea1093b215bf5c745d4db7bbf",
+      "pngHash": "fa78f12ab728bb5c17ca69d6d35ffb6fc320e802822217ca0c740f8741005897",
+      "bytes": 1232
+    },
+    {
+      "file": "add--primary.png",
+      "name": "add",
+      "tone": "primary",
+      "sourceHash": "9291461518103d5f1f0c9957c2e9c52f78efae3ea1093b215bf5c745d4db7bbf",
+      "pngHash": "1d2ddbb8f0e73e087b70cdee9d1d70161f4a7059aa174ba6f90e4c0295f37dbc",
+      "bytes": 904
+    },
+    {
+      "file": "delete--danger.png",
+      "name": "delete",
+      "tone": "danger",
+      "sourceHash": "49e1d88c0f6975e10501eb3a8416f62d0e0dd457086744196e3dffff7627f0f9",
+      "pngHash": "081dea8ec368cced932c7d17f96aebfb16d7b38c204282a936d28aaf51ecb22f",
+      "bytes": 1835
+    },
+    {
+      "file": "edit--text.png",
+      "name": "edit",
+      "tone": "text",
+      "sourceHash": "51ca1f8f495e68e65a0d6e5be375d74d9177484691185bfeb3a8c375fe9b3035",
+      "pngHash": "3567b9d739bddc9c4550e543d899ed6a8cf62d8349bf69b7b9beac88714171fe",
+      "bytes": 2369
+    },
+    {
+      "file": "arrow-left--text.png",
+      "name": "arrow-left",
+      "tone": "text",
+      "sourceHash": "723708a9adff5440b4ddff4097b5f8088e43bbb83221e474140153d9a4fef6e5",
+      "pngHash": "31ea5eea08478a878e41275b9617e7763a0a5ef32ef833083714eb720ac148d0",
+      "bytes": 1087
+    },
+    {
+      "file": "chevron-right--muted.png",
+      "name": "chevron-right",
+      "tone": "muted",
+      "sourceHash": "80788c70366ee46585adc4b536cf4e8e429ed7ea43d6fe4c60af738141017c40",
+      "pngHash": "236bb9c6b3bf16325bcfa5dd7022114bd127162fb04bf13953e0688500ec688c",
+      "bytes": 1068
+    },
+    {
+      "file": "chevron-right--text.png",
+      "name": "chevron-right",
+      "tone": "text",
+      "sourceHash": "80788c70366ee46585adc4b536cf4e8e429ed7ea43d6fe4c60af738141017c40",
+      "pngHash": "2d11e62842bb2acf443bdfcb7bce0cd1a7184fc628640187cff4f272d131370d",
+      "bytes": 1068
+    },
+    {
+      "file": "ellipsis--text.png",
+      "name": "ellipsis",
+      "tone": "text",
+      "sourceHash": "bba06a9fb869ac75f9d21bc5b3327a9ce852d8d314981eb6db5015fedc013a9d",
+      "pngHash": "5e0eccd5cc0c1b7ccf03c8e08a7ef21bc4a6eb77d55fddbd2ea40c395323891e",
+      "bytes": 822
+    },
+    {
+      "file": "history--primary.png",
+      "name": "history",
+      "tone": "primary",
+      "sourceHash": "81c8224a4acbdc023392d05cc1d4b173e569720045862418c6069ded851c445f",
+      "pngHash": "0aff610467bd23caf9e4befbbc4c94d7a2b16ec8ed3518a5d07d336b0ce089bd",
+      "bytes": 5009
+    },
+    {
+      "file": "history--white.png",
+      "name": "history",
+      "tone": "white",
+      "sourceHash": "81c8224a4acbdc023392d05cc1d4b173e569720045862418c6069ded851c445f",
+      "pngHash": "67c25cc521df9f6ab5e46690b59e61f58501208f2a400d9715aa75445f3660ff",
+      "bytes": 5258
+    },
+    {
+      "file": "history--danger.png",
+      "name": "history",
+      "tone": "danger",
+      "sourceHash": "81c8224a4acbdc023392d05cc1d4b173e569720045862418c6069ded851c445f",
+      "pngHash": "7f54da770a23a259e92cead3b0cc2902861af769adfe087293f9eefea785f5c1",
+      "bytes": 4736
+    },
+    {
+      "file": "rollback--danger.png",
+      "name": "rollback",
+      "tone": "danger",
+      "sourceHash": "05f29f8cc4de63bbb6548f79dbc915690a2c4f365d28996cc8b257d2f899c9f7",
+      "pngHash": "7b994a09ad9c2ceb9bdeca6c13fa8e6ae3f60924eba8e35abcbbd16882e5ccef",
+      "bytes": 2360
+    },
+    {
+      "file": "setting--primary.png",
+      "name": "setting",
+      "tone": "primary",
+      "sourceHash": "3eebbeb2f67dc2eaadeb0162a9a4d92706bd20a80ee0bdb33a940560e1c1c87b",
+      "pngHash": "5b0b37fe21d6935f5c5b8965a7b93b14ff8abedfe13bc62b337df8e0c325f93b",
+      "bytes": 4962
+    },
+    {
+      "file": "search--muted.png",
+      "name": "search",
+      "tone": "muted",
+      "sourceHash": "d737e86fd1dd18fc0b1acd6f3ef59340c8a070875f2ca8ffd1ad32353f40ed20",
+      "pngHash": "b1ece994a00dfd46d3c6d96a087a87e8c51b45b0b77ff04f33353c57335a54e8",
+      "bytes": 3958
+    },
+    {
+      "file": "refresh--text.png",
+      "name": "refresh",
+      "tone": "text",
+      "sourceHash": "6351a6ccca8d480e5543dabf0f85d197704ba7dbd42e76ec61f9aa45a7b9d3e7",
+      "pngHash": "74d70495d4838e5aa4bd2e8c0ef6fb3dc5f619186afc01acbe1aaf5a47b2cd54",
+      "bytes": 4280
+    },
+    {
+      "file": "info-circle-filled--primary.png",
+      "name": "info-circle-filled",
+      "tone": "primary",
+      "sourceHash": "dfb7b33326a588ef7814cb9223ddf01897c7265d83be36008a94bd84f641e6cf",
+      "pngHash": "30e401cc6ec1baf788db3c4e499c217255d8308b8d929ff6d99593289384cf02",
+      "bytes": 3406
+    },
+    {
+      "file": "error-triangle--danger.png",
+      "name": "error-triangle",
+      "tone": "danger",
+      "sourceHash": "6e5cd040ef335612a9246025910c356102de7d43a316276e2de1a4e4d621f643",
+      "pngHash": "2d5825f0f85c9fbc490d57e3422ba8d0f81a890206d01c6d45c2b383d6c8801d",
+      "bytes": 3999
+    },
+    {
+      "file": "calendar--muted.png",
+      "name": "calendar",
+      "tone": "muted",
+      "sourceHash": "fb61dc18436a8661d1f5d3c054f70657d4968a1ea156293336005e51fc7099fc",
+      "pngHash": "6433b2c1f7251f1fe162e3d90002da9a6da5f052f200ce8a75bd3280e8b96ada",
+      "bytes": 1294
+    },
+    {
+      "file": "star--text.png",
+      "name": "star",
+      "tone": "text",
+      "sourceHash": "3b179127aa4ab25689875ea2364e945ea6c06e66cf3cd27f436646dc3eb90c08",
+      "pngHash": "7a58459fcb1e361cdecb4da686fbd5fb9aed0a85474be85bf0922b7d7ef54de5",
+      "bytes": 4725
+    },
+    {
+      "file": "star-filled--primary.png",
+      "name": "star-filled",
+      "tone": "primary",
+      "sourceHash": "b0119e33bb03147b4f1da78634c5bc94302142b8cd2a6ec349fdac75c4cb518a",
+      "pngHash": "499bf3645c40f64a957c152156f8f8b39c4648a32a6c42a9e6baffff13b3fe6f",
+      "bytes": 3457
+    },
+    {
+      "file": "upload--primary.png",
+      "name": "upload",
+      "tone": "primary",
+      "sourceHash": "cfd1fcd66f5b7f393e3ef17c43d4a05aa6f1ad6e2e7e4c1c814de24d535150d5",
+      "pngHash": "31d4e8164b9ebaa096880e2ad2af0c308ac65b8c8b69c7e77744340342fa73c3",
+      "bytes": 1679
+    },
+    {
+      "file": "download--primary.png",
+      "name": "download",
+      "tone": "primary",
+      "sourceHash": "efb1c94dd1173c682b907afc61a31d6410dc2eb858c21728392ce4c99cc98507",
+      "pngHash": "badca533b6d862f6dcb843e69c741d0299d848745b19fbb7e3e32c8414042d59",
+      "bytes": 1661
+    },
+    {
+      "file": "folder-import--primary.png",
+      "name": "folder-import",
+      "tone": "primary",
+      "sourceHash": "6e9b7c571e83b2d1458a1070b012b91d300e8b9409a181a1612d9e7adf9f946e",
+      "pngHash": "356e5df6c8c764abba42e2841f4cc65862a5c4b257b0278ad50e105f27eb9ba8",
+      "bytes": 1813
+    },
+    {
+      "file": "folder-export--primary.png",
+      "name": "folder-export",
+      "tone": "primary",
+      "sourceHash": "ef88d5720ec8623820e1419b4017bb0270fe6c632bdef12adacbf06668facd6a",
+      "pngHash": "a993779a5b5e7f7113b91a6706de7c05338783677ea80ee4bffb4cbb43e2fdf7",
+      "bytes": 2032
+    },
+    {
+      "file": "file--primary.png",
+      "name": "file",
+      "tone": "primary",
+      "sourceHash": "70fe9c0b5fca0be4deacf6ece4245f7fce4257a17a1d80a9587ba8dd5f6ba4ea",
+      "pngHash": "81e81971c3c2d3af04655fd40d485c689ab78dede2d722c1d49cf25f323542f2",
+      "bytes": 1773
+    },
+    {
+      "file": "folder--primary.png",
+      "name": "folder",
+      "tone": "primary",
+      "sourceHash": "ce18781fc0d8ff58cf007cd5b347abc375ecdab8b77eb6e664e64d76fd4364b0",
+      "pngHash": "26ba9f65d1f81af43c658b3e22e6007fd3ff895993f4e02e4ef2868d8671ecc5",
+      "bytes": 1506
+    },
+    {
+      "file": "check--success.png",
+      "name": "check",
+      "tone": "success",
+      "sourceHash": "0f2d16d30d5b686e640c3a864e4a674a2e79bf716fe16a4d55ef27e8207132a1",
+      "pngHash": "e0edf6fe33ef7cd3bd41424e36e7cdd18a24378a47fd5aab63df2df43c7b684f",
+      "bytes": 1257
+    },
+    {
+      "file": "error-circle--danger.png",
+      "name": "error-circle",
+      "tone": "danger",
+      "sourceHash": "38e420f5f199c3b65b8e70107cf8fec1c16ed5380e5e4b003bc76a33109d086b",
+      "pngHash": "b76b6ea01b87f55355b212085b10eeecb7fc404641cd87f0e905a3ffda9a8915",
+      "bytes": 4703
+    },
+    {
+      "file": "close--muted.png",
+      "name": "close",
+      "tone": "muted",
+      "sourceHash": "3ec4459c663b2e2318cdfaf21a273e42cc1311c49f5a6f9b935a65f5813e89ba",
+      "pngHash": "a06107ef1d321ed9a236bd496786afd2fe07d8b4878e0f75670af2caa725a692",
+      "bytes": 1832
+    },
+    {
+      "file": "view-list--text.png",
+      "name": "view-list",
+      "tone": "text",
+      "sourceHash": "8fb41f772b7451373da161c71d0d6727437c6dcbbd9867e35342674e830786b4",
+      "pngHash": "01e3af9c7a03b97feefbeec07123957caf175baf2a33c1185a27738782a10afb",
+      "bytes": 632
+    },
+    {
+      "file": "refresh--primary.png",
+      "name": "refresh",
+      "tone": "primary",
+      "sourceHash": "6351a6ccca8d480e5543dabf0f85d197704ba7dbd42e76ec61f9aa45a7b9d3e7",
+      "pngHash": "1ca44476f192bbf188c5c036ec5d74d93ce617fa1e2a9b292b4250c4ea22aae2",
+      "bytes": 4179
+    },
+    {
+      "file": "time--muted.png",
+      "name": "time",
+      "tone": "muted",
+      "sourceHash": "52c7fe8db47b96871d233f71e93a4e7810e1fb52d5d287e49e26d80d0503f811",
+      "pngHash": "64a3c9dc41d57bb28eca08f431bcb11753b05f9ad53bcce3dc03189958f0eecb",
+      "bytes": 4947
+    },
+    {
+      "file": "filter--muted.png",
+      "name": "filter",
+      "tone": "muted",
+      "sourceHash": "c68f083b36f4d8984333216bcfe8df107634bd360bb7f13039a29aa7d15cbba5",
+      "pngHash": "94729cb37608f9764087b6ecb5cb4bae021de395ab7f145e08df90837be173e5",
+      "bytes": 2633
+    }
+  ],
+  "pngBytes": 88476,
+  "runtimeNpmDependencies": 0,
+  "devtoolsNpmBuildRequired": false
+}

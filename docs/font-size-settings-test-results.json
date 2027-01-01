@@ -1,0 +1,321 @@
+{
+  "suite": "Font Size Settings",
+  "total": 78,
+  "passed": 78,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Missing preference defaults standard without creating any Storage key",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: null",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: \"broken\"",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: \"{\\\"version\\\":1,\\\"fontSizeLevel\\\":5}\"",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: []",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":2,\"fontSizeLevel\":5}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":0}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":6}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":2.5}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":\"4\"}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":null}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed preference falls back safely: {\"version\":1,\"fontSizeLevel\":null}",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid level 1 loads with matching saved/draft/current profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid level 2 loads with matching saved/draft/current profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid level 3 loads with matching saved/draft/current profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid level 4 loads with matching saved/draft/current profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid level 5 loads with matching saved/draft/current profile",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: 0",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: 6",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: -1",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: 2.5",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: 5",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: NaN",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: Infinity",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid save rejected before any write: undefined",
+      "status": "PASS"
+    },
+    {
+      "name": "Preference read failure cannot stop app launch/configuration",
+      "status": "PASS"
+    },
+    {
+      "name": "Real settings menu is visible outside DEV_ONLY and routes in release",
+      "status": "PASS"
+    },
+    {
+      "name": "Real settings menu is visible outside DEV_ONLY and routes in trial",
+      "status": "PASS"
+    },
+    {
+      "name": "Real settings menu is visible outside DEV_ONLY and routes in develop",
+      "status": "PASS"
+    },
+    {
+      "name": "Develop ordinary-user mode can still open Settings",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings navigation failure clears return marker and displays error",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings route uses existing custom flutter-nav/back with native navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Native discrete slider min=1",
+      "status": "PASS"
+    },
+    {
+      "name": "Native discrete slider max=5",
+      "status": "PASS"
+    },
+    {
+      "name": "Native discrete slider step=1",
+      "status": "PASS"
+    },
+    {
+      "name": "Native discrete slider show-value={{false}}",
+      "status": "PASS"
+    },
+    {
+      "name": "Five labels share track endpoints and evenly spaced zero-width centers",
+      "status": "PASS"
+    },
+    {
+      "name": "Changing draft only updates Preview; saved page/global/storage stay unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate slider events do not generate redundant setData",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid slider values cannot replace valid draft",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore Standard changes draft/preview only, including overriding a large saved parent",
+      "status": "PASS"
+    },
+    {
+      "name": "Back discards pending edits; next entry reloads saved value",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview has eight semantic layers and literal demo only, no business reads/routes",
+      "status": "PASS"
+    },
+    {
+      "name": "Save persists exact draft then updates saved/global/page and shows light feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate/reentrant save cannot double-submit or corrupt preference",
+      "status": "PASS"
+    },
+    {
+      "name": "Save error retains old saved/global profile and allows retry without business writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Failed readback does not falsely claim saved/apply font preference",
+      "status": "PASS"
+    },
+    {
+      "name": "Forged draft is rejected by page validation without any write",
+      "status": "PASS"
+    },
+    {
+      "name": "Standard profile equals every approved semantic font and px line-height value",
+      "status": "PASS"
+    },
+    {
+      "name": "Profile 1 covers all existing size tokens and has discrete finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "Profile 2 covers all existing size tokens and has discrete finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "Profile 3 covers all existing size tokens and has discrete finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "Profile 4 covers all existing size tokens and has discrete finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "Profile 5 covers all existing size tokens and has discrete finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "No runtime font multiplication/page transform scale; old icons/safe areas/hit targets untouched",
+      "status": "PASS"
+    },
+    {
+      "name": "home applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "add-asset applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "asset-detail applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "sell-history applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "settings applies saved level and explicit component props on entry/show",
+      "status": "PASS"
+    },
+    {
+      "name": "flutter-nav receives fontStyle inside its isolated roots without changing isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "flutter-drawer receives fontStyle inside its isolated roots without changing isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "asset-card receives fontStyle inside its isolated roots without changing isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-asset-card receives fontStyle inside its isolated roots without changing isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved font returns immediately to Home with zero business reload/write/revision change",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancel Settings return also preserves business presentation without unnecessary reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Full module/app restart restores persistent level",
+      "status": "PASS"
+    },
+    {
+      "name": "Font save never changes Business Snapshot/backup/schema/revision",
+      "status": "PASS"
+    },
+    {
+      "name": "Real CSV preview/commit does not overwrite UI Preference",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing Business backup/recovery preserves independent font setting",
+      "status": "PASS"
+    },
+    {
+      "name": "Level 1 keeps constrained grid/chip/title/button structural contracts",
+      "status": "PASS"
+    },
+    {
+      "name": "Level 5 keeps constrained grid/chip/title/button structural contracts",
+      "status": "PASS"
+    },
+    {
+      "name": "Native system controls untouched; Verify remains standard without preference routing",
+      "status": "PASS"
+    },
+    {
+      "name": "Small profiles preserve original input minimum heights; larger text alone may grow",
+      "status": "PASS"
+    },
+    {
+      "name": "All presentation modifications strip exactly to pre-font behavior/markup; core/evidence unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "All eight routes/thirteen WXML/WXS/resources/handlers validate",
+      "status": "PASS"
+    }
+  ],
+  "limit": "Logic, static resources and layout contracts; native rendering, slider alignment and device persistence require user review."
+}

@@ -1,0 +1,137 @@
+{
+  "suite": "Drawer Swipe-to-Close (dormant model regression; live swipe suspended)",
+  "total": 32,
+  "passed": 32,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Slow left drag over 28% follows finger/mask and requests existing close once",
+      "status": "PASS"
+    },
+    {
+      "name": "Short slow left drag snaps open without emitting close or menu",
+      "status": "PASS"
+    },
+    {
+      "name": "Distance boundary below/exact 28% stable at different viewports",
+      "status": "PASS"
+    },
+    {
+      "name": "Fast left flick beyond 32px closes with recent speed despite being below distance ratio",
+      "status": "PASS"
+    },
+    {
+      "name": "Tiny rapid movement below 32px never closes on velocity alone",
+      "status": "PASS"
+    },
+    {
+      "name": "Early fast motion followed by a long pause does not trigger a stale velocity close",
+      "status": "PASS"
+    },
+    {
+      "name": "Recent fast tail can close after long stationary hold",
+      "status": "PASS"
+    },
+    {
+      "name": "Vertical gesture never consumes move or closes, even when it later turns left",
+      "status": "PASS"
+    },
+    {
+      "name": "Ambiguous diagonal uses axis ratio and preserves scrolling instead of horizontal capture",
+      "status": "PASS"
+    },
+    {
+      "name": "Right-first gesture never moves or closes, including a later left reversal",
+      "status": "PASS"
+    },
+    {
+      "name": "Captured left drag may move back right but never past zero or below negative drawer width",
+      "status": "PASS"
+    },
+    {
+      "name": "Intent below 10px keeps normal menu tap, no style writes or bridge during move",
+      "status": "PASS"
+    },
+    {
+      "name": "Menu import/export actions remain valid and close-event guard still prevents repeats",
+      "status": "PASS"
+    },
+    {
+      "name": "Horizontal drag suppresses trailing tap; next distinct tap works normally after snap-back",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask click still invokes existing close once, including after an unfinished drag",
+      "status": "PASS"
+    },
+    {
+      "name": "touchcancel always restores fully open, even after dragging past distance threshold",
+      "status": "PASS"
+    },
+    {
+      "name": "touchcancel with no horizontal intent never blocks native vertical scroll or leaves pending state",
+      "status": "PASS"
+    },
+    {
+      "name": "Closing state ignores duplicate end/cancel/start until the open property is acknowledged",
+      "status": "PASS"
+    },
+    {
+      "name": "Repeated reopen/drag/snap/close cycles never corrupt open state",
+      "status": "PASS"
+    },
+    {
+      "name": "Dormant WXS model has no closed effect; live Drawer suspends WXS and routes tap directly",
+      "status": "PASS"
+    },
+    {
+      "name": "Old queued close from previous epoch cannot close a reopened drawer",
+      "status": "PASS"
+    },
+    {
+      "name": "Queued menu from old epoch cannot trigger a business action after reopening",
+      "status": "PASS"
+    },
+    {
+      "name": "Detached component ignores queued gesture action/close",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize/hide cancels current drag, updates width/epoch and ignores old release",
+      "status": "PASS"
+    },
+    {
+      "name": "Multitouch interruption snaps back and never closes or generates a menu action",
+      "status": "PASS"
+    },
+    {
+      "name": "Mismatched pointer cancel restores open, invalid numeric touches cannot corrupt styles",
+      "status": "PASS"
+    },
+    {
+      "name": "Velocity samples bounded and missing/backward timestamps cannot create a false speed close",
+      "status": "PASS"
+    },
+    {
+      "name": "100 horizontal moves invoke no logic bridge, setData, Storage read or write",
+      "status": "PASS"
+    },
+    {
+      "name": "WXS ES5 surface uses only view descriptors; CSS/motion/menu markup unchanged apart from gesture wiring",
+      "status": "PASS"
+    },
+    {
+      "name": "Developer isolation remains in original action method; stale/unknown menu requests ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "WXS module/export/event bindings and all native components/resources resolve",
+      "status": "PASS"
+    },
+    {
+      "name": "Authorized font/settings presentation only; business/Storage/CSV/Frozen Core/evidence unchanged",
+      "status": "PASS"
+    }
+  ],
+  "limit": "WXS logic/descriptor model and static checks; live WXS is disconnected by user priority. Model PASS is not live Swipe PASS; native gates require user device acceptance."
+}

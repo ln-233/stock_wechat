@@ -1,0 +1,13 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:font-settings
+> npm run build:test && node tests/font-settings.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+{"suite":"Font Size Settings","total":78,"passed":78,"failed":0}

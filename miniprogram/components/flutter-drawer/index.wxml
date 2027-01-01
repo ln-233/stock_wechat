@@ -1,23 +1,26 @@
-<view wx:if="{{open}}" class="drawer-layer">
+<!-- Swipe suspended until true-device Menu and Scroll gates pass. -->
+<view class="drawer-layer {{open ? 'is-open' : ''}}" style="{{fontStyle}}" aria-hidden="{{!open}}">
   <view class="drawer-mask" catchtap="close" catchtouchmove="preventScroll"></view>
-  <view class="drawer" style="padding-top:{{statusHeight}}px">
+  <view class="drawer" style="padding-top:{{statusHeight}}px" catchtap="preventScroll">
     <scroll-view class="drawer-scroll" scroll-y="{{true}}">
       <view class="drawer-content">
         <view class="drawer-banner">
           <view class="drawer-glow"></view>
-          <view class="drawer-logo"><image src="/assets/icons/trend-white.svg" mode="aspectFit" /></view>
-          <view class="drawer-welcome"><text>欢迎使用</text><view>资产持仓管理</view></view>
+          <view class="drawer-glow drawer-glow-bottom"></view>
+          <view class="drawer-logo"><image class="drawer-logo-icon" src="/assets/icons/auto-graph-white.svg" mode="aspectFit" /></view>
+          <view class="drawer-welcome"><text class="drawer-greeting">欢迎使用</text><view class="drawer-title">资产持仓管理</view></view>
         </view>
         <view class="section-title">数据管理</view>
-        <button class="menu-card" data-action="verify" catchtap="action"><view class="menu-icon"><image src="/assets/icons/import.svg" /></view><view class="menu-copy"><view>导入数据库</view><text>从备份文件导入数据</text></view></button>
-        <button class="menu-card" data-action="export" catchtap="action"><view class="menu-icon"><image src="/assets/icons/export.svg" /></view><view class="menu-copy"><view>导出 CSV</view><text>导出所有数据到 CSV 文件</text></view></button>
-        <view class="section-title">应用</view>
-        <view class="menu-card"><view class="menu-icon"><image src="/assets/icons/update.svg" /></view><view class="menu-copy"><view>检查更新</view><text>个人测试版</text></view></view>
-        <view class="menu-card"><view class="menu-icon"><image src="/assets/icons/settings.svg" /></view><view class="menu-copy"><view>设置</view><text>应用设置与偏好</text></view></view>
-        <view class="menu-card about"><view class="menu-icon"><image src="/assets/icons/info.svg" /></view><view class="menu-copy"><view>关于我们</view><text>了解更多关于本应用</text></view></view>
+        <button class="menu-card" data-action="import" bindtap="action"><view class="menu-icon"><app-icon semantic="import" level="action" /></view><view class="menu-copy"><view class="menu-title">导入数据库</view><text class="menu-subtitle">从备份文件导入数据</text></view></button>
+        <button class="menu-card" data-action="export" bindtap="action"><view class="menu-icon"><app-icon semantic="export" level="action" /></view><view class="menu-copy"><view class="menu-title">导出 CSV</view><text class="menu-subtitle">导出所有数据到 CSV 文件</text></view></button>
+        <button class="menu-card" data-action="safety" bindtap="action"><view class="menu-icon"><app-icon semantic="file" level="action" tone="primary" /></view><view class="menu-copy"><view class="menu-title">备份与恢复</view><text class="menu-subtitle">外部备份与本机恢复点</text></view></button>
+        <view class="section-title">偏好设置</view>
+        <button class="menu-card" data-action="settings" bindtap="action"><view class="menu-icon"><app-icon semantic="setting" level="action" /></view><view class="menu-copy"><view class="menu-title">设置</view><text class="menu-subtitle">调整应用内字体大小</text></view></button>
+        <block wx:if="{{development}}">
         <view class="section-title">开发验收</view>
-        <button class="menu-card" data-action="transfer" catchtap="action"><view class="menu-icon"><image src="/assets/icons/import.svg" /></view><view class="menu-copy"><view>导入已验证数据</view><text>预览、校验并确认写入正式区</text></view></button>
-        <button class="menu-card" data-action="verify" catchtap="action"><view class="menu-icon"><image src="/assets/icons/settings.svg" /></view><view class="menu-copy"><view>CSV 导入 / 开发验收</view><text>独立验证区与业务对照</text></view></button>
+        <button class="menu-card" data-action="transfer" bindtap="action"><view class="menu-icon"><app-icon semantic="import" level="action" /></view><view class="menu-copy"><view class="menu-title">导入已验证数据</view><text class="menu-subtitle">预览、校验并确认写入正式区</text></view></button>
+        <button class="menu-card" data-action="verify" bindtap="action"><view class="menu-icon"><app-icon semantic="setting" level="action" /></view><view class="menu-copy"><view class="menu-title">CSV 导入 / 开发验收</view><text class="menu-subtitle">独立验证区与业务对照</text></view></button>
+        </block>
       </view>
     </scroll-view>
   </view>

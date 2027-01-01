@@ -7,7 +7,7 @@
   "setting": {
     "es6": true,
     "enhance": true,
-    "minified": false,
+    "minified": true,
     "useCompilerPlugins": [
       "typescript"
     ],
@@ -33,7 +33,19 @@
     "ignore": [],
     "include": []
   },
-  "condition": {},
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "scene": null,
+          "launchMode": "default",
+          "pathName": "pages/home/index",
+          "name": "Phase2B只读验收",
+          "query": "inspect=1"
+        }
+      ]
+    }
+  },
   "simulatorPluginLibVersion": {},
   "editorSetting": {}
 }

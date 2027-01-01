@@ -1,0 +1,391 @@
+git diff --stat (cumulative working tree, includes prior phases):
+ README.md                                         |  55 ++--
+ docs/phase2a-report.md                            |   3 +
+ docs/phase2a-resource-check.json                  |  34 ++-
+ docs/phase2a-test-results.json                    |   6 +-
+ docs/phase2ar-safety-audit.json                   | 156 ++++++++++
+ miniprogram/app.json                              |  23 +-
+ miniprogram/app.ts                                |   5 +-
+ miniprogram/app.wxss                              |  10 +-
+ miniprogram/assets/icons/back.svg                 |   2 +-
+ miniprogram/assets/icons/export.svg               |   2 +-
+ miniprogram/assets/icons/import.svg               |   2 +-
+ miniprogram/assets/icons/info.svg                 |   2 +-
+ miniprogram/assets/icons/settings.svg             |   2 +-
+ miniprogram/assets/icons/trend-primary.svg        |   2 +-
+ miniprogram/assets/icons/update.svg               |   2 +-
+ miniprogram/assets/icons/wallet.svg               |   2 +-
+ miniprogram/components/asset-card/index.json      |   7 +-
+ miniprogram/components/asset-card/index.ts        |   2 +-
+ miniprogram/components/asset-card/index.wxml      |   4 +-
+ miniprogram/components/asset-card/index.wxss      |  17 +-
+ miniprogram/components/flutter-drawer/index.json  |   7 +-
+ miniprogram/components/flutter-drawer/index.ts    |  55 +++-
+ miniprogram/components/flutter-drawer/index.wxml  |  27 +-
+ miniprogram/components/flutter-drawer/index.wxss  |  26 +-
+ miniprogram/components/flutter-nav/index.json     |   7 +-
+ miniprogram/components/flutter-nav/index.ts       |  12 +-
+ miniprogram/components/flutter-nav/index.wxml     |   9 +-
+ miniprogram/components/flutter-nav/index.wxss     |   7 +-
+ miniprogram/pages/add-asset/index.json            |   9 +-
+ miniprogram/pages/add-asset/index.ts              |  44 ++-
+ miniprogram/pages/add-asset/index.wxml            |  11 +-
+ miniprogram/pages/add-asset/index.wxss            |  14 +-
+ miniprogram/pages/asset-placeholder/index.json    |   1 -
+ miniprogram/pages/asset-placeholder/index.ts      |  16 --
+ miniprogram/pages/asset-placeholder/index.wxml    |   5 -
+ miniprogram/pages/asset-placeholder/index.wxss    |   1 -
+ miniprogram/pages/home/index.json                 |  13 +-
+ miniprogram/pages/home/index.ts                   | 158 ++++++++--
+ miniprogram/pages/home/index.wxml                 |  59 ++--
+ miniprogram/pages/home/index.wxss                 |  25 +-
+ miniprogram/pages/verify/index.ts                 |  32 ++-
+ miniprogram/pages/verify/index.wxml               |   8 +-
+ miniprogram/pages/verify/index.wxss               |   4 +-
+ miniprogram/repositories/asset-repository.ts      |   9 +-
+ miniprogram/services/ui-asset-service.ts          |  27 +-
+ miniprogram/services/ui-context.ts                |  22 +-
+ miniprogram/services/verification-service.ts      |   6 +-
+ miniprogram/services/verified-transfer-service.ts |  20 +-
+ miniprogram/styles/tokens.wxss                    |  76 ++++-
+ miniprogram/ui-adapter/navigation-layout.ts       |   6 +-
+ miniprogram/utils/verification-file.ts            |   4 +-
+ miniprogram/view-model/home.ts                    |  19 +-
+ package-lock.json                                 | 333 ++++++++++++++++++++++
+ package.json                                      |  24 +-
+ project.config.json                               |  18 +-
+ tests/phase15.cjs                                 |  11 +-
+ tests/phase2a.cjs                                 |  22 +-
+ tests/phase2ar.cjs                                |  20 +-
+ tests/run.cjs                                     |   5 +-
+ tools/check-ui-resources.py                       |  13 +
+ 60 files changed, 1257 insertions(+), 266 deletions(-)
+
+git status --short (cumulative working tree):
+ M README.md
+ M docs/phase2a-report.md
+ M docs/phase2a-resource-check.json
+ M docs/phase2a-test-results.json
+ M docs/phase2ar-safety-audit.json
+ M miniprogram/app.json
+ M miniprogram/app.ts
+ M miniprogram/app.wxss
+ M miniprogram/assets/icons/back.svg
+ M miniprogram/assets/icons/export.svg
+ M miniprogram/assets/icons/import.svg
+ M miniprogram/assets/icons/info.svg
+ M miniprogram/assets/icons/settings.svg
+ M miniprogram/assets/icons/trend-primary.svg
+ M miniprogram/assets/icons/update.svg
+ M miniprogram/assets/icons/wallet.svg
+ M miniprogram/components/asset-card/index.json
+ M miniprogram/components/asset-card/index.ts
+ M miniprogram/components/asset-card/index.wxml
+ M miniprogram/components/asset-card/index.wxss
+ M miniprogram/components/flutter-drawer/index.json
+ M miniprogram/components/flutter-drawer/index.ts
+ M miniprogram/components/flutter-drawer/index.wxml
+ M miniprogram/components/flutter-drawer/index.wxss
+ M miniprogram/components/flutter-nav/index.json
+ M miniprogram/components/flutter-nav/index.ts
+ M miniprogram/components/flutter-nav/index.wxml
+ M miniprogram/components/flutter-nav/index.wxss
+ M miniprogram/pages/add-asset/index.json
+ M miniprogram/pages/add-asset/index.ts
+ M miniprogram/pages/add-asset/index.wxml
+ M miniprogram/pages/add-asset/index.wxss
+ D miniprogram/pages/asset-placeholder/index.json
+ D miniprogram/pages/asset-placeholder/index.ts
+ D miniprogram/pages/asset-placeholder/index.wxml
+ D miniprogram/pages/asset-placeholder/index.wxss
+ M miniprogram/pages/home/index.json
+ M miniprogram/pages/home/index.ts
+ M miniprogram/pages/home/index.wxml
+ M miniprogram/pages/home/index.wxss
+ M miniprogram/pages/verify/index.ts
+ M miniprogram/pages/verify/index.wxml
+ M miniprogram/pages/verify/index.wxss
+ M miniprogram/repositories/asset-repository.ts
+ M miniprogram/services/ui-asset-service.ts
+ M miniprogram/services/ui-context.ts
+ M miniprogram/services/verification-service.ts
+ M miniprogram/services/verified-transfer-service.ts
+ M miniprogram/styles/tokens.wxss
+ M miniprogram/ui-adapter/navigation-layout.ts
+ M miniprogram/utils/verification-file.ts
+ M miniprogram/view-model/home.ts
+ M package-lock.json
+ M package.json
+ M project.config.json
+ M tests/phase15.cjs
+ M tests/phase2a.cjs
+ M tests/phase2ar.cjs
+ M tests/run.cjs
+ M tools/check-ui-resources.py
+?? AGENTS.md
+?? docs/ICON_MAP.md
+?? docs/UI_SPEC.md
+?? docs/component-inventory.md
+?? docs/csv-export-format.md
+?? docs/csv-import-bugfix-baseline.json
+?? docs/csv-import-bugfix-report.md
+?? docs/csv-import-bugfix-safety-audit.json
+?? docs/csv-import-bugfix-tests.json
+?? docs/data-safety-model.md
+?? docs/drawer-interaction-baseline.json
+?? docs/drawer-interaction-fix-report.md
+?? docs/drawer-interaction-regression.log
+?? docs/drawer-interaction-revision02-baseline.json
+?? docs/drawer-interaction-revision02-regression.log
+?? docs/drawer-interaction-revision02-report.md
+?? docs/drawer-interaction-revision02-safety-audit.json
+?? docs/drawer-interaction-revision02-test-results.json
+?? docs/drawer-interaction-safety-audit.json
+?? docs/drawer-interaction-test-results.json
+?? docs/drawer-swipe-baseline.json
+?? docs/drawer-swipe-report.md
+?? docs/drawer-swipe-safety-audit.json
+?? docs/drawer-swipe-test-results.json
+?? docs/duplicate-asset-merge-plan.md
+?? docs/engineering-automation-test-acceptance.log
+?? docs/engineering-automation-test-csv-import.log
+?? docs/engineering-automation-test-phase2b.log
+?? docs/engineering-automation-test-phase2c.log
+?? docs/engineering-automation-test-ui-system.log
+?? docs/engineering-automation-test-ui.log
+?? docs/engineering-automation-test.log
+?? docs/engineering-automation-typecheck.log
+?? docs/engineering-config-audit.json
+?? docs/engineering-optimization-before.json
+?? docs/engineering-optimization-report.md
+?? docs/font-size-profiles.md
+?? docs/font-size-settings-baseline.json
+?? docs/font-size-settings-safety-audit.json
+?? docs/font-size-settings-test-results.json
+?? docs/home-filter-motion-baseline.json
+?? docs/home-filter-motion-report.md
+?? docs/home-filter-motion-test-results.json
+?? docs/icon-inventory.md
+?? docs/migration-audit-evidence.cjs
+?? docs/migration-audit-evidence.json
+?? docs/migration-audit-readonly.cjs
+?? docs/migration-audit-safety.json
+?? docs/migration-audit-scope.json
+?? docs/migration-completion-audit.md
+?? docs/phase2a-final-cu-baseline.json
+?? docs/phase2a-final-cu-safety-audit.json
+?? docs/phase2a-final-true-device-acceptance.md
+?? docs/phase2ar-report.md
+?? docs/phase2ar-round2-baseline.json
+?? docs/phase2ar-round2-safety-audit.json
+?? docs/phase2ar-screenshot-baseline.json
+?? docs/phase2ar-screenshot-safety-audit.json
+?? docs/phase2b-baseline.json
+?? docs/phase2b-completion-report.md
+?? docs/phase2b-functional-mapping.md
+?? docs/phase2b-safety-audit.json
+?? docs/phase2b-test-results.json
+?? docs/phase2c-automation-test-acceptance.log
+?? docs/phase2c-automation-test-csv-import.log
+?? docs/phase2c-automation-test-phase2b.log
+?? docs/phase2c-automation-test-phase2c.log
+?? docs/phase2c-automation-test-ui.log
+?? docs/phase2c-automation-test.log
+?? docs/phase2c-automation-typecheck.log
+?? docs/phase2c-baseline.json
+?? docs/phase2c-completion-report.md
+?? docs/phase2c-functional-mapping.md
+?? docs/phase2c-persistence-results.json
+?? docs/phase2c-safety-audit.json
+?? docs/phase2c-test-results.json
+?? docs/phase2d-plan.md
+?? docs/phase2d-report.md
+?? docs/phase2da-baseline.json
+?? docs/phase2da-safety-audit.json
+?? docs/phase2da-share-cancel-fix-report.md
+?? docs/phase2da-share-gesture-fix-audit.json
+?? docs/phase2da-share-gesture-fix-report.md
+?? docs/phase2da-test-results.json
+?? docs/snapshot-v2-architecture.md
+?? docs/snapshot-v2-desktop-measurement.json
+?? docs/snapshot-v2-desktop-measurement.log
+?? docs/snapshot-v2-failure-matrix.md
+?? docs/snapshot-v2-file-inventory.md
+?? docs/snapshot-v2-git-audit.log
+?? docs/snapshot-v2-git-status.log
+?? docs/snapshot-v2-implementation-audit.json
+?? docs/snapshot-v2-implementation-baseline.json
+?? docs/snapshot-v2-implementation-report.md
+?? docs/snapshot-v2-migration-plan.md
+?? docs/snapshot-v2-regression-results.json
+?? docs/snapshot-v2-regression-test-acceptance.log
+?? docs/snapshot-v2-regression-test-batch02-revision01.log
+?? docs/snapshot-v2-regression-test-csv-import.log
+?? docs/snapshot-v2-regression-test-drawer-interaction.log
+?? docs/snapshot-v2-regression-test-drawer-revision02.log
+?? docs/snapshot-v2-regression-test-drawer-swipe.log
+?? docs/snapshot-v2-regression-test-filter-motion.log
+?? docs/snapshot-v2-regression-test-font-settings.log
+?? docs/snapshot-v2-regression-test-phase2b.log
+?? docs/snapshot-v2-regression-test-phase2c.log
+?? docs/snapshot-v2-regression-test-phase2d-a.log
+?? docs/snapshot-v2-regression-test-ui-optimization.log
+?? docs/snapshot-v2-regression-test-ui-system.log
+?? docs/snapshot-v2-regression-test-ui.log
+?? docs/snapshot-v2-regression-test-ux-polish.log
+?? docs/snapshot-v2-regression-test.log
+?? docs/snapshot-v2-resource-check.json
+?? docs/snapshot-v2-storage-regression.log
+?? docs/snapshot-v2-test-plan.md
+?? docs/snapshot-v2-test-results.json
+?? docs/snapshot-v2-typecheck.log
+?? docs/typography-inventory.md
+?? docs/ui-icon-build.json
+?? docs/ui-optimization-batch-01-baseline.json
+?? docs/ui-optimization-batch-01-report.md
+?? docs/ui-optimization-batch-01-safety-audit.json
+?? docs/ui-optimization-batch-01-test-acceptance.log
+?? docs/ui-optimization-batch-01-test-csv-import.log
+?? docs/ui-optimization-batch-01-test-phase2b.log
+?? docs/ui-optimization-batch-01-test-phase2c.log
+?? docs/ui-optimization-batch-01-test-results.json
+?? docs/ui-optimization-batch-01-test-ui-optimization.log
+?? docs/ui-optimization-batch-01-test-ui-system.log
+?? docs/ui-optimization-batch-01-test-ui.log
+?? docs/ui-optimization-batch-01-test.log
+?? docs/ui-optimization-batch-01-typecheck.log
+?? docs/ui-optimization-batch-01-validation.json
+?? docs/ui-optimization-batch-02-baseline.json
+?? docs/ui-optimization-batch-02-report.md
+?? docs/ui-optimization-batch-02-revision-01-baseline.json
+?? docs/ui-optimization-batch-02-revision-01-report.md
+?? docs/ui-optimization-batch-02-revision-01-safety-audit.json
+?? docs/ui-optimization-batch-02-revision-01-test-results.json
+?? docs/ui-optimization-batch-02-safety-audit.json
+?? docs/ui-optimization-proposals.md
+?? docs/ui-system-automation-test-acceptance.log
+?? docs/ui-system-automation-test-csv-import.log
+?? docs/ui-system-automation-test-phase2b.log
+?? docs/ui-system-automation-test-phase2c.log
+?? docs/ui-system-automation-test-ui-system.log
+?? docs/ui-system-automation-test-ui.log
+?? docs/ui-system-automation-test.log
+?? docs/ui-system-automation-typecheck.log
+?? docs/ui-system-baseline.json
+?? docs/ui-system-closure-scope.json
+?? docs/ui-system-consolidation-report.md
+?? docs/ui-system-inventory.json
+?? docs/ui-system-safety-audit.json
+?? docs/ui-system-test-results.json
+?? docs/ux-polish-baseline.json
+?? docs/ux-polish-report.md
+?? docs/ux-polish-safety-audit.json
+?? docs/ux-polish-test-acceptance.log
+?? docs/ux-polish-test-csv-import.log
+?? docs/ux-polish-test-phase2b.log
+?? docs/ux-polish-test-phase2c.log
+?? docs/ux-polish-test-results.json
+?? docs/ux-polish-test-ui-optimization.log
+?? docs/ux-polish-test-ui-system.log
+?? docs/ux-polish-test-ui.log
+?? docs/ux-polish-test-ux-polish.log
+?? docs/ux-polish-test.log
+?? docs/ux-polish-typecheck.log
+?? docs/ux-polish-typography-after.json
+?? docs/ux-polish-typography-before.json
+?? docs/ux-polish-validation.json
+?? docs/visual/
+?? docs/wechat-actual/
+?? miniprogram/assets/icons/archive-primary.svg
+?? miniprogram/assets/icons/auto-graph-white.svg
+?? miniprogram/assets/icons/calendar.svg
+?? miniprogram/assets/icons/history-danger.svg
+?? miniprogram/assets/icons/star-outline.svg
+?? miniprogram/assets/icons/undo-danger.svg
+?? miniprogram/assets/icons/warning.svg
+?? miniprogram/assets/tdesign/
+?? miniprogram/components/app-icon/
+?? miniprogram/components/cleared-asset-card/
+?? miniprogram/components/flutter-drawer/swipe.wxs
+?? miniprogram/pages/asset-detail/
+?? miniprogram/pages/cleared-assets/
+?? miniprogram/pages/data-safety/
+?? miniprogram/pages/sell-history/
+?? miniprogram/pages/settings/
+?? miniprogram/services/app-environment.ts
+?? miniprogram/services/csv-export-service.ts
+?? miniprogram/services/data-safety-service.ts
+?? miniprogram/services/formal-csv-import-service.ts
+?? miniprogram/services/import-debug.ts
+?? miniprogram/services/import-readback.ts
+?? miniprogram/services/snapshot-recovery-service.ts
+?? miniprogram/services/storage-namespaces.ts
+?? miniprogram/services/ui-detail-service.ts
+?? miniprogram/services/ui-history-service.ts
+?? miniprogram/storage/snapshot-state-store.ts
+?? miniprogram/storage/snapshot-v2-codec.ts
+?? miniprogram/storage/snapshot-v2-migration.ts
+?? miniprogram/storage/snapshot-v2-reconcile.ts
+?? miniprogram/storage/snapshot-v2-store.ts
+?? miniprogram/ui-adapter/data-safety-navigation.ts
+?? miniprogram/ui-adapter/drawer-presentation.ts
+?? miniprogram/ui-adapter/export-file-port.ts
+?? miniprogram/ui-adapter/font-presentation.ts
+?? miniprogram/ui-adapter/font-profiles.ts
+?? miniprogram/ui-adapter/import-file-picker.ts
+?? miniprogram/ui-adapter/import-preflight.ts
+?? miniprogram/ui-adapter/loading-presentation.ts
+?? miniprogram/ui-adapter/operation-form.ts
+?? miniprogram/ui-adapter/reopen-navigation.ts
+?? miniprogram/ui-adapter/share-file-cancel.ts
+?? miniprogram/ui-adapter/ui-preferences.ts
+?? miniprogram/utils/flutter-csv-export.ts
+?? miniprogram/view-model/detail.ts
+?? miniprogram/view-model/history.ts
+?? tests/batch02-revision01.cjs
+?? tests/csv-import-bugfix.cjs
+?? tests/drawer-interaction-compat.cjs
+?? tests/drawer-interaction.cjs
+?? tests/drawer-revision02-compat.cjs
+?? tests/drawer-revision02-fixture.cjs
+?? tests/drawer-revision02.cjs
+?? tests/drawer-swipe.cjs
+?? tests/font-settings.cjs
+?? tests/font-size-compat.cjs
+?? tests/home-filter-motion.cjs
+?? tests/native-drawer-page.cjs
+?? tests/overview-motion-compat.cjs
+?? tests/phase2b.cjs
+?? tests/phase2c.cjs
+?? tests/phase2da-compat.cjs
+?? tests/phase2da.cjs
+?? tests/storage-v2-fault.cjs
+?? tests/storage-v2-legacy.cjs
+?? tests/storage-v2-measure.cjs
+?? tests/storage-v2.cjs
+?? tests/ui-optimization.cjs
+?? tests/ui-system.cjs
+?? tests/ux-polish.cjs
+?? tools/archive-phase2b-screenshots.py
+?? tools/build-ui-icons.cjs
+?? tools/csv-import-bugfix-audit.cjs
+?? tools/drawer-interaction-audit.cjs
+?? tools/drawer-interaction-revision02-audit.cjs
+?? tools/drawer-swipe-audit.cjs
+?? tools/font-size-audit.cjs
+?? tools/phase2a-final-cu-audit.cjs
+?? tools/phase2ar-round2-audit.cjs
+?? tools/phase2ar-screenshot-audit.cjs
+?? tools/phase2b-audit.cjs
+?? tools/phase2c-audit.cjs
+?? tools/phase2c-evidence.py
+?? tools/phase2c-readback.cjs
+?? tools/ui-icon-config.cjs
+?? tools/ui-optimization-audit.cjs
+?? tools/ui-optimization-batch-02-audit.cjs
+?? tools/ui-optimization-batch-02-revision-01-audit.cjs
+?? tools/ui-system-audit.cjs
+?? tools/ui-system-evidence.py
+?? tools/ui-system-rules.cjs
+?? tools/ux-polish-audit.cjs
+?? tools/ux-polish-inventory.cjs

@@ -2,6 +2,7 @@ import { AppState, cloneState, TableKey } from '../models/state';
 import { assets, clearedAssets } from '../domain/queries';
 import { AssetRepository } from '../repositories/asset-repository';
 import { importFlutterCsv, readRows, fieldMap } from '../utils/flutter-csv';
+import { assertImportReadback } from './import-readback';
 
 export interface TableCounts { stock_overview: number; buy_record: number; sell_record: number; parameter_record: number }
 export interface VerificationSummary {
@@ -107,10 +108,11 @@ export class VerificationService {
     }
     try {
       const reloaded = this.repository.loadState();
+      assertImportReadback(candidate, reloaded, prepared.expectedRevision + 1);
       report.counts = tableCounts(reloaded); report.summary = verificationSummary(reloaded);
-      report.result = '导入成功；Repository 已从 Storage 回读';
+      report.result = '导入成功；目标 namespace：' + this.repository.storage.key + '；Repository 已从 Storage 回读';
     } catch (error) {
-      report.result = '已经提交，但回读验证失败；请重新加载检查'; report.rejectionReasons = [String(error)];
+      report.result = '导入失败：已经提交，但回读验证失败；请重新加载检查'; report.rejectionReasons = [String(error)];
     }
     return report;
   }

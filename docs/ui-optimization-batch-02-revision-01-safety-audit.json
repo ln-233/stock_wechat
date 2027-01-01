@@ -1,0 +1,42 @@
+{
+  "referenceModified": [],
+  "referenceAdded": [],
+  "frozenModified": [],
+  "protectedModified": [],
+  "projectChanged": [
+    "AGENTS.md",
+    "docs/component-inventory.md",
+    "docs/icon-inventory.md",
+    "docs/ICON_MAP.md",
+    "docs/typography-inventory.md",
+    "docs/ui-optimization-batch-01-test-results.json",
+    "docs/ui-optimization-batch-02-report.md",
+    "docs/UI_SPEC.md",
+    "docs/ux-polish-typography-after.json",
+    "docs/visual/wechat-actual/ui-optimization-batch-02/README.md",
+    "miniprogram/components/cleared-asset-card/index.json",
+    "miniprogram/components/cleared-asset-card/index.ts",
+    "miniprogram/components/cleared-asset-card/index.wxml",
+    "miniprogram/components/cleared-asset-card/index.wxss",
+    "miniprogram/pages/asset-detail/index.ts",
+    "miniprogram/pages/cleared-assets/index.ts",
+    "miniprogram/pages/cleared-assets/index.wxml",
+    "miniprogram/pages/home/index.ts",
+    "miniprogram/pages/home/index.wxml",
+    "miniprogram/pages/home/index.wxss",
+    "package.json",
+    "tests/ui-optimization.cjs",
+    "tools/ui-optimization-batch-02-revision-01-audit.cjs"
+  ],
+  "projectAdded": [
+    "docs/ui-optimization-batch-02-revision-01-baseline.json",
+    "docs/ui-optimization-batch-02-revision-01-report.md",
+    "docs/ui-optimization-batch-02-revision-01-safety-audit.json",
+    "docs/ui-optimization-batch-02-revision-01-test-results.json",
+    "docs/visual/wechat-actual/ui-optimization-batch-02-revision-01/README.md",
+    "miniprogram/ui-adapter/reopen-navigation.ts",
+    "tests/batch02-revision01.cjs"
+  ],
+  "projectRemoved": [],
+  "productionScopeViolations": []
+}

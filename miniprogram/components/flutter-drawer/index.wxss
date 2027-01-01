@@ -1,12 +1,16 @@
-.drawer-layer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60}
-.drawer-mask{position:absolute;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.38)}
-.drawer{position:absolute;top:0;left:0;bottom:0;width:80%;max-width:608rpx;background:#fff;box-sizing:border-box;box-shadow:8rpx 0 30rpx rgba(0,0,0,.12)}
+.drawer-layer{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;visibility:hidden;pointer-events:none;transition:visibility 0s linear 220ms}
+.drawer-layer.is-open{visibility:visible;pointer-events:auto;transition-delay:0s}
+.drawer-mask{z-index:0;pointer-events:none;position:absolute;top:0;right:0;bottom:0;left:0;background:var(--color-drawer-mask);opacity:0;transition:opacity 200ms ease}
+.drawer{z-index:1;position:absolute;top:0;left:0;bottom:0;width:84.5%;background:var(--color-drawer);border-radius:0 var(--radius-drawer) var(--radius-drawer) 0;overflow:hidden;box-sizing:border-box;box-shadow:8rpx 0 30rpx rgba(0,0,0,.12);transform:translate3d(-100%,0,0);transition:transform 220ms cubic-bezier(.2,0,0,1)}
+.drawer-layer.is-open .drawer-mask{opacity:1;pointer-events:auto}
+.drawer-layer.is-open .drawer{transform:translate3d(0,0,0)}
 .drawer-scroll{height:100%}.drawer-content{padding:24rpx 32rpx calc(36rpx + env(safe-area-inset-bottom))}
-.drawer-banner{position:relative;overflow:hidden;display:flex;align-items:center;min-height:288rpx;padding:44rpx;box-sizing:border-box;background:var(--gradient-portfolio);border-radius:44rpx;color:#fff}
-.drawer-glow{position:absolute;right:-52rpx;top:-52rpx;width:184rpx;height:184rpx;border-radius:50%;background:rgba(255,255,255,.12)}
-.drawer-logo{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:108rpx;height:108rpx;border-radius:50%;background:rgba(255,255,255,.22)}
-.drawer-logo image{width:60rpx;height:60rpx}.drawer-welcome{position:relative;margin-left:28rpx}.drawer-welcome text{font-size:26rpx;color:rgba(255,255,255,.7)}.drawer-welcome view{margin-top:12rpx;font-size:38rpx;font-weight:700;line-height:1.4}
-.section-title{margin:44rpx 0 20rpx;color:var(--color-text);font-size:28rpx;font-weight:600}
-.menu-card{display:flex;align-items:center;width:100%;padding:28rpx;margin:0 0 20rpx;border:1rpx solid var(--color-border);border-radius:28rpx;background:#fff;box-sizing:border-box;line-height:1.4;text-align:left;min-height:132rpx}
-button.menu-card::after{border:0}.menu-icon{flex-shrink:0;width:76rpx;height:76rpx;display:flex;align-items:center;justify-content:center;background:var(--color-soft-blue);border-radius:24rpx}
-.menu-icon image{width:44rpx;height:44rpx}.menu-copy{min-width:0;margin-left:24rpx}.menu-copy view{font-size:28rpx;font-weight:600}.menu-copy text{display:block;margin-top:6rpx;font-size:24rpx;color:var(--color-muted)}.about{margin-top:72rpx}
+.drawer-banner{position:relative;overflow:hidden;display:flex;align-items:center;min-height:300rpx;padding:44rpx;box-sizing:border-box;background:var(--gradient-portfolio);border-radius:44rpx;color:#fff}
+.drawer-glow{position:absolute;right:-52rpx;top:-52rpx;width:184rpx;height:184rpx;border-radius:50%;background:var(--color-glow);pointer-events:none}
+.drawer-glow-bottom{right:40rpx;top:auto;bottom:-68rpx;width:172rpx;height:172rpx}
+.drawer-logo{position:relative;flex-shrink:0;display:flex;align-items:center;justify-content:center;width:112rpx;height:112rpx;border-radius:50%;background:rgba(255,255,255,.22)}
+.drawer-logo-icon{width:64rpx;height:64rpx}.drawer-welcome{position:relative;min-width:0;margin-left:28rpx}.drawer-greeting{font-size:var(--type-body);color:rgba(255,255,255,.7)}.drawer-title{margin-top:12rpx;font-size:var(--type-display);font-weight:var(--type-weight-medium);line-height:var(--type-line-body)}
+.section-title{margin:52rpx 0 20rpx;color:var(--color-muted);font-size:var(--type-menu-section);font-weight:var(--type-weight-regular)}
+.menu-card{display:flex;align-items:center;width:100%;padding:28rpx;margin:0 0 20rpx;border:1rpx solid var(--color-border);border-radius:var(--radius-menu);background:var(--color-card);box-sizing:border-box;line-height:var(--type-line-body);text-align:left;min-height:144rpx}
+.menu-card::after{border:0}.menu-icon{flex-shrink:0;width:84rpx;height:84rpx;display:flex;align-items:center;justify-content:center;background:var(--color-soft-blue);border-radius:24rpx}
+.menu-copy{min-width:0;margin-left:24rpx}.menu-title{font-size:var(--type-card-title);font-weight:var(--type-weight-regular);line-height:var(--type-line-input)}.menu-subtitle{display:block;margin-top:6rpx;font-size:var(--type-body);line-height:var(--type-line-label);color:var(--color-muted)}.about{margin-top:96rpx}

@@ -1,4 +1,5 @@
-const fs = require('fs'), path = require('path'), assert = require('assert/strict');
+require('./storage-v2-legacy.cjs');
+const fs = require('./storage-v2-legacy.cjs').historicalFs(require('fs')), path = require('path'), assert = require('assert/strict');
 const root = path.resolve(__dirname, '..');
 const compiled = p => path.join(root, '.test-build', p + '.js');
 const load = p => require(compiled(p));
@@ -24,7 +25,7 @@ function withHolding() {
 }
 function pageHarness(pagePath, values = new Map()) {
   const calls = {routes: [], toasts: [], modals: [], sheets: [], stopped: 0, backs: 0};
-  global.wx = {
+  global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),
     getStorageSync: k => values.get(k) || '', setStorageSync: (k,v) => values.set(k,v),
     navigateTo: options => calls.routes.push(options),
     navigateBack: options => { calls.backs++; calls.backOptions = options; },
@@ -38,7 +39,7 @@ function pageHarness(pagePath, values = new Map()) {
   require(compiled(pagePath));
   const page = {...config, data: JSON.parse(JSON.stringify(config.data)),
     setData(patch) { Object.assign(this.data, patch); }};
-  return {page, calls, values, context: load('services/ui-context').getUiContext()};
+  require('./native-drawer-page.cjs').bindNativePage(page);return {page, calls, values, context: load('services/ui-context').getUiContext()};
 }
 function cleanup() { delete global.wx; delete global.Page; delete global.Component; }
 async function test(name, body) {
@@ -167,10 +168,10 @@ await test('首页损坏 Storage 显示错误而非假空态，恢复后可刷�
   assert(h.page.data.error); assert.equal(h.page.data.loading,false); h.values.delete(SNAPSHOT_KEY);
   h.page.reload(); assert.equal(h.page.data.error,''); assert(h.page.data.view.empty);
 });
-await test('首页详情导航携带 ID；点击只读占位不改变快照', () => {
+await test('首页详情导航携带 ID；点击导航不改变快照', () => {
   const h = pageHarness('pages/home/index'); const id = h.context.ui.create('导航资产');
   const before = h.values.get(SNAPSHOT_KEY); h.page.openAsset({detail:{id}});
-  assert.equal(h.calls.routes[0].url,'/pages/asset-placeholder/index?id='+id); assert.equal(h.values.get(SNAPSHOT_KEY),before);
+  assert.equal(h.calls.routes[0].url,'/pages/asset-detail/index?id='+id); assert.equal(h.values.get(SNAPSHOT_KEY),before);
   h.page.openAsset({detail:{id:999}}); assert(h.page.data.actionError); assert.equal(h.calls.routes.length,1); h.page.reload(); assert.equal(h.page.data.actionError,'');
 });
 await test('改名空值拒绝，成功刷新，隐藏资产阻止改名', () => {
@@ -206,8 +207,8 @@ await test('资产卡更多菜单 catchtap 隔离导航事件', () => {
   const wxml=fs.readFileSync(path.join(root,'miniprogram/components/asset-card/index.wxml'),'utf8');
   assert(wxml.includes('catchtap="menu"')); assert(wxml.includes('bindtap="open"'));
 });
-await test('详情占位路由验证 ID / 隐藏资产，生命周期不写入', () => {
-  const h = pageHarness('pages/asset-placeholder/index'); const id = h.context.ui.create('占位资产');
+await test('详情路由验证 ID / 隐藏资产，空持仓生命周期不写入', () => {
+  const h = pageHarness('pages/asset-detail/index'); const id = h.context.ui.create('占位资产');
   const before = h.values.get(SNAPSHOT_KEY); h.page.onLoad({id:String(id)}); h.page.onShow();
   assert.equal(h.page.data.name,'占位资产'); assert.equal(h.values.get(SNAPSHOT_KEY),before);
   h.page.onLoad({id:'NaN'}); assert(h.page.data.error);
@@ -234,8 +235,11 @@ await test('添加保存 trim 名称、默认参数、成功反馈和返回', ()
   assert.equal(h.calls.backs,1); assert.equal(h.calls.toasts[0].title,'资产已添加');
   assert.equal(h.page.data.annualPercentage,'15.0%'); assert.equal(h.page.data.dropPercentage,'3.0%');
 });
-await test('同名资产沿用 Flutter 允许规则，各自参数独立', () => {
-  const e = setup(), first = e.ui.create('同名'), second = e.ui.create('同名');
+await test('用户批准差异：UI拒绝同名；Domain仍能恢复两资产及独立参数', () => {
+  const e = setup(), first = e.ui.create('同名'), before = [...e.adapter.values];
+  assert.throws(()=>e.ui.create(' 同名 '),/已存在同名资产/);
+  assert.deepEqual([...e.adapter.values],before);
+  const second = e.assets.createAsset('同名');
   assert.notEqual(first,second); assert.equal(e.ui.home().assetCount,2);
   assert.deepEqual(e.assets.getState().parameterRecords.map(p=>p.overviewId),[first,second]);
 });

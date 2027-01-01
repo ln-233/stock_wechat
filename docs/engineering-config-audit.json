@@ -1,0 +1,165 @@
+{
+  "changed": [
+    "miniprogram/app.json",
+    "project.config.json"
+  ],
+  "privateConfigUnchanged": true,
+  "businessFilesUnchanged": true,
+  "lazyCodeLoading": "requiredComponents",
+  "settings": {
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "useCompilerPlugins": [
+      "typescript"
+    ],
+    "urlCheck": true,
+    "postcss": false,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "condition": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "baseLibrary": "3.17.3",
+  "componentGraph": [
+    {
+      "path": "miniprogram/components/app-icon/index",
+      "component": true,
+      "deps": []
+    },
+    {
+      "path": "miniprogram/components/asset-card/index",
+      "component": true,
+      "deps": [
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index",
+      "component": true,
+      "deps": [
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index",
+      "component": true,
+      "deps": [
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/pages/home/index",
+      "component": false,
+      "deps": [
+        {
+          "tag": "asset-card",
+          "target": "miniprogram/components/asset-card/index"
+        },
+        {
+          "tag": "flutter-nav",
+          "target": "miniprogram/components/flutter-nav/index"
+        },
+        {
+          "tag": "flutter-drawer",
+          "target": "miniprogram/components/flutter-drawer/index"
+        },
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index",
+      "component": false,
+      "deps": [
+        {
+          "tag": "flutter-nav",
+          "target": "miniprogram/components/flutter-nav/index"
+        },
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index",
+      "component": false,
+      "deps": [
+        {
+          "tag": "flutter-nav",
+          "target": "miniprogram/components/flutter-nav/index"
+        },
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/pages/verify/index",
+      "component": false,
+      "deps": []
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index",
+      "component": false,
+      "deps": [
+        {
+          "tag": "flutter-nav",
+          "target": "miniprogram/components/flutter-nav/index"
+        },
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index",
+      "component": false,
+      "deps": [
+        {
+          "tag": "flutter-nav",
+          "target": "miniprogram/components/flutter-nav/index"
+        },
+        {
+          "tag": "app-icon",
+          "target": "miniprogram/components/app-icon/index"
+        }
+      ]
+    }
+  ],
+  "customComponentCount": 4,
+  "componentStructureChanged": false,
+  "runtimeGUI": "Ordinary compile and Home/Drawer PASS; 4 shared components rendered; remaining page runtime manual confirmation pending",
+  "sourceDirectoryBytes": 245092,
+  "consoleErrors": 0,
+  "consoleWarnings": [
+    "base library gray release",
+    "two preload warnings"
+  ],
+  "qualityRescan": "WAITING FOR USER"
+}

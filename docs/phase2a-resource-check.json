@@ -1,12 +1,20 @@
 {
   "status": "PASS",
-  "pages": 4,
-  "wxmlFiles": 7,
-  "iconFiles": 17,
-  "designTokens": 41,
+  "pages": 8,
+  "wxmlFiles": 13,
+  "iconFiles": 7,
+  "designTokens": 150,
   "results": [
     {
+      "file": "miniprogram/components/app-icon/index.wxml",
+      "status": "PASS"
+    },
+    {
       "file": "miniprogram/components/asset-card/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/components/cleared-asset-card/index.wxml",
       "status": "PASS"
     },
     {
@@ -22,11 +30,27 @@
       "status": "PASS"
     },
     {
-      "file": "miniprogram/pages/asset-placeholder/index.wxml",
+      "file": "miniprogram/pages/asset-detail/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/cleared-assets/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/data-safety/index.wxml",
       "status": "PASS"
     },
     {
       "file": "miniprogram/pages/home/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/sell-history/index.wxml",
+      "status": "PASS"
+    },
+    {
+      "file": "miniprogram/pages/settings/index.wxml",
       "status": "PASS"
     },
     {

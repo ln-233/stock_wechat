@@ -1,0 +1,2169 @@
+{
+  "date": "2026-10-03",
+  "mode": "STATIC AUDIT; results retained; no test execution",
+  "automation": {
+    "total": 358,
+    "passed": 358,
+    "failed": 0,
+    "reports": [
+      {
+        "suite": "Business",
+        "file": "docs/test-results.json",
+        "source": "tests/run.cjs",
+        "hash": "c1822843e69339f2ae2e0c5766896b18f02f0f4e8703c96831b0b96df14aac78",
+        "total": 120,
+        "passed": 120,
+        "failed": 0,
+        "results": [
+          {
+            "name": "Dart ↔ TypeScript create",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript create",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript multiple_buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript multiple_buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript partial_sell",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript partial_sell",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript dividend",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript dividend",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript parameters",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript parameters",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript one_lot_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript one_lot_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript all_cleared",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript all_cleared",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript rollback_older_partial_after_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript rollback_older_partial_after_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript rollback_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript rollback_full",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript rollback_all",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript rollback_all",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript rename",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript rename",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript delete_buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript delete_buy",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart ↔ TypeScript delete_asset",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter SQL ↔ TypeScript delete_asset",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 0",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 30",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 31",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 365",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 -1",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 价格日期天数 -365",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 负半天向零截断",
+            "status": "PASS"
+          },
+          {
+            "name": "最小页可复用业务回归",
+            "status": "PASS"
+          },
+          {
+            "name": "创建名称 trim 与重名",
+            "status": "PASS"
+          },
+          {
+            "name": "空名称拒绝且无提交",
+            "status": "PASS"
+          },
+          {
+            "name": "默认参数/状态 watching",
+            "status": "PASS"
+          },
+          {
+            "name": "一笔买入汇总原始精度",
+            "status": "PASS"
+          },
+          {
+            "name": "持仓按播种价排序；同价按原 ID",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝卖出数量 0",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝卖出数量 -1",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝卖出数量 1.5",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝卖出数量 101",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝卖出数量 9007199254740992",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝买入价格 0",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝买入价格 -1",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝买入价格 Infinity",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝买入价格 NaN",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝未来日期输入",
+            "status": "PASS"
+          },
+          {
+            "name": "无效日期拒绝，无溢出自动纠正",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出一份边界",
+            "status": "PASS"
+          },
+          {
+            "name": "全部卖出残量/dr/清仓",
+            "status": "PASS"
+          },
+          {
+            "name": "撤回部分卖出恢复数量与收益",
+            "status": "PASS"
+          },
+          {
+            "name": "撤回全部卖出保留两种价格",
+            "status": "PASS"
+          },
+          {
+            "name": "手动删除买入后撤回按 dr 覆盖数量",
+            "status": "PASS"
+          },
+          {
+            "name": "重复撤回拒绝且不重复增量",
+            "status": "PASS"
+          },
+          {
+            "name": "分红单笔成本/价格与数量",
+            "status": "PASS"
+          },
+          {
+            "name": "分红允许负买价；不更改历史卖出快照",
+            "status": "PASS"
+          },
+          {
+            "name": "分红仅有效买入；清仓分红无数据变化",
+            "status": "PASS"
+          },
+          {
+            "name": "零分红仍重算有效记录",
+            "status": "PASS"
+          },
+          {
+            "name": "负分红拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "100% 下跌参数允许播种为零",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝参数 0/3",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝参数 15/0",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝参数 101/3",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝参数 15/101",
+            "status": "PASS"
+          },
+          {
+            "name": "拒绝参数 -1/3",
+            "status": "PASS"
+          },
+          {
+            "name": "参数更新涵盖软删参数行；读取首条有效行",
+            "status": "PASS"
+          },
+          {
+            "name": "默认参数回退：参数表为空仍能买入",
+            "status": "PASS"
+          },
+          {
+            "name": "首页读取不重算，进入详情才重算",
+            "status": "PASS"
+          },
+          {
+            "name": "进入详情 1e-6 差异门槛",
+            "status": "PASS"
+          },
+          {
+            "name": "归档字段保存；两类列表排除",
+            "status": "PASS"
+          },
+          {
+            "name": "清仓要求有效卖出存在",
+            "status": "PASS"
+          },
+          {
+            "name": "清仓以有效余量总和0判断，非记录数",
+            "status": "PASS"
+          },
+          {
+            "name": "删除资产软删三个集合，保留卖出",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出历史按原日期文本降序，同日 ID 次序",
+            "status": "PASS"
+          },
+          {
+            "name": "所有字段重启持久化，无缓存依赖",
+            "status": "PASS"
+          },
+          {
+            "name": "主快照写入失败不落半笔交易",
+            "status": "PASS"
+          },
+          {
+            "name": "备份写入失败阻止主提交",
+            "status": "PASS"
+          },
+          {
+            "name": "失败写入不消耗 ID",
+            "status": "PASS"
+          },
+          {
+            "name": "事务抛错回滚内存",
+            "status": "PASS"
+          },
+          {
+            "name": "revision 拒绝过期提交",
+            "status": "PASS"
+          },
+          {
+            "name": "损坏主快照不静默清空，显式恢复上一版",
+            "status": "PASS"
+          },
+          {
+            "name": "主快照丢失但备份存在时阻止初始化覆盖",
+            "status": "PASS"
+          },
+          {
+            "name": "校验和修改检测",
+            "status": "PASS"
+          },
+          {
+            "name": "容量失败保留原快照",
+            "status": "PASS"
+          },
+          {
+            "name": "JSON 完整备份恢复保留 dr/archived/关系",
+            "status": "PASS"
+          },
+          {
+            "name": "未来 schemaVersion 拒绝，不覆盖",
+            "status": "PASS"
+          },
+          {
+            "name": "损坏关系与 ID 序列拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "四表 CSV 多行/逗号/双引号/软删/归档/关系",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV CRLF/BOM/表顺序变化",
+            "status": "PASS"
+          },
+          {
+            "name": "旧版 CSV 补默认元数据字段",
+            "status": "PASS"
+          },
+          {
+            "name": "空表 CSV 保留四个表头",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 合并遵循相同 ID 替换及追加",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 数值坏值拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 空数值无法区分 NULL 明确拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 孤立关系拒绝且原状态不变",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 未闭合引号拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 缺表拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 重复段拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 表头重复/列数不一致拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 缺空表表头拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 不允许非有限/非安全整数",
+            "status": "PASS"
+          },
+          {
+            "name": "开发验证命名空间独立",
+            "status": "PASS"
+          },
+          {
+            "name": "工程结构与所有页面资源匹配",
+            "status": "PASS"
+          },
+          {
+            "name": "验证页 App/Page 和真实 wx 适配 API 模拟",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 对照夹具与当前参考源码哈希匹配",
+            "status": "PASS"
+          },
+          {
+            "name": "参数缺失时仍用本次输入重算，与 Flutter 页面一致",
+            "status": "PASS"
+          },
+          {
+            "name": "日期保持 SQLite BINARY 文本排序（点/横杠混合）",
+            "status": "PASS"
+          },
+          {
+            "name": "新旧字段映射包含所有表字段与时间戳",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV 参数默认值与未知列兼容警告",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 98.21249999999999",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 101.14875",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 1.2345",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 -1.2345",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 1.0005",
+            "status": "PASS"
+          },
+          {
+            "name": "Dart 三位格式化 -0.0001",
+            "status": "PASS"
+          },
+          {
+            "name": "默认卖出价按三位文本解析，持久化买入价格不截断",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "Acceptance",
+        "file": "docs/phase15-test-results.json",
+        "source": "tests/phase15.cjs",
+        "hash": "c0cf2200eb10e67ebbc36530978339fb1e76ebe33bf9a11d338e6333fbe70e8a",
+        "total": 18,
+        "passed": 18,
+        "failed": 0,
+        "results": [
+          {
+            "name": "CSV 预览报告计数、零无效、无持久化写入",
+            "status": "PASS"
+          },
+          {
+            "name": "完整CSV→AppState→Storage→新Repository回读",
+            "status": "PASS"
+          },
+          {
+            "name": "业务汇总沿用原Flutter SQL口径，不触发重算",
+            "status": "PASS"
+          },
+          {
+            "name": "无效数值拒绝整份并保留旧Storage",
+            "status": "PASS"
+          },
+          {
+            "name": "CSV语法错误不伪造四表计数",
+            "status": "PASS"
+          },
+          {
+            "name": "关系错误有明确拒绝原因且不落库",
+            "status": "PASS"
+          },
+          {
+            "name": "未知表/列/段外内容均显示警告",
+            "status": "PASS"
+          },
+          {
+            "name": "预览后Storage变化会拒绝过期导入",
+            "status": "PASS"
+          },
+          {
+            "name": "导入主快照保存失败明确报告且旧状态保留",
+            "status": "PASS"
+          },
+          {
+            "name": "导入保存上一版；显式恢复保留原关系",
+            "status": "PASS"
+          },
+          {
+            "name": "归档、软删资产排除汇总但保留总行数",
+            "status": "PASS"
+          },
+          {
+            "name": "真实wx选文件和UTF-8读文件 API 模拟",
+            "status": "PASS"
+          },
+          {
+            "name": "选文件取消显示原因和粘贴替代入口",
+            "status": "PASS"
+          },
+          {
+            "name": "UTF-8读文件失败不会调用导入",
+            "status": "PASS"
+          },
+          {
+            "name": "验证页粘贴预览/导入/回读/编辑失效",
+            "status": "PASS"
+          },
+          {
+            "name": "提交已成功但回读失败时不误报未写入",
+            "status": "PASS"
+          },
+          {
+            "name": "CLI读取样本不改输入文件；明确标注内存Storage",
+            "status": "PASS"
+          },
+          {
+            "name": "CLI坏输入拒绝，禁止把输出写入原Flutter项目",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "UI A",
+        "file": "docs/phase2a-test-results.json",
+        "source": "tests/phase2a.cjs",
+        "hash": "27ec9669a3e2d55666a83832724645846fb06da431afa90ab4bf8b608a8bb8c0",
+        "total": 41,
+        "passed": 41,
+        "failed": 0,
+        "results": [
+          {
+            "name": "空首页读取不写 Storage，正式命名空间固定",
+            "status": "PASS"
+          },
+          {
+            "name": "首页卡片按 ID 排序，仅包含持仓和关注资产",
+            "status": "PASS"
+          },
+          {
+            "name": "仅清仓时保留总览，显示暂无当前资产",
+            "status": "PASS"
+          },
+          {
+            "name": "首页字段与现有 Domain 汇总一致",
+            "status": "PASS"
+          },
+          {
+            "name": "买入后重新读取首页立即更新持仓与成本",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出后重新读取首页更新持仓、收益及计数",
+            "status": "PASS"
+          },
+          {
+            "name": "撤回后重新读取首页恢复持仓与收益",
+            "status": "PASS"
+          },
+          {
+            "name": "参数修改后首页收割价播种价更新",
+            "status": "PASS"
+          },
+          {
+            "name": "全部卖出再撤回时首页清仓状态双向更新",
+            "status": "PASS"
+          },
+          {
+            "name": "Formatter 精度、空值、百分比、负号与零",
+            "status": "PASS"
+          },
+          {
+            "name": "Formatter/ViewModel 不改变业务 Number 或对象",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter 格式归档 fixture 不进入首页，无触发价格重算",
+            "status": "PASS"
+          },
+          {
+            "name": "正式 Storage 不自动读取或覆盖验证区数据",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移预览输出四表、名称和汇总，零写入",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移要求预览和明确确认，取消后不写入",
+            "status": "PASS"
+          },
+          {
+            "name": "确认迁移后正式区回读成功，验证区不变、旧正式数据备份",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移拒绝预览后来源变化、目标变化",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移拒绝损坏或空来源，不影响正式数据",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移主快照写入失败保留旧正式数据与来源",
+            "status": "PASS"
+          },
+          {
+            "name": "首页 onShow / 下拉刷新重读数据且不自动写入",
+            "status": "PASS"
+          },
+          {
+            "name": "首页损坏 Storage 显示错误而非假空态，恢复后可刷新",
+            "status": "PASS"
+          },
+          {
+            "name": "首页详情导航携带 ID；点击导航不改变快照",
+            "status": "PASS"
+          },
+          {
+            "name": "改名空值拒绝，成功刷新，隐藏资产阻止改名",
+            "status": "PASS"
+          },
+          {
+            "name": "删除取消不写入，确认隐藏资产并刷新首页",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移页面取消保留正式数据，确认后刷新",
+            "status": "PASS"
+          },
+          {
+            "name": "资产卡更多菜单 catchtap 隔离导航事件",
+            "status": "PASS"
+          },
+          {
+            "name": "详情路由验证 ID / 隐藏资产，空持仓生命周期不写入",
+            "status": "PASS"
+          },
+          {
+            "name": "路由和组件基础资源完整；核心冻结哈希不变",
+            "status": "PASS"
+          },
+          {
+            "name": "添加空名称/空白拒绝，没有快照写入",
+            "status": "PASS"
+          },
+          {
+            "name": "添加保存 trim 名称、默认参数、成功反馈和返回",
+            "status": "PASS"
+          },
+          {
+            "name": "同名资产沿用 Flutter 允许规则，各自参数独立",
+            "status": "PASS"
+          },
+          {
+            "name": "保存重复点击及提交中点击不会重复创建",
+            "status": "PASS"
+          },
+          {
+            "name": "保存失败保留表单，重试成功；验证区无写入",
+            "status": "PASS"
+          },
+          {
+            "name": "添加导航失败后只重试返回，不重复保存",
+            "status": "PASS"
+          },
+          {
+            "name": "添加页取消无写入，root 打开可回首页",
+            "status": "PASS"
+          },
+          {
+            "name": "添加→返回首页 onShow→立即可见→新上下文回读仍存在",
+            "status": "PASS"
+          },
+          {
+            "name": "添加面对损坏正式快照不覆盖，也不导航",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移预览遇到损坏目标或仅存在备份时拒绝，两区不变",
+            "status": "PASS"
+          },
+          {
+            "name": "Flutter 格式四表迁移保留归档/隐藏、卖出关联、原始浮点与 ID 序列",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移备份写入失败，已有主快照、备份及来源均保持",
+            "status": "PASS"
+          },
+          {
+            "name": "迁移页面源/目标变化后清除失效预览、保留数据并允许重新预览",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "UI A-R",
+        "file": "docs/phase2ar-ui-test-results.json",
+        "source": "tests/phase2ar.cjs",
+        "hash": "e5c5710d8e30e66a206e32ddc4bb7b361af86e41c20253a739992eca7cf8053b",
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "results": [
+          {
+            "name": "320/375/430 宽度导航避让胶囊，保留安全区和可见标题",
+            "status": "PASS"
+          },
+          {
+            "name": "导航 API 缺失/胶囊零值/异常位置时有限尺寸回退",
+            "status": "PASS"
+          },
+          {
+            "name": "原生导航事件与 busy 防重复，首次/窗口变化仅更新布局",
+            "status": "PASS"
+          },
+          {
+            "name": "侧栏关闭/选择触发独立事件，不写 Storage",
+            "status": "PASS"
+          },
+          {
+            "name": "汉堡侧栏开关及 CSV 验收/导出入口保持原接线",
+            "status": "PASS"
+          },
+          {
+            "name": "侧栏数据迁移仍只预览，关闭预览不写正式区",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "CSV",
+        "file": "docs/csv-import-bugfix-tests.json",
+        "source": "tests/csv-import-bugfix.cjs",
+        "hash": "f3aa2e1be29b827b7323625f2d5642cc05cfbd20ed117b123a674438892ce8fd",
+        "total": 18,
+        "passed": 18,
+        "failed": 0,
+        "results": [
+          {
+            "name": "正式区空库：CSV预览不写入，确认后正式Repository回读2资产",
+            "status": "PASS"
+          },
+          {
+            "name": "验证区有数据、正式区空：正式文件导入不修改验证区",
+            "status": "PASS"
+          },
+          {
+            "name": "只写验证区：首页仍为空，namespace绝不合并",
+            "status": "PASS"
+          },
+          {
+            "name": "Storage静默丢写：commit无throw但正式readback为空必须失败",
+            "status": "PASS"
+          },
+          {
+            "name": "异步Storage提交桥：完成写入前不得resolve或触发成功",
+            "status": "PASS"
+          },
+          {
+            "name": "首页曾读取空状态：正式导入后reload立即读取2资产",
+            "status": "PASS"
+          },
+          {
+            "name": "正式Repository回读抛异常：FAIL且页面不显示成功",
+            "status": "PASS"
+          },
+          {
+            "name": "Storage主key写入异常：旧正式数据保持、没有成功",
+            "status": "PASS"
+          },
+          {
+            "name": "重复导入仍为明确确认后的四表替换，无追加重复",
+            "status": "PASS"
+          },
+          {
+            "name": "相同数量但ID/内容不同的合法回读不能通过",
+            "status": "PASS"
+          },
+          {
+            "name": "预览后正式区发生变化：拒绝覆盖并保留现状",
+            "status": "PASS"
+          },
+          {
+            "name": "验证区转正式区也必须强制回读，丢写不能成功",
+            "status": "PASS"
+          },
+          {
+            "name": "验证页自身丢写不再报告验证区导入成功",
+            "status": "PASS"
+          },
+          {
+            "name": "文件异步读取未完成：没有预览/写入/成功，UTF8完成后才能预览",
+            "status": "PASS"
+          },
+          {
+            "name": "正式入口确认取消：两区不变；非法CSV有拒绝原因不写入",
+            "status": "PASS"
+          },
+          {
+            "name": "Drawer正式导入接线：实际菜单import事件选择文件，不进入验证页",
+            "status": "PASS"
+          },
+          {
+            "name": "首页刷新错误：已提交仍不得显示导入成功",
+            "status": "PASS"
+          },
+          {
+            "name": "日志可关闭且只含元信息/数量，禁止输出CSV或资产内容",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "Phase2B",
+        "file": "docs/phase2b-test-results.json",
+        "source": "tests/phase2b.cjs",
+        "hash": "f9510a065e2f7090dbd59dad5016b1df8c40cd0a0897f89c9f12b00fafedd36e",
+        "total": 72,
+        "passed": 72,
+        "failed": 0,
+        "results": [
+          {
+            "name": "新资产首次买入：日期、原始精度、数量、正式命名空间",
+            "status": "PASS"
+          },
+          {
+            "name": "再次买入保留原记录并刷新 detail / home",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝空价格，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝零价格，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝负价格，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝非数字，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝无穷，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝空数量，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝零数量，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝负数量，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝小数数量，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝整数格式小数，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝不安全整数，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝未来日期，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入拒绝无效日期，不产生半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "买入 Storage 写入失败，四表与序列保持",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出默认价格是该记录收割价三位，数量为空日期今天",
+            "status": "PASS"
+          },
+          {
+            "name": "部分卖出保留 active lot，历史成本快照和收益一致",
+            "status": "PASS"
+          },
+          {
+            "name": "全部卖出 qty==remaining：dr=1，overview不归档，Domain判定已清仓",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝超过持仓，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝零数量，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝负数量，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝小数数量，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝零价格，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝负价格，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出拒绝未来日期，无半记录",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出只能操作当前资产所属 active buy",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出已删除或已完全卖出的记录拒绝",
+            "status": "PASS"
+          },
+          {
+            "name": "卖出主快照失败无 sell 半记录，remaining不变",
+            "status": "PASS"
+          },
+          {
+            "name": "分红仅调整全部active成本、保留日期，不新增表/记录",
+            "status": "PASS"
+          },
+          {
+            "name": "分红选择日期不会改变价格，基于原买入日期重算",
+            "status": "PASS"
+          },
+          {
+            "name": "分红0允许，巨大分红负成本保持冻结规则，显示负值",
+            "status": "PASS"
+          },
+          {
+            "name": "分红不改变已经卖出历史的成本和收益",
+            "status": "PASS"
+          },
+          {
+            "name": "分红拒绝非法金额 \"\"",
+            "status": "PASS"
+          },
+          {
+            "name": "分红拒绝非法金额 \"-1\"",
+            "status": "PASS"
+          },
+          {
+            "name": "分红拒绝非法金额 \"NaN\"",
+            "status": "PASS"
+          },
+          {
+            "name": "分红拒绝非法金额 \"Infinity\"",
+            "status": "PASS"
+          },
+          {
+            "name": "分红存储失败无部分成本调整",
+            "status": "PASS"
+          },
+          {
+            "name": "参数表单读取正式值，更新两参数并重算全部 active，首页同步",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 年化0 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 年化负 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 年化超100 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 下跌0 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 下跌负 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 下跌超100 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 空 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数非法 NaN 不写半状态",
+            "status": "PASS"
+          },
+          {
+            "name": "参数100边界允许，播种价0格式为0.000",
+            "status": "PASS"
+          },
+          {
+            "name": "参数存储失败，参数与价格同步保持旧状态",
+            "status": "PASS"
+          },
+          {
+            "name": "首次进入价格变化只提交一次；再次进入/读取不重复写",
+            "status": "PASS"
+          },
+          {
+            "name": "进入详情仅重算当前资产active记录，不改参数/历史/其他资产",
+            "status": "PASS"
+          },
+          {
+            "name": "进入详情写失败无状态改变；pure read仍可看旧价格",
+            "status": "PASS"
+          },
+          {
+            "name": "详情参数缺失使用冻结默认值，读取不插入参数",
+            "status": "PASS"
+          },
+          {
+            "name": "详情 count 为active买入数量，排序播种ASC并列ID，与日期无关",
+            "status": "PASS"
+          },
+          {
+            "name": "ViewModel 不写回展示精度，不增加收藏或分红字段",
+            "status": "PASS"
+          },
+          {
+            "name": "空持仓详情显示真实0条，隐藏/归档/不存在资产拒绝所有操作",
+            "status": "PASS"
+          },
+          {
+            "name": "删除买入软隐藏，菜单不提供编辑，保留历史",
+            "status": "PASS"
+          },
+          {
+            "name": "详情 onLoad 重算一次，onShow/下拉pure read，星标不写",
+            "status": "PASS"
+          },
+          {
+            "name": "只读验收跳过 entry 重算，打开所有表单/保存/删除零写入",
+            "status": "PASS"
+          },
+          {
+            "name": "Home只读条件传递到Detail，普通导航无inspect标记",
+            "status": "PASS"
+          },
+          {
+            "name": "页面表单字段局部更新，日期picker保存点分隔，未提交不写",
+            "status": "PASS"
+          },
+          {
+            "name": "页面 buy 保存立即reload；再次点击不重复提交",
+            "status": "PASS"
+          },
+          {
+            "name": "页面 sell 保存立即reload；再次点击不重复提交",
+            "status": "PASS"
+          },
+          {
+            "name": "页面 dividend 保存立即reload；再次点击不重复提交",
+            "status": "PASS"
+          },
+          {
+            "name": "页面 parameters 保存立即reload；再次点击不重复提交",
+            "status": "PASS"
+          },
+          {
+            "name": "页面存储失败保留输入，解除故障重试一次成功",
+            "status": "PASS"
+          },
+          {
+            "name": "保存成功但重读失败：命令已消费，不允许重复卖出",
+            "status": "PASS"
+          },
+          {
+            "name": "提交中防重入，删除取消无写，确认只删除指定buy ID",
+            "status": "PASS"
+          },
+          {
+            "name": "持仓菜单只有卖出/删除；AddOperation没有卖出/历史/rollback",
+            "status": "PASS"
+          },
+          {
+            "name": "返回 Home onShow反映四种操作最新结果且不触发重算",
+            "status": "PASS"
+          },
+          {
+            "name": "损坏正式区不覆盖或伪装空持仓，错误可见",
+            "status": "PASS"
+          },
+          {
+            "name": "导航星标不产生任何事件或Storage写，320/430宽度避让",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "Phase2C",
+        "file": "docs/phase2c-test-results.json",
+        "source": "tests/phase2c.cjs",
+        "hash": "b07ce4d07fa0f4ac451d095f1395f51f7d0b39956b809bd22e6d0f40219cb82f",
+        "total": 67,
+        "passed": 67,
+        "failed": 0,
+        "results": [
+          {
+            "name": "History 0: header count and original empty state, no write",
+            "status": "PASS"
+          },
+          {
+            "name": "History 1: IDs, date, prices, quantity and profit formatting",
+            "status": "PASS"
+          },
+          {
+            "name": "Multiple history is sell-only, ordered date DESC then frozen ID ASC",
+            "status": "PASS"
+          },
+          {
+            "name": "History filters soft deleted sells and other overview",
+            "status": "PASS"
+          },
+          {
+            "name": "Profit sign/color +400.000",
+            "status": "PASS"
+          },
+          {
+            "name": "Profit sign/color +0.000",
+            "status": "PASS"
+          },
+          {
+            "name": "Profit sign/color -400.000",
+            "status": "PASS"
+          },
+          {
+            "name": "Raw snapshot precision is never rounded by view",
+            "status": "PASS"
+          },
+          {
+            "name": "History date fallback follows source for non-dot input",
+            "status": "PASS"
+          },
+          {
+            "name": "Snapshot profit does not use dividend-adjusted live cost",
+            "status": "PASS"
+          },
+          {
+            "name": "History rejects dr asset",
+            "status": "PASS"
+          },
+          {
+            "name": "History rejects archived asset",
+            "status": "PASS"
+          },
+          {
+            "name": "Rollback selection is read-only and includes revision/buy ownership",
+            "status": "PASS"
+          },
+          {
+            "name": "Partial rollback restores quantity, profit, keeps original stored prices",
+            "status": "PASS"
+          },
+          {
+            "name": "Full rollback revives dr=1 buy and cleared → holding",
+            "status": "PASS"
+          },
+          {
+            "name": "Multiple sells: rollback second 300 only, 400 remains, qty 600 profit 400",
+            "status": "PASS"
+          },
+          {
+            "name": "Multiple sells rollback all: qty1000, active0 profit0; soft rows retained",
+            "status": "PASS"
+          },
+          {
+            "name": "Rollback older partial after final full sale preserves later active sale",
+            "status": "PASS"
+          },
+          {
+            "name": "Duplicate selection rejected, never restores twice",
+            "status": "PASS"
+          },
+          {
+            "name": "Wrong route asset rejected without any mutation",
+            "status": "PASS"
+          },
+          {
+            "name": "Wrong token buy relation rejected",
+            "status": "PASS"
+          },
+          {
+            "name": "Wrong persisted buy relation fails repository validation atomically",
+            "status": "PASS"
+          },
+          {
+            "name": "Adapter rejects foreign/missing buy even if supplied unvalidated state",
+            "status": "PASS"
+          },
+          {
+            "name": "Stale revision rejects after unrelated edit, keeps both edits/quantity",
+            "status": "PASS"
+          },
+          {
+            "name": "Prepared rollback rejects asset later dr",
+            "status": "PASS"
+          },
+          {
+            "name": "Prepared rollback rejects asset later archived",
+            "status": "PASS"
+          },
+          {
+            "name": "Rollback storage failure stock.wechat.v1 preserves formal four tables/sequences",
+            "status": "PASS"
+          },
+          {
+            "name": "Rollback storage failure stock.wechat.v1.backup preserves formal four tables/sequences",
+            "status": "PASS"
+          },
+          {
+            "name": "Rollback updates chosen overview timestamp only, no parameters or other asset",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared 0 with holding/watch/no sells",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared 1: source fields with authoritative formatted profit",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared multiple order recent DESC then frozen ID ASC",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared excludes archived and dr=1 overview",
+            "status": "PASS"
+          },
+          {
+            "name": "Only inactive sells never qualifies as cleared",
+            "status": "PASS"
+          },
+          {
+            "name": "Zero-quantity active buy permits cleared (quantity, not active count)",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared negative profit green, zero plus sign",
+            "status": "PASS"
+          },
+          {
+            "name": "Two buys fully sold; rollback last restores only that lot/Home",
+            "status": "PASS"
+          },
+          {
+            "name": "History onShow reload external sell/rollback with no writes",
+            "status": "PASS"
+          },
+          {
+            "name": "History pull reload stops native indicator",
+            "status": "PASS"
+          },
+          {
+            "name": "Menu only accepts active displayed record, close/cancel zero writes",
+            "status": "PASS"
+          },
+          {
+            "name": "Confirmation rollback immediate reload and repeated click zero extra commit",
+            "status": "PASS"
+          },
+          {
+            "name": "Readonly history propagated: menu never prepares or writes",
+            "status": "PASS"
+          },
+          {
+            "name": "Busy guard refuses reentrant menu, cancel, confirmation and back",
+            "status": "PASS"
+          },
+          {
+            "name": "Stale confirmation error visible, no write, refreshed list",
+            "status": "PASS"
+          },
+          {
+            "name": "Commit success/readback failure consumes command and reports saved status",
+            "status": "PASS"
+          },
+          {
+            "name": "Page storage failure keeps sell active and visible error, retry fresh selection",
+            "status": "PASS"
+          },
+          {
+            "name": "Invalid history route and corrupt formal state error visible/no overwrite",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared onShow reflects rollback and pull without storage writes",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared click follows Flutter history route and readonly propagation",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared stale click reloads, refuses navigation",
+            "status": "PASS"
+          },
+          {
+            "name": "Cleared corrupt state does not masquerade as empty",
+            "status": "PASS"
+          },
+          {
+            "name": "History/cleared back fallback preserves inspect",
+            "status": "PASS"
+          },
+          {
+            "name": "Home menu/summary/Drawer history+cleared routes, export untouched",
+            "status": "PASS"
+          },
+          {
+            "name": "Detail transaction count retains buy count and opens sell-only history",
+            "status": "PASS"
+          },
+          {
+            "name": "History→Cleared→Home→Detail onShow chain reads latest formal snapshot",
+            "status": "PASS"
+          },
+          {
+            "name": "New formal context preserves completed rollback, verification stays isolated",
+            "status": "PASS"
+          },
+          {
+            "name": "Native routes/resources and exact source empty/confirm strings",
+            "status": "PASS"
+          },
+          {
+            "name": "Explicit readonly empty preview never reads or mutates formal records",
+            "status": "PASS"
+          },
+          {
+            "name": "Empty preview query alone never masks formal cleared data",
+            "status": "PASS"
+          },
+          {
+            "name": "Native ActionSheet has exactly one original item; cancellation is silent zero write",
+            "status": "PASS"
+          },
+          {
+            "name": "Native rollback Modal uses original title/body and danger confirmation; cancel zero write",
+            "status": "PASS"
+          },
+          {
+            "name": "Native confirmation callback commits once; repeated callback never replays rollback",
+            "status": "PASS"
+          },
+          {
+            "name": "Native Modal retains revision recheck after intervening change",
+            "status": "PASS"
+          },
+          {
+            "name": "ActionSheet API non-cancel failure visible, retry remains usable without writes",
+            "status": "PASS"
+          },
+          {
+            "name": "Modal API failure consumes selection, visible error and zero commit",
+            "status": "PASS"
+          },
+          {
+            "name": "Unloaded page ignores stale ActionSheet and Modal callbacks",
+            "status": "PASS"
+          },
+          {
+            "name": "No custom History Popover or confirmation overlay remains",
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "suite": "UI System",
+        "file": "docs/ui-system-test-results.json",
+        "source": "tests/ui-system.cjs",
+        "hash": "234a30fda917ee3872af4ec3364da4fc5a8c76ae0f0a50872fa80c8746c9f3fd",
+        "total": 16,
+        "passed": 16,
+        "failed": 0,
+        "results": [
+          {
+            "name": "UI_SPEC / ICON_MAP / Inventory / AGENTS exist and future UI must read standards",
+            "status": "PASS"
+          },
+          {
+            "name": "Visible UI uses one approved icon renderer; no text/emoji/inline SVG/offset hacks",
+            "status": "PASS"
+          },
+          {
+            "name": "Every semantic name has an official pinned TDesign source and legal colors/levels",
+            "status": "PASS"
+          },
+          {
+            "name": "Generated PNGs match official source hashes; selected subset only and 192px transparent resources",
+            "status": "PASS"
+          },
+          {
+            "name": "App has zero runtime npm libraries and no second icon family",
+            "status": "PASS"
+          },
+          {
+            "name": "Standard SVG references removed; only explicit approved illustrations remain",
+            "status": "PASS"
+          },
+          {
+            "name": "All app-icon consumers register the same native component",
+            "status": "PASS"
+          },
+          {
+            "name": "Icon size tokens and generated palette equal approved baseline values",
+            "status": "PASS"
+          },
+          {
+            "name": "Native History action/confirmation APIs used; no old popup or Unicode history glyph",
+            "status": "PASS"
+          },
+          {
+            "name": "Icon resolver validates semantic/level/tone and distinguishes selected state without arbitrary fallback",
+            "status": "PASS"
+          },
+          {
+            "name": "Policy rejects a newly introduced emoji icon",
+            "status": "PASS"
+          },
+          {
+            "name": "Policy rejects text arrows/symbols as isolated UI icons",
+            "status": "PASS"
+          },
+          {
+            "name": "Policy rejects new inline or base64 SVG standard icon",
+            "status": "PASS"
+          },
+          {
+            "name": "Policy rejects new alignment offset but preserves approved decoration/navigation centering",
+            "status": "PASS"
+          },
+          {
+            "name": "Policy rejects unregistered icon names, custom page size and bypass resources",
+            "status": "PASS"
+          },
+          {
+            "name": "Normal punctuation, user data bindings and approved special illustrations are not false positives",
+            "status": "PASS"
+          }
+        ]
+      }
+    ]
+  },
+  "oracleSourceMatches": [
+    {
+      "file": "lib/data/database_helper.dart",
+      "match": true
+    },
+    {
+      "file": "lib/data/utils.dart",
+      "match": true
+    },
+    {
+      "file": "lib/page/stock_transaction_record.dart",
+      "match": true
+    },
+    {
+      "file": "lib/page/stock_history_record.dart",
+      "match": true
+    },
+    {
+      "file": "lib/main.dart",
+      "match": true
+    }
+  ],
+  "previousClosureChanged": [],
+  "featureRows": [
+    {
+      "id": "F01",
+      "name": "Home资产列表与刷新",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F02",
+      "name": "四项资产总览",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F03",
+      "name": "资产卡汇总与排序",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F04",
+      "name": "新增资产",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F05",
+      "name": "重命名资产",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F06",
+      "name": "删除资产",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F07",
+      "name": "持仓详情与有效记录列表",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F08",
+      "name": "普通进入详情价格重算",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F09",
+      "name": "参数读取/默认回退",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F10",
+      "name": "参数修改并重算",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F11",
+      "name": "首次买入",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F12",
+      "name": "再次买入",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F13",
+      "name": "部分卖出",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F14",
+      "name": "全部卖出",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F15",
+      "name": "超量/非法卖出保护",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F16",
+      "name": "分红",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F17",
+      "name": "播种价",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F18",
+      "name": "收割价",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F19",
+      "name": "删除单笔持仓",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F20",
+      "name": "卖出历史/日期排序",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F21",
+      "name": "已实现收益与清仓汇总",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F22",
+      "name": "撤回单笔卖出",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F23",
+      "name": "清仓判定",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F24",
+      "name": "已清仓列表/查看记录",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F25",
+      "name": "清仓后恢复持仓",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F26",
+      "name": "关注中状态",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F27",
+      "name": "详情星标视觉",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F28",
+      "name": "收藏/关注开关业务",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "id": "F29",
+      "name": "Drawer布局及菜单导航",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F30",
+      "name": "CSV文件选择/读取",
+      "status": "PLATFORM REPLACED"
+    },
+    {
+      "id": "F31",
+      "name": "完整四表CSV Restore",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F32",
+      "name": "导入到已有库的合并语义",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "F33",
+      "name": "CSV Export及实际文件输出",
+      "status": "MISSING"
+    },
+    {
+      "id": "F34",
+      "name": "设置业务",
+      "status": "INTENTIONALLY DEFERRED"
+    },
+    {
+      "id": "F35",
+      "name": "检查更新业务",
+      "status": "INTENTIONALLY DEFERRED"
+    },
+    {
+      "id": "F36",
+      "name": "关于我们业务",
+      "status": "INTENTIONALLY DEFERRED"
+    },
+    {
+      "id": "F37",
+      "name": "本地持久化/启动加载",
+      "status": "PLATFORM REPLACED"
+    },
+    {
+      "id": "F38",
+      "name": "四表33字段与关系保真",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F39",
+      "name": "旧CSV字段默认值/空表",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F40",
+      "name": "日期保存/文本排序",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F41",
+      "name": "原始价格精度/展示",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F42",
+      "name": "业务/Storage/CSV错误反馈",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "F43",
+      "name": "空状态及空态快捷入口",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "F44",
+      "name": "危险确认/取消",
+      "status": "PLATFORM REPLACED"
+    },
+    {
+      "id": "F45",
+      "name": "三点系统菜单",
+      "status": "PLATFORM REPLACED"
+    },
+    {
+      "id": "F46",
+      "name": "输入/日期/滚动/导航安全区",
+      "status": "PLATFORM REPLACED"
+    },
+    {
+      "id": "F47",
+      "name": "开发验收/验证区转正式区",
+      "status": "NOT APPLICABLE"
+    }
+  ],
+  "scores": {
+    "Overall": {
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46"
+      ],
+      "items": 42,
+      "score": 40,
+      "percent": 95.2
+    },
+    "CoreBusiness": {
+      "ids": [
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F41"
+      ],
+      "items": 26,
+      "score": 26,
+      "percent": 100
+    },
+    "UI": {
+      "ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F07",
+        "F20",
+        "F24",
+        "F27",
+        "F29",
+        "F43",
+        "F44",
+        "F45",
+        "F46"
+      ],
+      "items": 13,
+      "score": 12.5,
+      "percent": 96.2
+    },
+    "DataMigration": {
+      "ids": [
+        "F31",
+        "F32",
+        "F38",
+        "F39"
+      ],
+      "items": 4,
+      "score": 3.5,
+      "percent": 87.5
+    }
+  },
+  "configuration": {
+    "miniprogramRoot": "miniprogram/",
+    "minified": true,
+    "minifyWXML": true,
+    "minifyWXSS": true,
+    "lazyCodeLoading": "requiredComponents",
+    "libVersion": "3.17.3",
+    "packOptions": {
+      "ignore": [],
+      "include": []
+    },
+    "addAssetPage": {
+      "navigationStyle": "custom",
+      "navigationBarTitleText": "娣诲姞璧勪骇",
+      "usingComponents": {
+        "flutter-nav": "/components/flutter-nav/index",
+        "app-icon": "/components/app-icon/index"
+      }
+    }
+  },
+  "resources": {
+    "pages": [
+      "pages/home/index",
+      "pages/add-asset/index",
+      "pages/asset-detail/index",
+      "pages/verify/index",
+      "pages/sell-history/index",
+      "pages/cleared-assets/index"
+    ],
+    "dependencies": [
+      {
+        "consumer": "miniprogram/components/asset-card/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/components/flutter-drawer/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/components/flutter-nav/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/add-asset/index.json",
+        "tag": "flutter-nav",
+        "target": "/components/flutter-nav/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/add-asset/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/asset-detail/index.json",
+        "tag": "flutter-nav",
+        "target": "/components/flutter-nav/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/asset-detail/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/cleared-assets/index.json",
+        "tag": "flutter-nav",
+        "target": "/components/flutter-nav/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/cleared-assets/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/home/index.json",
+        "tag": "asset-card",
+        "target": "/components/asset-card/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/home/index.json",
+        "tag": "flutter-nav",
+        "target": "/components/flutter-nav/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/home/index.json",
+        "tag": "flutter-drawer",
+        "target": "/components/flutter-drawer/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/home/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/sell-history/index.json",
+        "tag": "flutter-nav",
+        "target": "/components/flutter-nav/index",
+        "missing": [],
+        "component": true
+      },
+      {
+        "consumer": "miniprogram/pages/sell-history/index.json",
+        "tag": "app-icon",
+        "target": "/components/app-icon/index",
+        "missing": [],
+        "component": true
+      }
+    ],
+    "sourceBytes": 245092,
+    "files": 136,
+    "over200KiB": [],
+    "svg": [
+      {
+        "file": "miniprogram/assets/icons/archive-primary.svg",
+        "bytes": 241,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/archive.svg",
+        "bytes": 239,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/auto-graph-white.svg",
+        "bytes": 376,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/back.svg",
+        "bytes": 193,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/calendar.svg",
+        "bytes": 242,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/export.svg",
+        "bytes": 212,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/history-danger.svg",
+        "bytes": 210,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/import.svg",
+        "bytes": 252,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/info.svg",
+        "bytes": 220,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/layers.svg",
+        "bytes": 243,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/menu.svg",
+        "bytes": 196,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/more.svg",
+        "bytes": 181,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/plus.svg",
+        "bytes": 186,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/refresh.svg",
+        "bytes": 205,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/search.svg",
+        "bytes": 220,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/settings.svg",
+        "bytes": 259,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/star-outline.svg",
+        "bytes": 245,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/star.svg",
+        "bytes": 239,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/trend-primary.svg",
+        "bytes": 199,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/trend-white.svg",
+        "bytes": 196,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/undo-danger.svg",
+        "bytes": 209,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/update.svg",
+        "bytes": 233,
+        "runtimeReferenced": false
+      },
+      {
+        "file": "miniprogram/assets/icons/wallet.svg",
+        "bytes": 211,
+        "runtimeReferenced": true
+      },
+      {
+        "file": "miniprogram/assets/icons/warning.svg",
+        "bytes": 207,
+        "runtimeReferenced": false
+      }
+    ]
+  },
+  "strict": "PASS retained: docs/engineering-automation-typecheck.log"
+}

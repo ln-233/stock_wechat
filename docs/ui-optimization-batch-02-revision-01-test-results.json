@@ -1,0 +1,188 @@
+{
+  "suite": "UI Optimization Batch02 Revision01",
+  "total": 45,
+  "passed": 45,
+  "failed": 0,
+  "results": [
+    {
+      "name": "CURRENT selection uses shared selected class and aria state; no navigation/write",
+      "status": "PASS"
+    },
+    {
+      "name": "HOLDING selection uses shared selected class and aria state; no navigation/write",
+      "status": "PASS"
+    },
+    {
+      "name": "WATCHING selection uses shared selected class and aria state; no navigation/write",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEARED selection uses shared selected class and aria state; no navigation/write",
+      "status": "PASS"
+    },
+    {
+      "name": "All four overview cells have identical selected structure, icon/label/value and dividers preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Selected outline has no border box/layout shift/scale; overview dimensions unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Overview remains one gradient four-column group, no second TabBar or new icons",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared component emits exact ID for reopen only; duplicate names irrelevant",
+      "status": "PASS"
+    },
+    {
+      "name": "Native catchtap and hover-stop-propagation isolate reopen button; no footer CTA",
+      "status": "PASS"
+    },
+    {
+      "name": "Card body still emits history only and preserves full root hit area/light feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "home cleared card → ID reopen route → existing form → one new buy → holding Detail and refreshed lists",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets cleared card → ID reopen route → existing form → one new buy → holding Detail and refreshed lists",
+      "status": "PASS"
+    },
+    {
+      "name": "Detail consumes reopen once; cancel/onShow/pull/return never reopen the form",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancel and native back are zero writes even with a zero-residual active buy needing entry recalculate",
+      "status": "PASS"
+    },
+    {
+      "name": "Save delegates to existing Detail.save/addBuy exactly once; no rollback/second overview/parameters/old sells changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Reopen save uses current parameters and existing price calculation, no manual status/dr/archived patch",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing active parameter uses frozen fallback; reopening does not insert a parameter",
+      "status": "PASS"
+    },
+    {
+      "name": "Two historical duplicate-name assets reopen independently by overview ID, target 0",
+      "status": "PASS"
+    },
+    {
+      "name": "Two historical duplicate-name assets reopen independently by overview ID, target 1",
+      "status": "PASS"
+    },
+    {
+      "name": "home double-tap routes once; navigation success remains gated until onShow",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets double-tap routes once; navigation success remains gated until onShow",
+      "status": "PASS"
+    },
+    {
+      "name": "Double/reentrant buy submit creates only one new lot; saving guard remains shared",
+      "status": "PASS"
+    },
+    {
+      "name": "home stale holding card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "home stale deleted card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "home stale archived card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets stale holding card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets stale deleted card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets stale archived card refuses reopen, refreshes current query, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Race after tap/before Detail: now holding refuses auto buy and performs readonly load",
+      "status": "PASS"
+    },
+    {
+      "name": "Race after form opens/before submit: now holding refuses second buy, no write",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage failure keeps existing form input; retry adds exactly one lot with no partial commit",
+      "status": "PASS"
+    },
+    {
+      "name": "Successful save with failed readback consumes form, no second commit or intent reopen",
+      "status": "PASS"
+    },
+    {
+      "name": "home navigation fail releases gate; callback after unload is ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets navigation fail releases gate; callback after unload is ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "Read-only reopen propagates inspect and existing save guard rejects all writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Ordinary release reopen works; forged readonly release deep link remains blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "home invalid overview IDs do not navigate or write",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets invalid overview IDs do not navigate or write",
+      "status": "PASS"
+    },
+    {
+      "name": "Reopen intent opens only after ready; failed initial read can retry once, then no repeat",
+      "status": "PASS"
+    },
+    {
+      "name": "openBuy without source / source without openBuy does not auto-open; no intent persisted",
+      "status": "PASS"
+    },
+    {
+      "name": "Reopen reuses existing validation: invalid price zero transaction",
+      "status": "PASS"
+    },
+    {
+      "name": "Reopen reuses existing validation: zero quantity zero transaction",
+      "status": "PASS"
+    },
+    {
+      "name": "Reopen reuses existing validation: fraction quantity zero transaction",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV/Storage schema/Frozen Core/all other production/evidence protected hashes unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "No copied buy form, status persistence, rollback, new drawer/motion/loading/token changes",
+      "status": "PASS"
+    }
+  ]
+}

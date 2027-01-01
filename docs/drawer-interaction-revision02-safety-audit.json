@@ -1,0 +1,19 @@
+{
+  "productionModified": [
+    "miniprogram/components/flutter-drawer/index.ts",
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "miniprogram/components/flutter-drawer/index.wxss",
+    "miniprogram/pages/home/index.ts",
+    "miniprogram/pages/home/index.wxml"
+  ],
+  "productionScopeViolations": [],
+  "productionAdded": [
+    "miniprogram/ui-adapter/drawer-presentation.ts",
+    "miniprogram/ui-adapter/import-file-picker.ts"
+  ],
+  "productionAddedScopeViolations": [],
+  "flutterModified": [],
+  "flutterAdded": [],
+  "evidenceModified": [],
+  "frozenModified": []
+}

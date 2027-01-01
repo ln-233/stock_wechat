@@ -1,0 +1,611 @@
+Window: "WeChat Web Devtools", App: 微信开发者工具.exe.
+	0 窗格 WeChat Web Devtools Secondary Actions: Raise
+		10 文档 Value: file:///G:/project/%E5%BE%AE%E4%BF%A1web%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7/resources/app.asar/html/electron-project.html?projectpath=G%3A%5CProject%5Cstock_wechat&projectname=undefined&projectid=G%3A%5CProject%5Cstock_wechat&theme=dark&skeletonPath=C%3A%5CUsers%5Cadmin%5CAppData%5CLocal%5C%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7%5CUser%20Data%5Cf520ab8450e1f2c926d3b5286a669967%5CWeappCache%5CskeletonCache%5C44bc1c41a9af1c23b784afe428fc9d51%2Fpageskeleton.html&frame=0&devid=s0&runtimeid=0&devtype=miniprogram&proxyPort=42048&userDataPath=C%3A%255CUsers%255Cadmin%255CAppData%255CLocal%255C%25E5%25BE%25AE%25E4%25BF%25A1%25E5%25BC%2580%25E5%258F%2591%25E8%2580%2585%25E5%25B7%25A5%25E5%2585%25B7%255CUser%2520Data%255Cf520ab8450e1f2c926d3b5286a669967&appVersion=2.02.2608080&appVersionType=0 ID: 566176
+			11 文本 微信开发者工具
+			12 文本 项目
+			13 文本 文件
+			14 文本 编辑
+			15 文本 工具
+			16 文本 ...
+			17 文本 微信开发者工具 Stable 2.02.2608080
+			18 文本 小程序模式
+			19 文本 
+			20 文本 预览
+			21 文本 真机调试
+			22 文本 上传
+			23 未加标签的图片 要获取缺失的图片说明，请打开上下文菜单。
+			24 链接
+			25 链接
+			26 链接
+			249 文本 预览
+			250 文本 编辑
+			31 文本 普通编译
+			32 文本 
+			33 文本 0
+			34 文本 :
+			35 文本 25
+			317 链接 ID: simulator-navigationbar-right
+			318 链接 ID: simulator-navigationbar-right-exit
+			319 窗格
+				355 文档 Webview: pages/home/index Value: http://127.0.0.1:25852/__pageframe__/pages/home/index
+					386 按钮 菜单
+						387 图像
+					388 文本 我的资产
+					389 按钮 刷新
+						390 图像
+					1143 文本 资产总览
+					1144 图像
+					1145 文本 股票数量
+					1146 文本 3
+					1147 图像
+					1148 文本 持仓中
+					1149 文本 3
+					1150 图像
+					1151 文本 关注中
+					1152 文本 0
+					1153 按钮 已清仓 0
+						1154 图像
+						1155 文本 已清仓
+						1156 文本 0
+					1157 文本 中证红利ETF
+					1158 文本 持仓中
+					1159 按钮 资产菜单
+						1160 图像
+					1161 文本 记录数
+					1162 文本 11
+					1163 文本 持仓数量
+					1164 文本 28400
+					1165 文本 平均成本
+					1166 文本 1.562
+					1167 文本 收割价
+					1168 文本 1.557
+					1169 文本 播种价
+					1170 文本 1.526
+					1171 文本 自由现金流
+					1172 文本 持仓中
+					1173 按钮 资产菜单
+						1174 图像
+					1175 文本 记录数
+					1176 文本 9
+					1177 文本 持仓数量
+					1178 文本 9000
+					1179 文本 平均成本
+					1180 文本 1.338
+					1181 文本 收割价
+					1182 文本 1.327
+					1183 文本 播种价
+					1184 文本 1.294
+					1185 文本 123
+					1186 文本 持仓中
+					1187 按钮 资产菜单
+						1188 图像
+					1189 文本 记录数
+					1190 文本 1
+					1191 文本 持仓数量
+					1192 文本 1000
+					1193 文本 平均成本
+					1194 文本 100.000
+					1195 文本 收割价
+					1196 文本 100.833
+					1197 文本 播种价
+					1198 文本 98.817
+					461 按钮 添加资产
+						462 图像
+						463 文本 添加资产
+			43 组
+				251 组 ID: appservice
+					252 窗格
+						321 文档 小程序逻辑层 Value: http://127.0.0.1:25852/appservice/s0/_sessionId/simulator-app-session-s0/mainframe?load
+							322 窗格
+								339 文档 小程序逻辑层 Value: http://127.0.0.1:25852/appservice/instanceframe?s=1790871509941&autoload#id_1
+							356 窗格
+								360 文档 Value: http://127.0.0.1:25852/appservice/appContext?contextName=app&id=ifr-1_2#id_1
+							357 窗格
+								358 文档 Value: http://127.0.0.1:25852/appservice/app_xrframe_renderContext?contextName=app_xrframe_render&id=ifr-1_3&empty=true#id_1
+							361 窗格
+								362 文档 Value: http://127.0.0.1:25852/appservice/app_sub_debugContext?contextName=app_sub_debug&id=ifr-1_4&empty=true#id_1
+							383 窗格
+								464 文档 小程序逻辑层 Value: http://127.0.0.1:25852/appservice/instanceframe?s=1790871509941#id_2
+			323 链接 ID: simulator-navigationbar-right
+			324 链接 ID: simulator-navigationbar-right-exit
+			44 文本 iPhone 15 Pro Max 65% 16
+			45 文本 
+			46 文本 页面路径
+			47 文本 pages/home/index
+			325 链接 复制
+			48 组 ID: editor-root
+				50 应用程序 Secondary Actions: Raise
+					51 内容信息 ID: workbench.parts.titlebar
+						988 文本 50_persistence_after_storage_raw.json - stock_wechat - WeChat Web Devtools
+						52 工具栏
+							281 按钮 Toggle Primary Side Bar (Ctrl+Shift+Alt+B)
+								567 文本 
+							283 按钮 切换面板 (Ctrl+J)
+								568 文本 
+							285 按钮 Toggle Secondary Side Bar (Ctrl+Alt+B)
+								569 文本 
+					56 选项卡 活动视图切换器
+						57 选项卡项目 (selectable) 资源管理器 (Ctrl+K Ctrl+Shift+E)
+							989 文本 
+						58 选项卡项目 (selectable) Search (Ctrl+Shift+F)
+							571 文本 
+						59 选项卡项目 (selectable) 源代码管理 (Ctrl+Shift+G)
+							572 文本 
+						60 选项卡项目 (selectable) 扩展 (Ctrl+Shift+X)
+							573 文本 
+						61 菜单项目 其他视图
+							574 文本 
+					62 列表 资源管理器操作
+						289 菜单项目 Views and More Actions...
+					63 按钮 文件资源管理器部分
+						575 文本 
+						261 文本 STOCK_WECHAT
+					65 树 树
+						160 树项目 (selectable) 37_resume_add_asset_regression_devtools.jpg ID: list_id_1_83
+							161 文本 37_resume_add_asset_regression_devtools.jpg
+						162 树项目 (selectable) 38_resume_add_asset_return_accessibility.txt ID: list_id_1_84
+							163 文本 38_resume_add_asset_return_accessibility.txt
+						164 树项目 (selectable) 38_resume_add_asset_return_devtools.jpg ID: list_id_1_85
+							165 文本 38_resume_add_asset_return_devtools.jpg
+						166 树项目 (selectable) 39_persistence_asset_input_accessibility.txt ID: list_id_1_86
+							167 文本 39_persistence_asset_input_accessibility.txt
+						168 树项目 (selectable) 39_persistence_asset_input_devtools.jpg ID: list_id_1_87
+							169 文本 39_persistence_asset_input_devtools.jpg
+						170 树项目 (selectable) 40_persistence_asset_created_accessibility.txt ID: list_id_1_88
+							171 文本 40_persistence_asset_created_accessibility.txt
+						172 树项目 (selectable) 40_persistence_asset_created_devtools.jpg ID: list_id_1_89
+							173 文本 40_persistence_asset_created_devtools.jpg
+						174 树项目 (selectable) 41_persistence_buy_input_accessibility.txt ID: list_id_1_90
+							175 文本 41_persistence_buy_input_accessibility.txt
+						176 树项目 (selectable) 41_persistence_buy_input_devtools.jpg ID: list_id_1_91
+							177 文本 41_persistence_buy_input_devtools.jpg
+						178 树项目 (selectable) 42_persistence_buy_saved_accessibility.txt ID: list_id_1_92
+							179 文本 42_persistence_buy_saved_accessibility.txt
+						180 树项目 (selectable) 42_persistence_buy_saved_devtools.jpg ID: list_id_1_93
+							181 文本 42_persistence_buy_saved_devtools.jpg
+						182 树项目 (selectable) 43_persistence_before_readback_accessibility.txt ID: list_id_1_94
+							183 文本 43_persistence_before_readback_accessibility.txt
+						184 树项目 (selectable) 43_persistence_before_readback_devtools.jpg ID: list_id_1_95
+							185 文本 43_persistence_before_readback_devtools.jpg
+						186 树项目 (selectable) 44_persistence_before_storage_raw.json ID: list_id_1_96
+							187 文本 44_persistence_before_storage_raw.json
+							948 文本 2
+						188 树项目 (selectable) 45_persistence_before_storage.json ID: list_id_1_97
+							189 文本 45_persistence_before_storage.json
+						190 树项目 (selectable) 46_persistence_project_closed_accessibility.txt ID: list_id_1_98
+							191 文本 46_persistence_project_closed_accessibility.txt
+						192 树项目 (selectable) 46_persistence_project_closed_devtools.jpg ID: list_id_1_99
+							193 文本 46_persistence_project_closed_devtools.jpg
+						194 树项目 (selectable) 47_persistence_restarted_project_list_accessibility.txt ID: list_id_1_100
+							195 文本 47_persistence_restarted_project_list_accessibility.txt
+						196 树项目 (selectable) 47_persistence_restarted_project_list_devtools.jpg ID: list_id_1_101
+							197 文本 47_persistence_restarted_project_list_devtools.jpg
+						198 树项目 (selectable) 48_persistence_reopened_project_identity_accessibility.txt ID: list_id_1_102
+							559 文本 48_persistence_reopened_project_identity_accessibility.txt
+						200 树项目 (selectable) 48_persistence_reopened_project_identity_devtools.jpg ID: list_id_1_103
+							560 文本 48_persistence_reopened_project_identity_devtools.jpg
+						202 树项目 (selectable) 49_persistence_after_readback_accessibility.txt ID: list_id_1_104
+							918 文本 49_persistence_after_readback_accessibility.txt
+						204 树项目 (selectable) 49_persistence_after_readback_devtools.jpg ID: list_id_1_105
+							919 文本 49_persistence_after_readback_devtools.jpg
+						206 树项目 (selectable) 50_persistence_after_storage_raw.json ID: list_id_1_106
+							920 文本 50_persistence_after_storage_raw.json
+							974 文本 2
+						208 树项目 (selectable) 51_persistence_after_storage.json ID: list_id_1_107
+							995 文本 51_persistence_after_storage.json
+						210 树项目 (selectable) 52_persistence_reopened_home_card_accessibility.txt ID: list_id_1_108
+							1001 文本 52_persistence_reopened_home_card_accessibility.txt
+						213 树项目 (selectable) 52_persistence_reopened_home_card_devtools.jpg ID: list_id_1_109
+							1002 文本 52_persistence_reopened_home_card_devtools.jpg
+					66 按钮 大纲 Section
+						577 文本 
+					67 按钮 时间线 Section
+						578 文本 
+					68 主要 ID: workbench.parts.editor
+						69 选项卡
+							70 选项卡项目 (selectable) 44_persistence_before_storage_raw.json
+								263 文本 44_persistence_before_storage_raw.json
+								949 文本 2
+								72 列表 Tab actions
+									73 按钮 关闭 (Ctrl+F4)
+										950 文本 
+							951 选项卡项目 (selectable) 预览版
+								975 文本 50_persistence_after_storage_raw.json
+								976 文本 2
+								953 列表 Tab actions
+									954 按钮 关闭 (Ctrl+F4)
+										990 文本 
+						74 工具栏 Editor actions
+							991 按钮 向右拆分编辑器 (Ctrl+\) [Alt] 向下拆分编辑器
+								992 文本 
+							993 菜单项目 更多操作...
+								994 文本 
+						77 列表
+							78 列表项目 (selectable)
+								960 文本 docs
+								961 文本 
+							80 列表项目 (selectable)
+								962 文本 visual
+								963 文本 
+							82 列表项目 (selectable)
+								964 文本 wechat-actual
+								965 文本 
+							84 列表项目 (selectable)
+								966 文本 phase2b-e2e-01
+								967 文本 
+							86 列表项目 (selectable)
+								982 文本 50_persistence_after_storage_raw.json
+						969 editor (settable, string) 预览版 Value: "{"appId":"wx97ea4f727c0f951e","key":"stock.wechat.v1","checksum":"78659af5","schemaVersion":1,"metadata":{"revision":8,"nextIds":{"stockOverviews":5,"buyRecords":45,"sellRecords":23,"parameterRecords":5}},"asset":{"id":4,"stockName":"UI_TEST_PERSISTENCE","archived":0,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:09:32.506"},"parameterRecords":[{"id":4,"overviewId":4,"annualPercentageRate":0.15,"dropStep":0.97,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:07:17.345"}],"buyRecords":[{"id":44,"overviewId":4,"buyDate":"2026.10.02","buyPrice":10,"sellPrice":10.125,"residualQuantity":100,"nextBuyPrice":9.82125,"dr":0,"createdAt":"2026-10-02T00:09:32.506","updatedAt":"2026-10-02T00:09:32.506"}],"sellRecords":[]}"
+					126 选项卡 活动视图切换器
+						127 选项卡项目 (selectable) 构建
+						128 选项卡项目 (selectable) 调试器 - Errors: 1, Warnings: 7
+							326 文本 调试器
+							1199 文本 1, 7
+						129 选项卡项目 (selectable) 问题 (Ctrl+K Ctrl+Shift+M) - 总计 5 个问题
+							130 文本 问题
+							983 文本 5
+						132 选项卡项目 (selectable) 输出
+						254 选项卡项目 (selectable) 调试控制台 (Ctrl+Shift+Y)
+							255 文本 调试控制台
+						133 选项卡项目 (selectable) 终端 (Ctrl+`)
+							134 文本 终端
+						135 选项卡项目 (selectable) 代码质量
+					136 工具栏 调试器操作
+					137 工具栏
+						138 按钮 最大化面板大小
+							587 文本 
+						140 按钮 关闭面板
+							588 文本 
+					296 窗格
+						297 文档 Value: devtools://devtools/bundled/devtools_app.html?remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@d2d27ce0ec51a3e5b5d20a0c4c6458456140ad50/&can_dock=&toolbarColor=rgba(223,223,223,1)&textColor=rgba(0,0,0,1)&experiments=true
+							298 组
+								299 按钮 Select an element in the page to inspect it
+								300 选项卡 Panels
+									301 选项卡项目 (selectable) Wxml ID: tab-wxml
+									302 选项卡项目 (selectable) Console ID: tab-console
+									303 选项卡项目 (selectable) Sources ID: tab-sources
+									304 选项卡项目 (selectable) Network ID: tab-network
+								306 菜单项目 More tabs
+								307 按钮 Settings
+								308 菜单项目 Customize and control DevTools
+								309 选项卡面板 Console panel
+									327 按钮 Show console sidebar
+									328 按钮 Clear console
+									329 按钮 JavaScript context: top
+									330 按钮 Create live expression
+									331 菜单项目 Log level: Default levels
+										332 文本 Default levels
+									466 文本 1 hidden
+									333 按钮 Console settings
+									334 组
+										589 组
+											590 文本 [] simulator launch failed Error: simulator launch failed at G:\project\微信web开发者工具\resources\app.asar\js\b7dcb8a827af5764977e86540fc6dffc.js:2:13896
+											591 文本 (env: Windows,mp,2.02.2608080; lib: 3.17.3)
+										344 组
+											345 文本 [自动热重载] 已开启代码文件保存后自动热重载
+										346 组
+											347 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												348 文本 WAServiceMainContext
+												349 文本 …
+												350 文本 t=wechat&v=3.17.3:1
+											351 文本 
+											352 文本 [system]
+											353 文本 
+											354 文本 WeChatLib: 3.17.3 (2026.9.30 08:19:56)
+										365 组
+											366 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												367 文本 WAServiceMainContext
+												368 文本 …
+												369 文本 t=wechat&v=3.17.3:1
+											370 文本 
+											371 文本 [system]
+											372 文本 
+											373 文本 Subpackages: N/A
+										374 组
+											375 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												376 文本 WAServiceMainContext
+												377 文本 …
+												378 文本 t=wechat&v=3.17.3:1
+											379 文本 
+											380 文本 [system]
+											381 文本 
+											382 文本 LazyCodeLoading: false
+										384 组
+											385 文本 [基础库] 正在使用灰度中的基础库 3.17.3 进行调试。如有问题，请前往工具栏-详情-本地设置更改基础库版本。
+										467 组
+											468 链接 import-debug.ts:11
+											469 文本 
+											470 文本 [HOME_LOAD]
+											471 文本 
+											472 树
+												473 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 4}
+													474 文本 
+													475 组
+														476 文本 {
+														477 文本 namespace
+														478 文本 :
+														479 文本 "
+														480 文本 stock.wechat.v1
+														481 文本 "
+														482 文本 ,
+														483 文本 assetCount
+														484 文本 :
+														485 文本 4
+														486 文本 }
+										487 组
+											488 链接 import-debug.ts:11
+											489 文本 
+											490 文本 [HOME_LOAD]
+											491 文本 
+											492 树
+												493 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 4}
+													494 文本 
+													495 组
+														496 文本 {
+														497 文本 namespace
+														498 文本 :
+														499 文本 "
+														500 文本 stock.wechat.v1
+														501 文本 "
+														502 文本 ,
+														503 文本 assetCount
+														504 文本 :
+														505 文本 4
+														506 文本 }
+										550 组
+											551 文本 The resource
+											552 链接 http://127.0.0.1:25852/__dev__/WAServiceMainContext.js?t=wechat&v=3.17.3
+											553 文本 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+										554 组
+											555 文本 The resource
+											556 链接 http://127.0.0.1:25852/__dev__/WAAutoService.js?t=wechat&v=3.17.3
+											557 文本 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+										763 组
+											1200 文本 JSON
+											1201 文本 .
+											1202 文本 stringify
+											1203 文本 ((()
+											1204 文本 =>
+											1205 文本 {
+											1206 文本 const
+											1207 文本 
+											1208 文本 e
+											1209 文本 =
+											1210 文本 JSON
+											1211 文本 .
+											1212 文本 parse
+											1213 文本 (
+											1214 文本 wx
+											1215 文本 .
+											1216 文本 getStorageSync
+											1217 文本 (
+											1218 文本 'stock.wechat.v1'
+											1219 文本 ));
+											1220 文本 const
+											1221 文本 
+											1222 文本 s
+											1223 文本 =
+											1224 文本 JSON
+											1225 文本 .
+											1226 文本 parse
+											1227 文本 (
+											1228 文本 e
+											1229 文本 .
+											1230 文本 payload
+											1231 文本 );
+											1232 文本 const
+											1233 文本 
+											1234 文本 a
+											1235 文本 =
+											1236 文本 s
+											1237 文本 .
+											1238 文本 stockOverviews
+											1239 文本 .
+											1240 文本 find
+											1241 文本 (
+											1242 文本 a
+											1243 文本 =>
+											1244 文本 a
+											1245 文本 .
+											1246 文本 stockName
+											1247 文本 ===
+											1248 文本 'UI_TEST_PERSISTENCE'
+											1249 文本 );
+											1250 文本 return
+											1251 文本 {
+											1252 文本 appId
+											1253 文本 :
+											1254 文本 wx
+											1255 文本 .
+											1256 文本 getAccountInfoSync
+											1257 文本 ().
+											1258 文本 miniProgram
+											1259 文本 .
+											1260 文本 appId
+											1261 文本 ,
+											1262 文本 key
+											1263 文本 :
+											1264 文本 'stock.wechat.v1'
+											1265 文本 ,
+											1266 文本 checksum
+											1267 文本 :
+											1268 文本 e
+											1269 文本 .
+											1270 文本 checksum
+											1271 文本 ,
+											1272 文本 schemaVersion
+											1273 文本 :
+											1274 文本 s
+											1275 文本 .
+											1276 文本 schemaVersion
+											1277 文本 ,
+											1278 文本 metadata
+											1279 文本 :
+											1280 文本 s
+											1281 文本 .
+											1282 文本 metadata
+											1283 文本 ,
+											1284 文本 asset
+											1285 文本 :
+											1286 文本 a
+											1287 文本 ,
+											1288 文本 parameterRecords
+											1289 文本 :
+											1290 文本 s
+											1291 文本 .
+											1292 文本 parameterRecords
+											1293 文本 .
+											1294 文本 filter
+											1295 文本 (
+											1296 文本 r
+											1297 文本 =>
+											1298 文本 r
+											1299 文本 .
+											1300 文本 overviewId
+											1301 文本 ===
+											1302 文本 a
+											1303 文本 .
+											1304 文本 id
+											1305 文本 ),
+											870 文本 buyRecords
+											871 文本 :
+											872 文本 s
+											873 文本 .
+											874 文本 buyRecords
+											875 文本 .
+											876 文本 filter
+											877 文本 (
+											878 文本 r
+											879 文本 =>
+											880 文本 r
+											881 文本 .
+											882 文本 overviewId
+											883 文本 ===
+											884 文本 a
+											885 文本 .
+											886 文本 id
+											887 文本 ),
+											888 文本 sellRecords
+											889 文本 :
+											890 文本 s
+											891 文本 .
+											892 文本 sellRecords
+											893 文本 .
+											894 文本 filter
+											895 文本 (
+											896 文本 r
+											897 文本 =>
+											898 文本 r
+											899 文本 .
+											900 文本 overviewId
+											901 文本 ===
+											902 文本 a
+											903 文本 .
+											904 文本 id
+											905 文本 )};})())
+										906 组 "{"appId":"wx97ea4f727c0f951e","key":"stock.wechat.v1","checksum":"78659af5","schemaVersion":1,"metadata":{"revision":8,"nextIds":{"stockOverviews":5,"buyRecords":45,"sellRecords":23,"parameterRecords":5}},"asset":{"id":4,"stockName":"UI_TEST_PERSISTENCE","archived":0,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:09:32.506"},"parameterRecords":[{"id":4,"overviewId":4,"annualPercentageRate":0.15,"dropStep":0.97,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:07:17.345"}],"buyRecords":[{"id":44,"overviewId":4,"buyDate":"2026.10.02","buyPrice":10,"sellPrice":10.125,"residualQuantity":100,"nextBuyPrice":9.82125,"dr":0,"createdAt":"2026-10-02T00:09:32.506","updatedAt":"2026-10-02T00:09:32.506"}],"sellRecords":[]}"
+											907 文本 "
+											908 文本 {"appId":"wx97ea4f727c0f951e","key":"stock.wechat.v1","checksum":"78659af5","schemaVersion":1,"metadata":{"revision":8,"nextIds":{"stockOverviews":5,"buyRecords":45,"sellRecords":23,"parameterRecords":5}},"asset":{"id":4,"stockName":"UI_TEST_PERSISTENCE","archived":0,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:09:32.506"},"parameterRecords":[{"id":4,"overviewId":4,"annualPercentageRate":0.15,"dropStep":0.97,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:07:17.345"}],"buyRecords":[{"id":44,"overviewId":4,"buyDate":"2026.10.02","buyPrice":10,"sellPrice":10.125,"residualQuantity":100,"nextBuyPrice":9.82125,"dr":0,"createdAt":"2026-10-02T00:09:32.506","updatedAt":"2026-10-02T00:09:32.506"}],"sellRecords":[]}
+											909 文本 "
+										1004 组
+											1005 文本 [自动热重载] 已开启代码文件保存后自动热重载
+										1036 树项目 (selectable) Warning WAWorker.js:1 [worker] reportRealtimeAction:fail not support
+											1037 组
+												1038 链接 WAWorker.js:1
+												1039 文本 
+												1040 文本 [worker] reportRealtimeAction:fail not support
+										1112 组
+											1113 文本 [自动热重载] 已开启代码文件保存后自动热重载
+										1114 组
+											1115 链接 import-debug.ts:11
+											1116 文本 
+											1117 文本 [HOME_LOAD]
+											1118 文本 
+											1119 树
+												1120 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 4}
+													1121 文本 
+													1122 组
+														1123 文本 {
+														1124 文本 namespace
+														1125 文本 :
+														1126 文本 "
+														1127 文本 stock.wechat.v1
+														1128 文本 "
+														1129 文本 ,
+														1130 文本 assetCount
+														1131 文本 :
+														1132 文本 4
+														1133 文本 }
+										1306 组
+											1307 链接 import-debug.ts:11
+											1308 文本 
+											1309 文本 [HOME_LOAD]
+											1310 文本 
+											1311 树
+												1312 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 3}
+													1313 文本 
+													1314 组
+														1315 文本 {
+														1316 文本 namespace
+														1317 文本 :
+														1318 文本 "
+														1319 文本 stock.wechat.v1
+														1320 文本 "
+														1321 文本 ,
+														1322 文本 assetCount
+														1323 文本 :
+														1324 文本 3
+														1325 文本 }
+									335 组
+										336 编辑 (settable, string) Console prompt
+										337 组
+											910 文本 ​
+							310 组
+								311 菜单项目 More Tools
+								312 选项卡
+									313 选项卡项目 (selectable) Console ID: tab-console-view
+									314 选项卡项目 (selectable) Task ID: tab-task
+								315 按钮 Close drawer
+								316 选项卡面板 Console panel
+					88 状态 ID: workbench.parts.statusbar
+						142 组 2 个错误, 3 条警告 ID: status.problems
+							143 按钮 2 个错误, 3 条警告
+								984 文本 
+								985 文本 2
+								986 文本 
+								987 文本 3
+						89 组 进度和简要通知 ID: status.ext.sntc
+						148 组 JSON ID: status.editor.mode
+							149 按钮 JSON
+						970 组 Editor Language Status: Schema Validated, JSON schema configured ID: status.languageStatus
+							971 按钮 Editor Language Status: Schema Validated, JSON schema configured
+						150 组 CRLF ID: status.editor.eol
+							151 按钮 CRLF
+						152 组 UTF-8 ID: status.editor.encoding
+							153 按钮 UTF-8
+						154 组 空格: 2 ID: status.editor.indentation
+							155 按钮 空格: 2
+						156 组 行 1，列 769 ID: status.editor.selection
+							157 按钮 行 1，列 769
+						92 组 已为屏幕阅读器优化 ID: status.editor.screenReaderMode
+							93 按钮 已为屏幕阅读器优化
+						94 组 undefined ID: status.devtools.compiletext
+						95 组
+					96 警报
+					97 警报
+					98 补充
+					99 补充
+		2 窗格 (disabled)
+		3 窗格
+			4 窗格
+				5 窗格
+					6 窗格
+						7 窗格
+							8 窗格
+							9 窗格
+
+Selected text: ```
+"{"appId":"wx97ea4f727c0f951e","key":"stock.wechat.v1","checksum":"78659af5","schemaVersion":1,"metadata":{"revision":8,"nextIds":{"stockOverviews":5,"buyRecords":45,"sellRecords":23,"parameterRecords":5}},"asset":{"id":4,"stockName":"UI_TEST_PERSISTENCE","archived":0,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:09:32.506"},"parameterRecords":[{"id":4,"overviewId":4,"annualPercentageRate":0.15,"dropStep":0.97,"dr":0,"createdAt":"2026-10-02T00:07:17.345","updatedAt":"2026-10-02T00:07:17.345"}],"buyRecords":[{"id":44,"overviewId":4,"buyDate":"2026.10.02","buyPrice":10,"sellPrice":10.125,"residualQuantity":100,"nextBuyPrice":9.82125,"dr":0,"createdAt":"2026-10-02T00:09:32.506","updatedAt":"2026-10-02T00:09:32.506"}],"sellRecords":[]}"
+```
+
+Note: Pay special attention to the content selected by the user. If the user asks a question or refers to the content they are looking at on-screen, they might be referring to the selected content (but they might be referring to something else that's visible, too).

@@ -1,0 +1,167 @@
+{
+  "suite": "Drawer Interaction Revision02",
+  "total": 39,
+  "passed": 39,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Settings native tap emits exactly one accepted action",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings closes Drawer and clears lock before navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Settings always attempts the registered route including Home becoming busy",
+      "status": "PASS"
+    },
+    {
+      "name": "100 repeated Settings cycles produce 100 distinct navigation attempts",
+      "status": "PASS"
+    },
+    {
+      "name": "Captured action survives close observer and caller event mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "Deferred property/render/restore acknowledgements execute action once in order",
+      "status": "PASS"
+    },
+    {
+      "name": "Menu tap propagates to panel stop, never invokes sibling Mask close",
+      "status": "PASS"
+    },
+    {
+      "name": "Pending action guard releases after successful navigation attempt",
+      "status": "PASS"
+    },
+    {
+      "name": "Native navigation fail releases pending and preserves genuine error",
+      "status": "PASS"
+    },
+    {
+      "name": "Thrown navigation API releases pending so a reopened menu still works",
+      "status": "PASS"
+    },
+    {
+      "name": "Synchronous Component event failure clears its pending WeakSet",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate menu before render commit is rejected instead of queued twice",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask tap closes successfully across five independent open cycles",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask live WXML has only tap and move, no start/end/cancel tap suppression",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask viewport hit box/layering/pointer rules are explicit and motion unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Panel tap stops propagation without closing or swallowing child menu tap",
+      "status": "PASS"
+    },
+    {
+      "name": "Picker cancel is neutral, clears transient error/status and busy",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancel never invokes parser, formal commit, file reader or Storage writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Next Import after cancel stays usable and genuine API failure remains visible",
+      "status": "PASS"
+    },
+    {
+      "name": "API unavailable is a genuine error, not neutral cancel",
+      "status": "PASS"
+    },
+    {
+      "name": "File read failure still displays red-error state without parser/write",
+      "status": "PASS"
+    },
+    {
+      "name": "File read cancel text is not misclassified as picker cancellation",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid CSV still reaches original parser and displays genuine validation error",
+      "status": "PASS"
+    },
+    {
+      "name": "Cancel classifier scopes English cancel to the original picker failure only",
+      "status": "PASS"
+    },
+    {
+      "name": "Open atomically commits page lock and fixed offset from one viewport capture",
+      "status": "PASS"
+    },
+    {
+      "name": "Full freeze contract protects both signs of native page scroll independently of touchmove",
+      "status": "PASS"
+    },
+    {
+      "name": "Close clears fixed styles and restores exact captured scrollTop once after render commit",
+      "status": "PASS"
+    },
+    {
+      "name": "Pull-down callback cannot reload while open and restores reload after close",
+      "status": "PASS"
+    },
+    {
+      "name": "Native Drawer scroll-view retains vertical owner, no catchtouchmove on shell",
+      "status": "PASS"
+    },
+    {
+      "name": "Mask up/down moves cannot generate page action, queries, restores, patches or writes",
+      "status": "PASS"
+    },
+    {
+      "name": "No live WXS binding and dormant source remains byte identical",
+      "status": "PASS"
+    },
+    {
+      "name": "No guessed animation timer, per-frame scrolling or repeated capture",
+      "status": "PASS"
+    },
+    {
+      "name": "Late opening query after close/unload cannot reopen or lock the page",
+      "status": "PASS"
+    },
+    {
+      "name": "Failed viewport capture fails closed and allows retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore failure cannot swallow an accepted Settings action or leave pending lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Rapid repeated open/close avoids overlapping capture or restore",
+      "status": "PASS"
+    },
+    {
+      "name": "Temporary page-lock/menu diagnostics only appear in develop without userMode",
+      "status": "PASS"
+    },
+    {
+      "name": "Real WXML/resources compile statically and Settings/Core/evidence stay protected",
+      "status": "PASS"
+    },
+    {
+      "name": "Original Home transaction/filter/reopen/import commit code strips exactly to Revision01 source",
+      "status": "PASS"
+    }
+  ],
+  "status": "CODE COMPLETE / WAITING FOR TRUE DEVICE RE-REVIEW",
+  "swipe": "SUSPENDED",
+  "limit": "Native bindings/tree and asynchronous API/commit models verified; native hit-testing, physical pull-down and full scroll freeze/restore still require true-device Gates A/B."
+}

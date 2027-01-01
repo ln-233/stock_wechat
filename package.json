@@ -9,11 +9,27 @@
     "oracle": "node tools/flutter-oracle.cjs",
     "verify:csv": "npm run build:test && node tools/verify-csv.cjs",
     "test:acceptance": "npm run build:test && node tests/phase15.cjs",
-    "test:ui": "npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs"
+    "test:ui": "npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs",
+    "test:csv-import": "npm run build:test && node tests/csv-import-bugfix.cjs",
+    "test:phase2b": "npm run build:test && node tests/phase2b.cjs",
+    "test:phase2c": "npm run build:test && node tests/phase2c.cjs",
+    "build:icons": "node tools/build-ui-icons.cjs",
+    "test:ui-system": "npm run build:test && node tests/ui-system.cjs",
+    "test:ui-optimization": "npm run build:test && node tests/ui-optimization.cjs",
+    "test:ux-polish": "npm run build:test && node tests/ux-polish.cjs",
+    "test:batch02-revision01": "npm run build:test && node tests/batch02-revision01.cjs",
+    "test:drawer-swipe": "npm run build:test && node tests/drawer-swipe.cjs",
+    "test:font-settings": "npm run build:test && node tests/font-settings.cjs",
+    "test:drawer-interaction": "npm run build:test && node tests/drawer-interaction.cjs",
+    "test:drawer-revision02": "npm run build:test && node tests/drawer-revision02.cjs",
+    "test:filter-motion": "npm run build:test && node tests/home-filter-motion.cjs",
+    "test:phase2d-a": "npm run build:test && node tests/phase2da.cjs",
+    "test:storage-v2": "npm run build:test && node tests/storage-v2.cjs"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
-    "miniprogram-api-typings": "4.1.0"
+    "@resvg/resvg-js": "2.6.2",
+    "miniprogram-api-typings": "4.1.0",
+    "tdesign-icons-svg": "0.4.7",
+    "typescript": "5.9.3"
   }
 }
-

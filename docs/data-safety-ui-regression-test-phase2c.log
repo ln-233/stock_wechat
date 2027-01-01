@@ -1,0 +1,16 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:phase2c
+> npm run build:test && node tests/phase2c.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+{"phase":"2C","total":67,"passed":67,"failed":0}

@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>方案 B · 现代精致财富卡片风 | 资产持仓管理 UI/UX 原型</title>
+<style>
+  :root {
+    --wb-bg: #E8ECF5;
+    --wb-panel: #FFFFFF;
+    --wb-border: #D9DFEE;
+    --wb-text: #141B2D;
+    --wb-muted: #5F6B85;
+    --wb-accent: #4F63F6;
+    --wb-accent-soft: #EEF1FF;
+
+    /* 方案 B: Modern Wealth Card Tokens */
+    --c-page: #F5F7FC;
+    --c-card: #FFFFFF;
+    --c-subtle: #F7F9FE;
+    --c-track: #ECEFF8;
+    --c-primary: #4F63F6;
+    --c-primary-dark: #3749D1;
+    --c-primary-soft: #EEF1FF;
+    --c-hero: linear-gradient(135deg, #2B3990 0%, #4F63F6 55%, #6B7CFF 100%);
+    --c-text: #141B2D;
+    --c-muted: #727E97;
+    --c-border: #E7ECF7;
+    --c-hairline: #EEF1F9;
+    --c-harvest: #F03E58;
+    --c-harvest-soft: #FFF0F3;
+    --c-sowing: #0FA968;
+    --c-sowing-soft: #ECFBF3;
+    --c-mask: rgba(20, 27, 45, 0.50);
+
+    --r-card: 16px;
+    --r-panel: 12px;
+    --r-btn: 12px;
+    --r-input: 12px;
+    --r-pill: 999px;
+    --shadow-card: 0 10px 28px rgba(31, 47, 96, 0.06);
+    --shadow-hero: 0 14px 32px rgba(64, 84, 232, 0.24);
+    --shadow-fab: 0 10px 24px rgba(79, 99, 246, 0.34);
+
+    --t-display: 22px;
+    --t-nav: 18px;
+    --t-section: 16.5px;
+    --t-home-title: 16.5px;
+    --t-body: 14px;
+    --t-val: 14px;
+    --t-label: 11.5px;
+    --t-caption: 12px;
+    --t-btn: 14px;
+    --t-btn-lg: 16px;
+    --t-fab: 15px;
+    --t-chip: 11.5px;
+    --t-empty: 17px;
+    --t-input: 16px;
+    --t-overview-num: 21px;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif; background: var(--wb-bg); color: var(--wb-text); min-height: 100vh; }
+  button { font-family: inherit; cursor: pointer; border: none; background: transparent; padding: 0; color: inherit; }
+  input { font-family: inherit; }
+  a { text-decoration: none; color: inherit; }
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  /* ===== Desktop Workbench ===== */
+  .wb-shell {
+    max-width: 1320px; margin: 0 auto; padding: 20px 24px 36px;
+    display: grid; grid-template-columns: 330px minmax(390px, 1fr) 310px; gap: 24px; align-items: start;
+  }
+  @media (max-width: 1140px) { .wb-shell { grid-template-columns: 1fr 410px; } .wb-right { grid-column: 1 / -1; } }
+  @media (max-width: 820px) { .wb-shell { grid-template-columns: 1fr; padding: 12px; } .wb-stage { order: -1; } }
+
+  .wb-card {
+    background: var(--wb-panel); border: 1px solid var(--wb-border);
+    border-radius: 14px; padding: 16px; margin-bottom: 14px;
+    box-shadow: 0 4px 12px rgba(31, 47, 96, 0.04);
+  }
+  .wb-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .wb-badge {
+    width: 30px; height: 30px; border-radius: 9px;
+    background: var(--c-hero); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 14px; flex-shrink: 0;
+  }
+  .wb-brand h1 { font-size: 15px; margin: 0; line-height: 1.3; }
+  .wb-brand p { font-size: 12px; margin: 2px 0 0; color: var(--wb-muted); }
+  .wb-label { font-size: 11px; font-weight: 600; color: var(--wb-muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 8px; }
+
+  .proposal-tabs { display: flex; flex-direction: column; gap: 6px; }
+  .proposal-tab {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 9px 12px; border-radius: 9px; border: 1px solid var(--wb-border);
+    font-size: 13px; color: var(--wb-text); background: #fff; transition: all 150ms ease;
+  }
+  .proposal-tab:hover { background: #F7F9FE; border-color: #C7D2FE; }
+  .proposal-tab.active { background: var(--wb-accent-soft); border-color: var(--wb-accent); color: var(--wb-accent); font-weight: 600; }
+  .proposal-tab small { font-size: 11px; opacity: 0.78; font-weight: 400; }
+
+  .nav-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .wb-btn {
+    padding: 8px 10px; border-radius: 8px; border: 1px solid var(--wb-border);
+    background: #fff; font-size: 12px; color: var(--wb-text); text-align: left;
+  }
+  .wb-btn:hover { background: #F7F9FE; }
+  .wb-btn.active { background: var(--wb-accent); color: #fff; border-color: var(--wb-accent); font-weight: 500; }
+  .wb-btn.toggle-on { background: #FEF3C7; color: #92400E; border-color: #F59E0B; font-weight: 600; }
+
+  .font-pills { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+  .font-pill {
+    padding: 7px 0; border-radius: 8px; border: 1px solid var(--wb-border);
+    font-size: 12px; text-align: center; background: #fff; color: var(--wb-text);
+  }
+  .font-pill.active { background: var(--wb-accent); color: #fff; border-color: var(--wb-accent); font-weight: 600; }
+
+  .token-list { display: grid; gap: 7px; font-size: 12px; }
+  .token-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .token-swatch { display: inline-flex; align-items: center; gap: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+  .swatch-dot { width: 12px; height: 12px; border-radius: 3px; border: 1px solid rgba(0,0,0,0.12); display: inline-block; }
+  .rationale-list { margin: 0; padding-left: 16px; font-size: 12px; line-height: 1.6; color: var(--wb-muted); }
+  .rationale-list strong { color: var(--wb-text); }
+
+  /* ===== Phone Stage ===== */
+  .wb-stage { display: flex; flex-direction: column; align-items: center; }
+  .phone-meta { font-size: 12px; color: var(--wb-muted); margin-bottom: 10px; display: flex; gap: 10px; align-items: center; }
+  .phone-meta span { background: #fff; border: 1px solid var(--wb-border); padding: 3px 10px; border-radius: 999px; }
+
+  .phone-frame {
+    width: 391px; padding: 8px; border-radius: 44px; background: #171B26;
+    box-shadow: 0 30px 64px rgba(20, 27, 45, 0.28), 0 0 0 1px rgba(255,255,255,0.08) inset;
+  }
+  .phone {
+    position: relative; width: 375px; height: 812px; border-radius: 36px; overflow: hidden;
+    background: var(--c-page); color: var(--c-text); display: flex; flex-direction: column; font-size: var(--t-body);
+  }
+  .phone.font-adjusted .wrap-num { white-space: normal; overflow: visible; overflow-wrap: anywhere; text-overflow: clip; }
+
+  .wx-header {
+    background: #FFFFFF; flex-shrink: 0; position: relative; z-index: 20;
+    border-bottom: 1px solid rgba(231, 236, 247, 0.7);
+  }
+  .wx-statusbar {
+    height: 44px; padding: 0 22px 8px 26px; display: flex; align-items: flex-end; justify-content: space-between;
+    font-size: 14px; font-weight: 600; color: var(--c-text);
+  }
+  .wx-status-icons { display: flex; align-items: center; gap: 5px; }
+  .wx-navbar { height: 44px; position: relative; display: flex; align-items: center; padding: 0 10px; }
+  .wx-nav-left { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 10px; color: var(--c-text); z-index: 2; }
+  .wx-nav-left:active { background: var(--c-primary-soft); }
+  .wx-nav-title {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-size: var(--t-nav); font-weight: 700; color: var(--c-text);
+  }
+  .wx-capsule {
+    margin-left: auto; width: 87px; height: 32px; border-radius: 16px;
+    border: 0.5px solid rgba(20, 27, 45, 0.14); background: rgba(255, 255, 255, 0.92);
+    display: flex; align-items: center;
+  }
+  .wx-capsule-btn { flex: 1; height: 100%; display: flex; align-items: center; justify-content: center; }
+  .wx-capsule-sep { width: 0.5px; height: 18px; background: rgba(20, 27, 45, 0.16); }
+
+  .wx-body { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 14px 14px 108px; position: relative; }
+  .wx-body.no-fab-pad { padding-bottom: 38px; }
+  .wx-body::-webkit-scrollbar { width: 0; height: 0; }
+  .wx-home-indicator {
+    position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
+    width: 134px; height: 5px; border-radius: 3px; background: rgba(20, 27, 45, 0.2); pointer-events: none; z-index: 95;
+  }
+
+  .icon { width: 20px; height: 20px; display: block; flex-shrink: 0; }
+  .icon-sm { width: 16px; height: 16px; }
+  .icon-xs { width: 14px; height: 14px; }
+  .icon-lg { width: 22px; height: 22px; }
+  .icon-xl { width: 32px; height: 32px; }
+  .icon-display { width: 46px; height: 46px; }
+
+  /* ===== Proposal B: Hero Wealth Overview ===== */
+  .b-hero {
+    background: var(--c-hero);
+    border-radius: 20px;
+    padding: 16px 14px 14px;
+    color: #fff;
+    box-shadow: var(--shadow-hero);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .b-hero::before {
+    content: ""; position: absolute; right: -42px; top: -46px;
+    width: 160px; height: 160px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.24) 0%, rgba(255,255,255,0) 70%);
+    pointer-events: none;
+  }
+  .b-hero::after {
+    content: ""; position: absolute; left: -30px; bottom: -56px;
+    width: 140px; height: 140px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(165,180,252,0.28) 0%, rgba(255,255,255,0) 72%);
+    pointer-events: none;
+  }
+  .b-hero-head { position: relative; display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .b-hero-title { font-size: var(--t-section); font-weight: 600; letter-spacing: 0.01em; }
+  .b-hero-pill {
+    font-size: 11px; padding: 3px 9px; border-radius: 999px;
+    background: rgba(255,255,255,0.16); color: rgba(255,255,255,0.92);
+    backdrop-filter: blur(6px);
+  }
+  .b-metrics {
+    position: relative; display: flex; align-items: stretch;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 14px;
+    padding: 3px;
+    backdrop-filter: blur(8px);
+  }
+  .b-indicator {
+    position: absolute; top: 3px; bottom: 3px; left: 3px;
+    width: calc((100% - 6px) / 4);
+    border-radius: 11px;
+    background: rgba(255,255,255,0.26);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.52), 0 4px 12px rgba(20,27,45,0.12);
+    pointer-events: none;
+    transition: transform 180ms cubic-bezier(.2,.8,.2,1);
+    z-index: 0;
+  }
+  .b-indicator.pos-0 { transform: translate3d(0%, 0, 0); }
+  .b-indicator.pos-1 { transform: translate3d(100%, 0, 0); }
+  .b-indicator.pos-2 { transform: translate3d(200%, 0, 0); }
+  .b-indicator.pos-3 { transform: translate3d(300%, 0, 0); }
+  .b-metric-btn {
+    position: relative; z-index: 1; flex: 1; min-width: 0;
+    padding: 9px 2px 8px;
+    display: flex; flex-direction: column; align-items: center; gap: 3px; color: rgba(255,255,255,0.88);
+  }
+  .b-metric-btn.active { color: #fff; }
+  .b-m-num { font-size: var(--t-overview-num); font-weight: 700; line-height: 1.15; }
+  .b-m-lbl { font-size: 11px; opacity: 0.92; white-space: nowrap; }
+
+  /* ===== Proposal B: Modern Asset Card with 3-Point Price Signal Bar ===== */
+  .b-card {
+    background: var(--c-card);
+    border: 1px solid var(--c-border);
+    border-radius: var(--r-card);
+    padding: 15px 14px 14px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow-card);
+    cursor: pointer;
+    transition: transform 120ms ease;
+  }
+  .b-card:active { transform: scale(0.99); }
+  .b-card-top { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+  .b-card-title-wrap { flex: 1; min-width: 0; }
+  .b-name-row { display: flex; align-items: center; gap: 7px; }
+  .b-name {
+    font-size: var(--t-home-title); font-weight: 700; color: var(--c-text);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .b-status {
+    flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px;
+    font-size: var(--t-chip); font-weight: 600; padding: 2px 8px; border-radius: var(--r-pill);
+  }
+  .b-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .b-status.holding { background: var(--c-sowing-soft); color: var(--c-sowing); }
+  .b-status.holding .b-dot { background: var(--c-sowing); }
+  .b-status.watching { background: var(--c-primary-soft); color: var(--c-primary); }
+  .b-status.watching .b-dot { background: var(--c-primary); }
+  .b-meta-line {
+    font-size: var(--t-label); color: var(--c-muted); margin-top: 5px;
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  }
+  .b-meta-chip {
+    background: var(--c-subtle); border: 1px solid var(--c-hairline);
+    padding: 2px 7px; border-radius: 6px; font-weight: 500; color: var(--c-text);
+  }
+  .b-more {
+    width: 32px; height: 30px; display: flex; align-items: center; justify-content: center;
+    border-radius: 8px; color: var(--c-muted); flex-shrink: 0;
+  }
+  .b-more:active { background: var(--c-track); }
+
+  /* Signature 3-Point Price Gauge: 播种价 ── 平均成本 ── 收割价 */
+  .b-gauge {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+    position: relative;
+    padding: 10px 0 0;
+  }
+  .b-gauge-track {
+    position: absolute; top: 3px; left: 16%; right: 16%; height: 4px; border-radius: 4px;
+    background: linear-gradient(90deg, #0FA968 0%, #94A3B8 50%, #F03E58 100%);
+    opacity: 0.72;
+  }
+  .b-gauge-dot {
+    position: absolute; top: 0px; width: 10px; height: 10px; border-radius: 50%;
+    border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.18);
+  }
+  .b-gauge-dot.sow { left: calc(16.6% - 5px); background: var(--c-sowing); }
+  .b-gauge-dot.avg { left: calc(50% - 5px); background: var(--c-text); }
+  .b-gauge-dot.harv { right: calc(16.6% - 5px); background: var(--c-harvest); }
+  .b-g-cell {
+    border-radius: 10px; padding: 8px 6px; text-align: center; min-width: 0;
+  }
+  .b-g-cell.sow { background: var(--c-sowing-soft); }
+  .b-g-cell.avg { background: var(--c-subtle); border: 1px solid var(--c-hairline); }
+  .b-g-cell.harv { background: var(--c-harvest-soft); }
+  .b-g-lbl { font-size: var(--t-label); display: block; margin-bottom: 2px; color: var(--c-muted); }
+  .b-g-cell.sow .b-g-lbl { color: var(--c-sowing); }
+  .b-g-cell.harv .b-g-lbl { color: var(--c-harvest); }
+  .b-g-val { font-size: var(--t-val); font-weight: 700; line-height: 1.25; display: block; }
+  .b-g-cell.sow .b-g-val { color: var(--c-sowing); }
+  .b-g-cell.avg .b-g-val { color: var(--c-text); }
+  .b-g-cell.harv .b-g-val { color: var(--c-harvest); }
+
+  /* Cleared Card */
+  .b-reopen {
+    display: inline-flex; align-items: center; gap: 3px;
+    padding: 5px 10px; border-radius: var(--r-pill);
+    background: var(--c-primary-soft); color: var(--c-primary);
+    font-size: var(--t-label); font-weight: 600; flex-shrink: 0;
+  }
+  .b-cleared-panel {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    background: var(--c-subtle); border: 1px solid var(--c-hairline);
+    border-radius: var(--r-panel); padding: 12px;
+  }
+  .b-c-cell { text-align: center; min-width: 0; }
+  .b-c-lbl { font-size: var(--t-label); color: var(--c-muted); display: block; margin-bottom: 2px; }
+  .b-c-val { font-size: var(--t-val); font-weight: 600; color: var(--c-text); }
+  .b-c-profit { font-size: calc(var(--t-val) + 2px); font-weight: 700; }
+  .pos { color: var(--c-harvest); }
+  .neg { color: var(--c-sowing); }
+
+  /* ===== Proposal B: Detail ===== */
+  .b-param-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+  .b-param-card {
+    border-radius: 14px; padding: 15px 14px; border: 1px solid transparent;
+    box-shadow: var(--shadow-card);
+  }
+  .b-param-card.annual { background: linear-gradient(145deg, #F1F4FF 0%, #E6ECFF 100%); border-color: #DCE3FF; }
+  .b-param-card.drop { background: linear-gradient(145deg, #EEFCF5 0%, #DFF8EB 100%); border-color: #CBEFE0; }
+  .b-param-lbl { font-size: var(--t-label); color: var(--c-text); opacity: 0.78; margin-bottom: 6px; display: block; }
+  .b-param-val { font-size: 24px; font-weight: 700; line-height: 1.15; }
+  .b-param-card.annual .b-param-val { color: var(--c-primary); }
+  .b-param-card.drop .b-param-val { color: var(--c-sowing); }
+
+  .b-history-strip {
+    width: 100%; display: flex; align-items: center; justify-content: space-between;
+    padding: 13px 15px; border-radius: 14px; background: #fff;
+    border: 1px solid var(--c-border); box-shadow: var(--shadow-card);
+    margin-bottom: 16px; font-size: var(--t-body); font-weight: 600;
+  }
+  .b-count-pill {
+    font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: var(--c-primary-soft); color: var(--c-primary); font-weight: 600;
+  }
+  .b-sec-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: var(--t-section); font-weight: 700; }
+  .b-holding-card {
+    background: #fff; border: 1px solid var(--c-border); border-radius: var(--r-card);
+    padding: 13px 10px 13px 13px; margin-bottom: 11px; box-shadow: var(--shadow-card);
+    display: flex; align-items: flex-start; gap: 11px;
+  }
+  .b-date-badge {
+    width: 56px; min-height: 68px; border-radius: 12px;
+    background: linear-gradient(160deg, #F0F3FF 0%, #E5EAFF 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; flex-shrink: 0;
+  }
+  .b-date-yr { font-size: 11px; color: var(--c-primary); opacity: 0.85; }
+  .b-date-md { font-size: 13px; font-weight: 700; color: var(--c-primary-dark); }
+  .b-h-body { flex: 1; min-width: 0; }
+  .b-h-top { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .b-h-targets { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .b-h-box { border-radius: 9px; padding: 6px 8px; }
+  .b-h-box.sow { background: var(--c-sowing-soft); }
+  .b-h-box.harv { background: var(--c-harvest-soft); }
+  .b-h-lbl { font-size: 11px; color: var(--c-muted); display: block; margin-bottom: 1px; }
+  .b-h-box.sow .b-h-lbl { color: var(--c-sowing); }
+  .b-h-box.harv .b-h-lbl { color: var(--c-harvest); }
+  .b-h-val { font-size: var(--t-val); font-weight: 700; color: var(--c-text); }
+  .b-h-box.sow .b-h-val { color: var(--c-sowing); }
+  .b-h-box.harv .b-h-val { color: var(--c-harvest); }
+
+  /* Sell Summary Banner */
+  .b-hist-banner {
+    background: var(--c-hero); border-radius: 18px; padding: 18px 18px; color: #fff;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: var(--shadow-hero); margin-bottom: 14px;
+  }
+  .b-hist-circle {
+    width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.2);
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* Add Asset & Shared Controls */
+  .b-panel {
+    background: #fff; border: 1px solid var(--c-border); border-radius: var(--r-card);
+    padding: 18px; margin-bottom: 12px; box-shadow: var(--shadow-card);
+  }
+  .b-add-icon {
+    width: 58px; height: 58px; border-radius: 18px;
+    background: var(--c-primary-soft); color: var(--c-primary);
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 14px;
+  }
+  .b-input {
+    width: 100%; height: 48px; border-radius: var(--r-input);
+    border: 1px solid var(--c-border); background: var(--c-subtle);
+    padding: 0 14px; font-size: var(--t-input); color: var(--c-text); outline: none;
+  }
+  .b-input:focus { border-color: var(--c-primary); background: #fff; }
+  .b-btn-primary {
+    width: 100%; min-height: 46px; border-radius: var(--r-btn);
+    background: var(--c-hero); color: #fff; font-size: var(--t-btn-lg); font-weight: 600;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    box-shadow: 0 6px 16px rgba(79, 99, 246, 0.22);
+  }
+  .b-btn-secondary {
+    width: 100%; min-height: 44px; border-radius: var(--r-btn);
+    background: var(--c-track); color: var(--c-text); font-size: var(--t-btn); font-weight: 600;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .b-btn-outline {
+    width: 100%; min-height: 44px; border-radius: var(--r-btn);
+    background: #fff; color: var(--c-primary); border: 1.5px solid var(--c-primary);
+    font-size: var(--t-btn); font-weight: 600; display: flex; align-items: center; justify-content: center;
+  }
+  .b-btn-danger {
+    width: 100%; min-height: 44px; border-radius: var(--r-btn);
+    background: var(--c-harvest); color: #fff; font-size: var(--t-btn); font-weight: 600;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .b-btn-primary:disabled, .b-btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
+
+  .b-notice {
+    display: flex; align-items: center; gap: 8px; padding: 11px 13px; border-radius: 12px;
+    background: var(--c-primary-soft); color: var(--c-primary); font-size: var(--t-label); margin-bottom: 12px;
+  }
+  .b-empty {
+    background: #fff; border: 1px solid var(--c-border); border-radius: var(--r-card);
+    padding: 38px 20px; text-align: center; box-shadow: var(--shadow-card);
+  }
+  .b-empty-ico {
+    width: 58px; height: 58px; border-radius: 18px; background: var(--c-primary-soft); color: var(--c-primary);
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;
+  }
+  .b-empty-ico.danger { background: var(--c-harvest-soft); color: var(--c-harvest); }
+  .b-summary-2x2 {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0;
+  }
+  .b-s-cell { background: var(--c-subtle); border: 1px solid var(--c-hairline); border-radius: 10px; padding: 10px; text-align: center; }
+  .b-s-lbl { font-size: var(--t-label); color: var(--c-muted); display: block; margin-bottom: 2px; }
+  .b-s-val { font-size: 16px; font-weight: 700; }
+  .b-text-btn { color: var(--c-primary); font-size: var(--t-btn); font-weight: 600; padding: 6px 0; }
+  .b-slider { width: 100%; accent-color: var(--c-primary); margin: 12px 0 8px; }
+  .b-font-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--c-muted); }
+  .b-font-labels .active { color: var(--c-primary); font-weight: 700; }
+
+  .wx-fab {
+    position: absolute; right: 16px; bottom: 26px; z-index: 30;
+    height: 50px; padding: 0 20px; border-radius: 16px;
+    background: var(--c-hero); color: #fff; box-shadow: var(--shadow-fab);
+    display: flex; align-items: center; gap: 7px; font-size: var(--t-fab); font-weight: 600;
+  }
+
+  /* Drawer */
+  .drawer-layer { position: absolute; inset: 0; z-index: 70; visibility: hidden; pointer-events: none; transition: visibility 0s linear 220ms; }
+  .drawer-layer.open { visibility: visible; pointer-events: auto; transition-delay: 0s; }
+  .drawer-mask { position: absolute; inset: 0; background: var(--c-mask); opacity: 0; transition: opacity 200ms ease; }
+  .drawer-layer.open .drawer-mask { opacity: 1; }
+  .drawer-panel {
+    position: absolute; top: 0; bottom: 0; left: 0; width: 84.5%;
+    background: #F4F6FC; border-radius: 0 22px 22px 0;
+    transform: translate3d(-100%, 0, 0); transition: transform 220ms cubic-bezier(.2,0,0,1);
+    overflow-y: auto; padding: 50px 14px 28px; box-shadow: 6px 0 28px rgba(20,27,45,0.18);
+  }
+  .drawer-layer.open .drawer-panel { transform: translate3d(0,0,0); }
+  .b-drawer-banner {
+    background: var(--c-hero); border-radius: 18px; padding: 22px 18px; color: #fff;
+    display: flex; align-items: center; gap: 13px; margin-bottom: 18px;
+    box-shadow: var(--shadow-hero);
+  }
+  .b-drawer-logo {
+    width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,0.22);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .d-sec { font-size: 12px; color: var(--c-muted); margin: 16px 2px 8px; font-weight: 500; }
+  .b-drawer-card {
+    width: 100%; display: flex; align-items: center; gap: 12px;
+    background: #fff; border: 1px solid var(--c-border); border-radius: 14px;
+    padding: 13px; margin-bottom: 9px; text-align: left; box-shadow: 0 4px 12px rgba(31,47,96,0.04);
+  }
+  .b-d-ico {
+    width: 38px; height: 38px; border-radius: 11px; background: var(--c-primary-soft); color: var(--c-primary);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+
+  /* Native Overlays */
+  .wx-overlay { position: absolute; inset: 0; z-index: 80; background: var(--c-mask); display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .wx-overlay.bottom { align-items: flex-end; padding: 0; }
+  .wx-sheet { width: 100%; background: #fff; border-radius: 22px 22px 0 0; padding: 10px 16px 26px; }
+  .wx-grabber { width: 38px; height: 4px; border-radius: 2px; background: #D7DCEE; margin: 0 auto 12px; }
+  .wx-sheet-title { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+  .wx-choice { width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 4px; text-align: left; border-radius: 12px; }
+  .wx-choice:active { background: var(--c-subtle); }
+  .wx-choice-ico { width: 40px; height: 40px; border-radius: 50%; background: var(--c-primary-soft); color: var(--c-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .wx-choice-ico.green { background: var(--c-sowing-soft); color: var(--c-sowing); }
+  .wx-dialog { width: 100%; max-width: 335px; max-height: 82%; overflow-y: auto; background: #fff; border-radius: 18px; padding: 18px; }
+  .wx-dialog-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .wx-dialog-title { font-size: 16px; font-weight: 700; }
+  .wx-field { margin-bottom: 12px; }
+  .wx-field label { display: block; font-size: 12px; color: var(--c-muted); margin-bottom: 5px; }
+  .wx-input-row { display: flex; align-items: center; justify-content: space-between; background: var(--c-subtle); border: 1px solid var(--c-border); border-radius: 10px; padding: 0 12px; height: 44px; }
+  .wx-input-row input { flex: 1; min-width: 0; border: none; background: transparent; outline: none; font-size: 15px; color: var(--c-text); }
+  .wx-hint { font-size: 12px; color: var(--c-muted); line-height: 1.45; margin-bottom: 10px; }
+  .wx-warn { font-size: 12px; color: var(--c-harvest); line-height: 1.5; margin: 8px 0; }
+  .wx-btn-row { display: flex; gap: 10px; margin-top: 14px; }
+  .wx-btn-row > button { flex: 1; }
+  .wx-actionsheet { width: 100%; background: #F7F7F7; border-radius: 14px 14px 0 0; overflow: hidden; }
+  .wx-as-item { width: 100%; height: 54px; background: #fff; font-size: 16px; color: #111827; display: flex; align-items: center; justify-content: center; }
+  .wx-as-item + .wx-as-item { border-top: 0.5px solid #EAEAEA; }
+  .wx-as-item.danger { color: #FA5151; }
+  .wx-as-gap { height: 8px; background: #F7F7F7; }
+  .wx-as-cancel { padding-bottom: 14px; height: 64px; }
+  .wx-modal { width: 296px; background: #fff; border-radius: 12px; overflow: hidden; text-align: center; }
+  .wx-modal-body { padding: 24px 20px 20px; }
+  .wx-modal-title { font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+  .wx-modal-text { font-size: 14px; color: #666; line-height: 1.55; text-align: left; }
+  .wx-modal-actions { display: flex; border-top: 0.5px solid #E5E5E5; height: 52px; }
+  .wx-modal-btn { flex: 1; font-size: 16px; font-weight: 500; color: #111827; }
+  .wx-modal-btn + .wx-modal-btn { border-left: 0.5px solid #E5E5E5; color: #4F63F6; font-weight: 600; }
+  .wx-modal-btn.danger { color: #FA5151; }
+  .wx-toast { position: absolute; top: 44%; left: 50%; transform: translate(-50%, -50%); z-index: 100; background: rgba(20, 27, 45, 0.90); color: #fff; padding: 10px 18px; border-radius: 10px; font-size: 13px; white-space: nowrap; pointer-events: none; }
+  .preview-names { max-height: 106px; overflow-y: auto; border: 1px solid var(--c-hairline); border-radius: 9px; padding: 6px 10px; margin: 8px 0; background: var(--c-subtle); }
+  .preview-name { font-size: 13px; padding: 4px 0; border-bottom: 1px solid var(--c-hairline); }
+  .preview-name:last-child { border-bottom: none; }
+</style>
+</head>
+<body>
+<div class="wb-shell">
+  <aside>
+    <div class="wb-card">
+      <div class="wb-brand">
+        <div class="wb-badge">B</div>
+        <div>
+          <h1>方案 B · 现代精致财富卡片风</h1>
+          <p>Modern Wealth Card · 蓝紫品牌演进</p>
+        </div>
+      </div>
+      <div class="wb-label">切换 3 份方案对比</div>
+      <div class="proposal-tabs">
+        <a class="proposal-tab" href="./proposal-a-wechat-clean.html"><span>方案 A · 极简金融</span><small>WeChat 原生</small></a>
+        <a class="proposal-tab active" href="./proposal-b-modern-wealth.html"><span>方案 B · 现代财富</span><small>当前</small></a>
+        <a class="proposal-tab" href="./proposal-c-pro-ledger.html"><span>方案 C · 专业账本</span><small>高密度</small></a>
+      </div>
+    </div>
+
+    <div class="wb-card">
+      <div class="wb-label">快速跳转页面</div>
+      <div class="nav-grid" id="screenNav">
+        <button class="wb-btn active" data-screen="home">首页 (我的资产)</button>
+        <button class="wb-btn" data-screen="detail">资产详情</button>
+        <button class="wb-btn" data-screen="history">卖出记录</button>
+        <button class="wb-btn" data-screen="cleared">已清仓资产</button>
+        <button class="wb-btn" data-screen="add">添加资产</button>
+        <button class="wb-btn" data-screen="safety">备份与恢复</button>
+        <button class="wb-btn" data-screen="settings">设置 (字体)</button>
+      </div>
+    </div>
+
+    <div class="wb-card">
+      <div class="wb-label">状态与浮层预览</div>
+      <div class="nav-grid">
+        <button class="wb-btn" id="btnToggleDrawer">打开侧边抽屉</button>
+        <button class="wb-btn" id="btnToggleEmpty">空状态预览</button>
+        <button class="wb-btn" id="btnOpenCsvPreview">CSV 导入预览</button>
+        <button class="wb-btn" id="btnResetDemo">重置演示数据</button>
+      </div>
+    </div>
+
+    <div class="wb-card">
+      <div class="wb-label">五档字体缩放模拟</div>
+      <div class="font-pills" id="wbFontPills">
+        <button class="font-pill" data-lv="1">小</button>
+        <button class="font-pill" data-lv="2">较小</button>
+        <button class="font-pill active" data-lv="3">标准</button>
+        <button class="font-pill" data-lv="4">较大</button>
+        <button class="font-pill" data-lv="5">大</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="wb-stage">
+    <div class="phone-meta">
+      <span>375 × 812 px · 微信真机比例</span>
+      <span id="metaScreen">当前：首页</span>
+      <span id="metaFont">字号：标准</span>
+    </div>
+    <div class="phone-frame">
+      <div class="phone" id="phoneRoot">
+        <header class="wx-header">
+          <div class="wx-statusbar">
+            <span>20:38</span>
+            <div class="wx-status-icons">
+              <svg width="16" height="11" viewBox="0 0 16 11" fill="#141B2D"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.3" y="5" width="3" height="6" rx="1"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1"/><rect x="13" y="0" width="3" height="11" rx="1"/></svg>
+              <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="#141B2D" stroke-width="1.4"><path d="M1.2 4.2a9 9 0 0 1 12.6 0M3.6 6.8a5.6 5.6 0 0 1 7.8 0"/><circle cx="7.5" cy="9.4" r="1.2" fill="#141B2D" stroke="none"/></svg>
+              <svg width="24" height="11" viewBox="0 0 24 11" fill="none"><rect x="0.6" y="0.6" width="20" height="9.8" rx="2.6" stroke="#141B2D" stroke-opacity="0.4"/><rect x="2.2" y="2.2" width="16" height="6.6" rx="1.4" fill="#141B2D"/><rect x="21.6" y="3.5" width="1.6" height="4" rx="0.8" fill="#141B2D" fill-opacity="0.45"/></svg>
+            </div>
+          </div>
+          <div class="wx-navbar">
+            <button class="wx-nav-left" id="navLeftBtn" aria-label="菜单或返回"></button>
+            <div class="wx-nav-title" id="navTitle">我的资产</div>
+            <div class="wx-capsule" aria-hidden="true">
+              <div class="wx-capsule-btn"><svg width="17" height="4" viewBox="0 0 17 4" fill="#141B2D"><circle cx="2" cy="2" r="1.5"/><circle cx="8.5" cy="2" r="2"/><circle cx="15" cy="2" r="1.5"/></svg></div>
+              <div class="wx-capsule-sep"></div>
+              <div class="wx-capsule-btn"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="#141B2D" stroke-width="1.5"/><circle cx="8" cy="8" r="2.4" fill="#141B2D"/></svg></div>
+            </div>
+          </div>
+        </header>
+
+        <div class="wx-body" id="phoneBody"></div>
+        <div id="fabHost"></div>
+
+        <div class="drawer-layer" id="drawerLayer">
+          <div class="drawer-mask" id="drawerMask"></div>
+          <div class="drawer-panel">
+            <div class="b-drawer-banner">
+              <div class="b-drawer-logo" id="drawerLogo"></div>
+              <div>
+                <div style="font-size:12px;opacity:0.78;">欢迎使用</div>
+                <div style="font-size:18px;font-weight:700;margin-top:3px;">资产持仓管理</div>
+              </div>
+            </div>
+            <div class="d-sec">数据管理</div>
+            <button class="b-drawer-card" data-dact="import"><div class="b-d-ico" data-ico="import"></div><div><div style="font-size:14px;font-weight:600;">导入数据库</div><div style="font-size:12px;color:var(--c-muted);margin-top:2px;">从备份文件导入数据</div></div></button>
+            <button class="b-drawer-card" data-dact="export"><div class="b-d-ico" data-ico="export"></div><div><div style="font-size:14px;font-weight:600;">导出 CSV</div><div style="font-size:12px;color:var(--c-muted);margin-top:2px;">导出所有数据到 CSV 文件</div></div></button>
+            <button class="b-drawer-card" data-dact="safety"><div class="b-d-ico" data-ico="file"></div><div><div style="font-size:14px;font-weight:600;">备份与恢复</div><div style="font-size:12px;color:var(--c-muted);margin-top:2px;">外部备份与本机恢复点</div></div></button>
+            <div class="d-sec">偏好设置</div>
+            <button class="b-drawer-card" data-dact="settings"><div class="b-d-ico" data-ico="setting"></div><div><div style="font-size:14px;font-weight:600;">设置</div><div style="font-size:12px;color:var(--c-muted);margin-top:2px;">调整应用内字体大小</div></div></button>
+          </div>
+        </div>
+
+        <div id="overlayHost"></div>
+        <div class="wx-toast" id="toast" style="display:none;"></div>
+        <div class="wx-home-indicator"></div>
+      </div>
+    </div>
+  </main>
+
+  <aside class="wb-right">
+    <div class="wb-card">
+      <div class="wb-label">设计定位与视觉特征</div>
+      <ul class="rationale-list">
+        <li><strong>品牌感延续与升级：</strong>保留原项目标志性的蓝紫财富色调，加深对比度并加入柔光层与毛玻璃筛选条，质感明显高级化。</li>
+        <li><strong>三点价格信号条：</strong>把「播种价 ── 平均成本 ── 收割价」横向串连成网格区间标尺，左绿（低吸）/ 中灰（成本）/ 右红（止盈），业务语义一眼看懂。</li>
+        <li><strong>次级信息收拢：</strong>将「记录数」和「持仓数量」做成标题下轻量摘要标签，腾出更多呼吸感给价格区间。</li>
+        <li><strong>详情双色渐变卡：</strong>年化收益（蓝紫）与下跌台阶（翡翠）保持高辨识度，卖出记录入口增加数量徽章。</li>
+      </ul>
+    </div>
+
+    <div class="wb-card">
+      <div class="wb-label">Design Tokens（可直接映射到 tokens.wxss）</div>
+      <div class="token-list">
+        <div class="token-row"><span>--color-page</span><span class="token-swatch"><i class="swatch-dot" style="background:#F5F7FC"></i>#F5F7FC</span></div>
+        <div class="token-row"><span>--color-primary</span><span class="token-swatch"><i class="swatch-dot" style="background:#4F63F6"></i>#4F63F6</span></div>
+        <div class="token-row"><span>--color-primary-dark</span><span class="token-swatch"><i class="swatch-dot" style="background:#2B3990"></i>#2B3990</span></div>
+        <div class="token-row"><span>--color-text</span><span class="token-swatch"><i class="swatch-dot" style="background:#141B2D"></i>#141B2D</span></div>
+        <div class="token-row"><span>--color-danger (收割)</span><span class="token-swatch"><i class="swatch-dot" style="background:#F03E58"></i>#F03E58</span></div>
+        <div class="token-row"><span>--color-success (播种)</span><span class="token-swatch"><i class="swatch-dot" style="background:#0FA968"></i>#0FA968</span></div>
+        <div class="token-row"><span>--radius-card</span><span class="token-swatch">32rpx (16px)</span></div>
+        <div class="token-row"><span>--radius-overview</span><span class="token-swatch">40rpx (20px)</span></div>
+      </div>
+    </div>
+
+    <div class="wb-card">
+      <div class="wb-label">可交互说明</div>
+      <ul class="rationale-list">
+        <li>与方案 A / C 完全相同的离线业务字段与交互流，可直接横向对比视觉情绪。</li>
+        <li>点击总览毛玻璃滑块、资产卡片、<code>...</code> 原生菜单、底部操作面板及五档字号测试适配性。</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<script>
+(function () {
+  const ICONS = {
+    menu: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
+    back: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+    more: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>',
+    add: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+    addSm: '<svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+    right: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+    close: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    check: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    setting: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 .99-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51.99H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+    history: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>',
+    historyLg: '<svg class="icon-display" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>',
+    trend: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+    import: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 10v6m0 0l-2.5-2.5M12 16l2.5-2.5"/></svg>',
+    export: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 16v-6m0 0l-2.5 2.5M12 10l2.5 2.5"/></svg>',
+    file: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>',
+    folder: '<svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>',
+    wallet: '<svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M16 12h2"/></svg>',
+    info: '<svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>',
+    calendar: '<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>'
+  };
+
+  const FONT_LABELS = ['小', '较小', '标准', '较大', '大'];
+  const FONT_SCALE = {
+    1: { '--t-nav':'16px','--t-section':'14.5px','--t-home-title':'15px','--t-body':'12.5px','--t-val':'12.5px','--t-label':'10.5px','--t-caption':'11px','--t-btn':'13px','--t-btn-lg':'14.5px','--t-fab':'14px','--t-chip':'10.5px','--t-empty':'15.5px','--t-input':'14.5px','--t-overview-num':'19px' },
+    2: { '--t-nav':'17px','--t-section':'15.5px','--t-home-title':'15.5px','--t-body':'13.5px','--t-val':'13.5px','--t-label':'11px','--t-caption':'11.5px','--t-btn':'13.5px','--t-btn-lg':'15px','--t-fab':'14.5px','--t-chip':'11px','--t-empty':'16px','--t-input':'15px','--t-overview-num':'20px' },
+    3: { '--t-nav':'18px','--t-section':'16.5px','--t-home-title':'16.5px','--t-body':'14px','--t-val':'14px','--t-label':'11.5px','--t-caption':'12px','--t-btn':'14px','--t-btn-lg':'16px','--t-fab':'15px','--t-chip':'11.5px','--t-empty':'17px','--t-input':'16px','--t-overview-num':'21px' },
+    4: { '--t-nav':'19px','--t-section':'18px','--t-home-title':'18px','--t-body':'15px','--t-val':'15px','--t-label':'12.5px','--t-caption':'13px','--t-btn':'15px','--t-btn-lg':'17px','--t-fab':'16px','--t-chip':'12px','--t-empty':'18.5px','--t-input':'17px','--t-overview-num':'22.5px' },
+    5: { '--t-nav':'20px','--t-section':'19px','--t-home-title':'19px','--t-body':'16px','--t-val':'16px','--t-label':'13.5px','--t-caption':'14px','--t-btn':'16px','--t-btn-lg':'18px','--t-fab':'17px','--t-chip':'12.5px','--t-empty':'20px','--t-input':'18px','--t-overview-num':'24px' }
+  };
+
+  function seedAssets() {
+    return [
+      { id: 1, name: '中证红利ETF', annual: '10.0%', drop: '5.0%',
+        buys: [
+          { id: 101, year: '2026', day: '08.15', buyPrice: '1.520', quantity: 10000, sowingPrice: '1.498', harvestPrice: '1.576' },
+          { id: 102, year: '2026', day: '09.02', buyPrice: '1.584', quantity: 8400, sowingPrice: '1.526', harvestPrice: '1.606' },
+          { id: 103, year: '2026', day: '10.14', buyPrice: '1.560', quantity: 6000, sowingPrice: '1.505', harvestPrice: '1.584' },
+          { id: 104, year: '2026', day: '11.20', buyPrice: '1.605', quantity: 4000, sowingPrice: '1.542', harvestPrice: '1.623' }
+        ],
+        sells: [
+          { id: 201, year: '2026', day: '09.25', buyPrice: '1.482', sellPrice: '1.592', quantity: 5000, profit: '+550.00', pos: true },
+          { id: 202, year: '2026', day: '10.28', buyPrice: '1.510', sellPrice: '1.615', quantity: 4000, profit: '+420.00', pos: true },
+          { id: 203, year: '2026', day: '11.12', buyPrice: '1.572', sellPrice: '1.552', quantity: 3000, profit: '-60.00', pos: false }
+        ] },
+      { id: 2, name: '沪深300ETF', annual: '8.5%', drop: '4.5%',
+        buys: [
+          { id: 105, year: '2026', day: '07.22', buyPrice: '3.780', quantity: 6000, sowingPrice: '3.669', harvestPrice: '3.942' },
+          { id: 106, year: '2026', day: '09.10', buyPrice: '3.850', quantity: 5000, sowingPrice: '3.715', harvestPrice: '3.980' },
+          { id: 107, year: '2026', day: '11.05', buyPrice: '3.908', quantity: 4000, sowingPrice: '3.812', harvestPrice: '4.018' }
+        ],
+        sells: [
+          { id: 204, year: '2026', day: '08.30', buyPrice: '3.702', sellPrice: '3.950', quantity: 3000, profit: '+744.00', pos: true },
+          { id: 205, year: '2026', day: '10.18', buyPrice: '3.790', sellPrice: '4.010', quantity: 2000, profit: '+440.00', pos: true }
+        ] },
+      { id: 3, name: '招商银行', annual: '12.0%', drop: '6.0%',
+        buys: [
+          { id: 108, year: '2026', day: '06.19', buyPrice: '34.600', quantity: 1800, sowingPrice: '33.295', harvestPrice: '37.450' },
+          { id: 109, year: '2026', day: '10.08', buyPrice: '36.650', quantity: 1200, sowingPrice: '35.100', harvestPrice: '38.120' }
+        ],
+        sells: [{ id: 206, year: '2026', day: '09.15', buyPrice: '33.800', sellPrice: '37.200', quantity: 500, profit: '+1,700.00', pos: true }] },
+      { id: 4, name: '腾讯控股', annual: '10.0%', drop: '5.0%', buys: [], sells: [] },
+      { id: 5, name: '纳指ETF', annual: '10.0%', drop: '5.0%', buys: [], sells: [] },
+      { id: 6, name: '科创50ETF', annual: '10.0%', drop: '5.0%', buys: [],
+        sells: [
+          { id: 207, year: '2026', day: '10.22', buyPrice: '0.945', sellPrice: '1.019', quantity: 10000, profit: '+740.00', pos: true },
+          { id: 208, year: '2026', day: '11.18', buyPrice: '0.962', sellPrice: '1.036', quantity: 10000, profit: '+740.00', pos: true }
+        ] },
+      { id: 7, name: '中国神华', annual: '8.0%', drop: '5.0%', buys: [],
+        sells: [{ id: 209, year: '2026', day: '10.09', buyPrice: '39.800', sellPrice: '39.400', quantity: 800, profit: '-320.00', pos: false }] }
+    ];
+  }
+
+  let state = { screen: 'home', filter: 'CURRENT', selectedAssetId: 1, assets: seedAssets(), emptyPreview: false, drawerOpen: false, fontLevel: 3, draftFontLevel: 3, previousExpanded: false, exportState: 'IDLE', exportFile: '', nextId: 300 };
+  const phoneRoot = document.getElementById('phoneRoot'), phoneBody = document.getElementById('phoneBody'), fabHost = document.getElementById('fabHost'), overlayHost = document.getElementById('overlayHost'), navLeftBtn = document.getElementById('navLeftBtn'), navTitle = document.getElementById('navTitle'), drawerLayer = document.getElementById('drawerLayer'), toastEl = document.getElementById('toast');
+  let toastTimer = null;
+
+  function showToast(msg) { clearTimeout(toastTimer); toastEl.textContent = msg; toastEl.style.display = 'block'; toastTimer = setTimeout(() => { toastEl.style.display = 'none'; }, 1700); }
+  function applyFontLevel(lv) {
+    state.fontLevel = lv;
+    Object.entries(FONT_SCALE[lv]).forEach(([k, v]) => phoneRoot.style.setProperty(k, v));
+    phoneRoot.classList.toggle('font-adjusted', lv !== 3);
+    document.getElementById('metaFont').textContent = '字号：' + FONT_LABELS[lv - 1];
+    document.querySelectorAll('#wbFontPills .font-pill').forEach(b => b.classList.toggle('active', Number(b.dataset.lv) === lv));
+  }
+  function assetStatus(a) { return a.buys.length > 0 ? 'HOLDING' : a.sells.length > 0 ? 'CLEARED' : 'WATCHING'; }
+  function fmtNum(n) { return Number(n).toLocaleString('zh-CN'); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c])); }
+  function assetMetrics(a) {
+    const qty = a.buys.reduce((s, b) => s + Number(b.quantity), 0);
+    if (!a.buys.length || !qty) return { count: 0, qty: '0', avg: '--', harvest: '--', sowing: '--' };
+    const totalCost = a.buys.reduce((s, b) => s + Number(b.buyPrice) * Number(b.quantity), 0);
+    return { count: a.buys.length, qty: fmtNum(qty), avg: (totalCost / qty).toFixed(3), harvest: Math.max(...a.buys.map(b => Number(b.harvestPrice))).toFixed(3), sowing: Math.min(...a.buys.map(b => Number(b.sowingPrice))).toFixed(3) };
+  }
+  function clearedMetrics(a) {
+    const qty = a.sells.reduce((s, x) => s + Number(x.quantity), 0);
+    const pnl = a.sells.reduce((s, x) => s + (Number(x.sellPrice) - Number(x.buyPrice)) * Number(x.quantity), 0);
+    const last = a.sells[a.sells.length - 1];
+    return { sellCount: a.sells.length, soldQty: fmtNum(qty), profit: (pnl >= 0 ? '+' : '') + pnl.toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }), pos: pnl >= 0, latestDate: last ? last.year + '.' + last.day : '--' };
+  }
+  function tableCounts() { return { overview: state.assets.length, buy: state.assets.reduce((s, a) => s + a.buys.length, 0), sell: state.assets.reduce((s, a) => s + a.sells.length, 0), param: state.assets.length }; }
+  function closeDrawer() { state.drawerOpen = false; drawerLayer.classList.remove('open'); document.getElementById('btnToggleDrawer').classList.remove('active'); }
+  function openDrawer() { state.drawerOpen = true; drawerLayer.classList.add('open'); document.getElementById('btnToggleDrawer').classList.add('active'); }
+  function go(screen, opts) { state.screen = screen; if (opts && opts.assetId) state.selectedAssetId = opts.assetId; if (screen === 'settings') state.draftFontLevel = state.fontLevel; closeDrawer(); render(); if (opts && opts.openBuy) openForm('buy'); }
+
+  function renderHeader() {
+    const names = { home: '首页', detail: '资产详情', history: '卖出记录', cleared: '已清仓资产', add: '添加资产', safety: '备份与恢复', settings: '设置' };
+    document.getElementById('metaScreen').textContent = '当前：' + names[state.screen];
+    document.querySelectorAll('#screenNav .wb-btn').forEach(b => b.classList.toggle('active', b.dataset.screen === state.screen));
+    const a = state.assets.find(x => x.id === state.selectedAssetId) || state.assets[0];
+    if (state.screen === 'home') { navLeftBtn.innerHTML = ICONS.menu; navLeftBtn.onclick = openDrawer; navTitle.textContent = '我的资产'; }
+    else {
+      navLeftBtn.innerHTML = ICONS.back;
+      navLeftBtn.onclick = () => (state.screen === 'history' && assetStatus(a) === 'CLEARED') ? go('cleared') : state.screen === 'history' ? go('detail') : go('home');
+      navTitle.textContent = (state.screen === 'detail' || state.screen === 'history') ? a.name : names[state.screen];
+    }
+  }
+
+  function renderHome() {
+    phoneBody.classList.remove('no-fab-pad');
+    const src = state.emptyPreview ? [] : state.assets;
+    const holding = src.filter(a => assetStatus(a) === 'HOLDING');
+    const watching = src.filter(a => assetStatus(a) === 'WATCHING');
+    const cleared = src.filter(a => assetStatus(a) === 'CLEARED');
+    const current = [...holding, ...watching];
+    const map = { CURRENT: current, HOLDING: holding, WATCHING: watching, CLEARED: cleared };
+    const idx = ['CURRENT', 'HOLDING', 'WATCHING', 'CLEARED'].indexOf(state.filter);
+    const list = map[state.filter];
+
+    let html = `<div class="b-hero">
+      <div class="b-hero-head">
+        <div class="b-hero-title">资产总览</div>
+        <div class="b-hero-pill">本地账本</div>
+      </div>
+      <div class="b-metrics">
+        <div class="b-indicator pos-${idx}"></div>
+        <button class="b-metric-btn ${state.filter === 'CURRENT' ? 'active' : ''}" data-filter="CURRENT"><span class="b-m-num tabular">${current.length}</span><span class="b-m-lbl">当前资产</span></button>
+        <button class="b-metric-btn ${state.filter === 'HOLDING' ? 'active' : ''}" data-filter="HOLDING"><span class="b-m-num tabular">${holding.length}</span><span class="b-m-lbl">持仓中</span></button>
+        <button class="b-metric-btn ${state.filter === 'WATCHING' ? 'active' : ''}" data-filter="WATCHING"><span class="b-m-num tabular">${watching.length}</span><span class="b-m-lbl">关注中</span></button>
+        <button class="b-metric-btn ${state.filter === 'CLEARED' ? 'active' : ''}" data-filter="CLEARED"><span class="b-m-num tabular">${cleared.length}</span><span class="b-m-lbl">已清仓</span></button>
+      </div>
+    </div>`;
+
+    if (!list.length) {
+      const t = state.filter === 'CURRENT' ? '暂无资产' : state.filter === 'HOLDING' ? '暂无持仓中资产' : state.filter === 'WATCHING' ? '暂无关注中资产' : '暂无已清仓资产';
+      html += `<div class="b-empty"><div class="b-empty-ico">${state.filter === 'CLEARED' ? ICONS.folder : ICONS.wallet}</div><div style="font-size:var(--t-empty);font-weight:700;margin-bottom:6px;">${t}</div><div style="font-size:var(--t-body);color:var(--c-muted);margin-bottom:16px;">${state.filter === 'CURRENT' ? '点击右下角添加你的第一只股票 / ETF' : '当前筛选分类下还没有记录'}</div>${state.filter === 'CURRENT' ? '<button class="b-btn-primary" id="emptyAddBtn">添加资产</button>' : ''}</div>`;
+    } else if (state.filter === 'CLEARED') {
+      html += list.map(renderClearedCard).join('');
+    } else {
+      html += list.map(a => {
+        const m = assetMetrics(a), st = assetStatus(a);
+        return `<div class="b-card" data-open-asset="${a.id}">
+          <div class="b-card-top">
+            <div class="b-card-title-wrap">
+              <div class="b-name-row">
+                <div class="b-name">${esc(a.name)}</div>
+                <span class="b-status ${st === 'HOLDING' ? 'holding' : 'watching'}"><i class="b-dot"></i>${st === 'HOLDING' ? '持仓中' : '关注中'}</span>
+              </div>
+              <div class="b-meta-line">
+                <span class="b-meta-chip tabular">记录数 ${m.count}</span>
+                <span class="b-meta-chip tabular">持仓数量 ${m.qty}</span>
+              </div>
+            </div>
+            <button class="b-more" data-asset-menu="${a.id}" aria-label="资产菜单">${ICONS.more}</button>
+          </div>
+          <div class="b-gauge">
+            <div class="b-gauge-track"></div>
+            <div class="b-gauge-dot sow"></div>
+            <div class="b-gauge-dot avg"></div>
+            <div class="b-gauge-dot harv"></div>
+            <div class="b-g-cell sow"><span class="b-g-lbl">播种价</span><span class="b-g-val tabular wrap-num">${m.sowing}</span></div>
+            <div class="b-g-cell avg"><span class="b-g-lbl">平均成本</span><span class="b-g-val tabular wrap-num">${m.avg}</span></div>
+            <div class="b-g-cell harv"><span class="b-g-lbl">收割价</span><span class="b-g-val tabular wrap-num">${m.harvest}</span></div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+    phoneBody.innerHTML = html;
+    fabHost.innerHTML = `<button class="wx-fab" id="fabAdd">${ICONS.add}<span>添加资产</span></button>`;
+    phoneBody.querySelectorAll('[data-filter]').forEach(b => b.onclick = () => { state.filter = b.dataset.filter; renderHome(); });
+    phoneBody.querySelectorAll('[data-open-asset]').forEach(el => el.onclick = () => go('detail', { assetId: Number(el.dataset.openAsset) }));
+    phoneBody.querySelectorAll('[data-asset-menu]').forEach(el => el.onclick = e => { e.stopPropagation(); openAssetActionSheet(Number(el.dataset.assetMenu)); });
+    bindClearedHandlers();
+    document.getElementById('fabAdd').onclick = () => go('add');
+    const ea = document.getElementById('emptyAddBtn'); if (ea) ea.onclick = () => go('add');
+  }
+
+  function renderClearedCard(a) {
+    const cm = clearedMetrics(a);
+    return `<div class="b-card" data-open-history="${a.id}">
+      <div class="b-card-top" style="align-items:center;">
+        <div class="b-name" style="flex:1;min-width:0;">${esc(a.name)}</div>
+        <button class="b-reopen" data-reopen="${a.id}">${ICONS.addSm}<span>重新开仓</span></button>
+      </div>
+      <div class="b-cleared-panel">
+        <div class="b-c-cell"><span class="b-c-lbl">卖出次数</span><div class="b-c-val tabular">${cm.sellCount}</div></div>
+        <div class="b-c-cell"><span class="b-c-lbl">累计卖出数量</span><div class="b-c-val tabular wrap-num">${cm.soldQty}</div></div>
+        <div class="b-c-cell"><span class="b-c-lbl">累计盈亏</span><div class="b-c-profit tabular wrap-num ${cm.pos ? 'pos' : 'neg'}">${cm.profit}</div></div>
+        <div class="b-c-cell"><span class="b-c-lbl">最近卖出日期</span><div style="font-size:var(--t-caption);color:var(--c-muted);" class="tabular">${cm.latestDate}</div></div>
+      </div>
+    </div>`;
+  }
+  function bindClearedHandlers() {
+    phoneBody.querySelectorAll('[data-open-history]').forEach(el => el.onclick = () => go('history', { assetId: Number(el.dataset.openHistory) }));
+    phoneBody.querySelectorAll('[data-reopen]').forEach(el => el.onclick = e => { e.stopPropagation(); go('detail', { assetId: Number(el.dataset.reopen), openBuy: true }); });
+  }
+
+  function renderDetail() {
+    phoneBody.classList.remove('no-fab-pad');
+    const a = state.assets.find(x => x.id === state.selectedAssetId) || state.assets[0];
+    const buys = state.emptyPreview ? [] : a.buys;
+    let html = `
+      <div class="b-param-row">
+        <div class="b-param-card annual"><span class="b-param-lbl">年化收益</span><span class="b-param-val tabular">${esc(a.annual)}</span></div>
+        <div class="b-param-card drop"><span class="b-param-lbl">下跌台阶</span><span class="b-param-val tabular">${esc(a.drop)}</span></div>
+      </div>
+      <button class="b-history-strip" id="openHistoryRow">
+        <span style="display:flex;align-items:center;gap:8px;">${ICONS.history}<span>查看卖出记录</span></span>
+        <span style="display:flex;align-items:center;gap:6px;"><span class="b-count-pill tabular">${a.sells.length} 条</span>${ICONS.right}</span>
+      </button>
+      <div class="b-sec-head"><span>持仓记录</span><span style="font-size:var(--t-caption);font-weight:500;color:var(--c-muted);" class="tabular">${buys.length} 条</span></div>`;
+    if (!buys.length) html += `<div class="b-empty"><div class="b-empty-ico">${ICONS.wallet}</div><div style="font-size:var(--t-empty);font-weight:700;margin-bottom:6px;">暂无持仓记录</div><div style="font-size:var(--t-body);color:var(--c-muted);">点击右下角添加操作</div></div>`;
+    else html += buys.map(b => `<div class="b-holding-card">
+      <div class="b-date-badge"><span class="b-date-yr tabular">${b.year}</span><span class="b-date-md tabular">${b.day}</span></div>
+      <div class="b-h-body">
+        <div class="b-h-top">
+          <div><span class="b-h-lbl">买入价</span><div class="b-h-val tabular wrap-num">${b.buyPrice}</div></div>
+          <div><span class="b-h-lbl">剩余数量</span><div class="b-h-val tabular wrap-num">${fmtNum(b.quantity)}</div></div>
+        </div>
+        <div class="b-h-targets">
+          <div class="b-h-box sow"><span class="b-h-lbl">播种价</span><div class="b-h-val tabular wrap-num">${b.sowingPrice}</div></div>
+          <div class="b-h-box harv"><span class="b-h-lbl">收割价</span><div class="b-h-val tabular wrap-num">${b.harvestPrice}</div></div>
+        </div>
+      </div>
+      <button class="b-more" data-buy-menu="${b.id}" aria-label="持仓记录菜单">${ICONS.more}</button>
+    </div>`).join('');
+    phoneBody.innerHTML = html;
+    fabHost.innerHTML = `<button class="wx-fab" id="fabOps">${ICONS.add}<span>添加操作</span></button>`;
+    document.getElementById('openHistoryRow').onclick = () => go('history', { assetId: a.id });
+    document.getElementById('fabOps').onclick = openOperationsSheet;
+    phoneBody.querySelectorAll('[data-buy-menu]').forEach(btn => btn.onclick = () => openBuyActionSheet(Number(btn.dataset.buyMenu)));
+  }
+
+  function renderHistory() {
+    phoneBody.classList.add('no-fab-pad'); fabHost.innerHTML = '';
+    const a = state.assets.find(x => x.id === state.selectedAssetId) || state.assets[0];
+    const sells = state.emptyPreview ? [] : a.sells;
+    let html = `<div class="b-hist-banner"><div><div style="font-size:18px;font-weight:700;">卖出记录</div><div style="font-size:12px;opacity:0.86;margin-top:4px;">共 ${sells.length} 条卖出记录</div></div><div class="b-hist-circle">${ICONS.trend}</div></div>`;
+    if (!sells.length) html += `<div class="b-empty"><div class="b-empty-ico danger">${ICONS.historyLg}</div><div style="font-size:var(--t-empty);font-weight:700;margin-bottom:6px;">暂无卖出记录</div><div style="font-size:var(--t-body);color:var(--c-muted);">卖出股票后将在这里展示历史记录</div></div>`;
+    else html += sells.map(s => `<div class="b-holding-card">
+      <div class="b-date-badge"><span class="b-date-yr tabular">${s.year}</span><span class="b-date-md tabular">${s.day}</span></div>
+      <div class="b-h-body">
+        <div class="b-h-top">
+          <div><span class="b-h-lbl">买入价</span><div class="b-h-val tabular wrap-num">${s.buyPrice}</div></div>
+          <div><span class="b-h-lbl">卖出价</span><div class="b-h-val tabular wrap-num">${s.sellPrice}</div></div>
+        </div>
+        <div class="b-h-top" style="margin-bottom:0;">
+          <div><span class="b-h-lbl">数量</span><div class="b-h-val tabular wrap-num">${fmtNum(s.quantity)}</div></div>
+          <div><span class="b-h-lbl">收益</span><div class="b-h-val tabular wrap-num ${s.pos ? 'pos' : 'neg'}">${s.profit}</div></div>
+        </div>
+      </div>
+      <button class="b-more" data-sell-menu="${s.id}" aria-label="卖出记录菜单">${ICONS.more}</button>
+    </div>`).join('');
+    phoneBody.innerHTML = html;
+    phoneBody.querySelectorAll('[data-sell-menu]').forEach(btn => btn.onclick = () => openSellActionSheet(Number(btn.dataset.sellMenu)));
+  }
+
+  function renderCleared() {
+    phoneBody.classList.add('no-fab-pad'); fabHost.innerHTML = '';
+    const list = state.emptyPreview ? [] : state.assets.filter(a => assetStatus(a) === 'CLEARED');
+    let html = `<div class="b-notice">${ICONS.info}<span>当前无持仓但存在历史卖出记录的股票</span></div>`;
+    if (!list.length) html += `<div class="b-empty"><div class="b-empty-ico">${ICONS.folder}</div><div style="font-size:var(--t-empty);font-weight:700;margin-bottom:6px;">暂无已清仓资产</div><div style="font-size:var(--t-body);color:var(--c-muted);">当前无持仓且存在历史卖出记录的股票会展示在这里</div></div>`;
+    else html += list.map(renderClearedCard).join('');
+    phoneBody.innerHTML = html; bindClearedHandlers();
+  }
+
+  function renderAdd() {
+    phoneBody.classList.add('no-fab-pad'); fabHost.innerHTML = '';
+    phoneBody.innerHTML = `<div class="b-panel" style="padding:28px 20px;text-align:center;">
+      <div class="b-add-icon">${ICONS.trend}</div>
+      <div style="font-size:19px;font-weight:700;">添加股票 / ETF / 基金</div>
+      <div style="font-size:var(--t-body);color:var(--c-muted);line-height:1.55;margin-top:8px;">输入股票、ETF 或基金名称，<br/>用于后续记录买入、卖出和分红。</div>
+      <div style="text-align:left;font-size:var(--t-label);color:var(--c-muted);margin:22px 0 8px;">股票名称</div>
+      <input class="b-input" id="newAssetName" placeholder="请输入股票名称" />
+      <div style="margin-top:20px;"><button class="b-btn-primary" id="saveNewAsset">保存</button></div>
+    </div>`;
+    document.getElementById('saveNewAsset').onclick = () => {
+      const name = document.getElementById('newAssetName').value.trim();
+      if (!name) return showToast('请输入股票名称');
+      state.assets.push({ id: state.nextId++, name, annual: '10.0%', drop: '5.0%', buys: [], sells: [] });
+      state.filter = 'WATCHING'; showToast('已添加资产'); go('home');
+    };
+  }
+
+  function renderSafety() {
+    phoneBody.classList.add('no-fab-pad'); fabHost.innerHTML = '';
+    const c = tableCounts();
+    phoneBody.innerHTML = `<div class="b-panel">
+      <div style="font-size:var(--t-section);font-weight:700;margin-bottom:6px;">外部备份</div>
+      <div style="font-size:var(--t-body);color:var(--c-muted);line-height:1.5;">建议定期导出 CSV 保存到微信之外。包含全部资产和历史记录。</div>
+      <div class="b-summary-2x2">
+        <div class="b-s-cell"><span class="b-s-lbl">资产</span><span class="b-s-val tabular">${c.overview}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">买入记录</span><span class="b-s-val tabular">${c.buy}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">卖出记录</span><span class="b-s-val tabular">${c.sell}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">参数记录</span><span class="b-s-val tabular">${c.param}</span></div>
+      </div>
+      <button class="b-btn-primary" id="btnGenCsv">导出 CSV</button>
+      ${state.exportState !== 'IDLE' ? `<div style="margin-top:12px;padding:12px;border-radius:12px;background:var(--c-subtle);border:1px solid var(--c-border);">
+        <div style="font-size:13px;font-weight:600;word-break:break-all;">${esc(state.exportFile)}</div>
+        <div style="font-size:12px;color:${state.exportState === 'EXTERNAL_BACKUP_READY' ? 'var(--c-sowing)' : 'var(--c-muted)'};margin:4px 0 10px;">${state.exportState === 'EXTERNAL_BACKUP_READY' ? '已通过原生文件出口发送' : '文件已生成，请通过下方文件出口转发并保存'}</div>
+        <button class="b-btn-secondary" id="btnSendCsv">${state.exportState === 'EXTERNAL_BACKUP_READY' ? '再次发送' : '发送 CSV 文件'}</button>
+      </div>` : ''}
+      <div style="font-size:11px;color:var(--c-muted);margin-top:10px;">本机仅保留最近 3 份导出文件，长期备份请自行保存。</div>
+    </div>
+    <div class="b-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+        <div style="font-size:var(--t-section);font-weight:700;">本机恢复点</div>
+        <span class="b-status holding"><i class="b-dot"></i>可用</span>
+      </div>
+      <div style="font-size:var(--t-body);color:var(--c-muted);margin-bottom:8px;">本机保存着上一次操作前的完整数据快照。</div>
+      <div style="font-size:13px;font-weight:600;margin-bottom:6px;">本机数据正常</div>
+      <button class="b-text-btn" id="btnToggleDetails">${state.previousExpanded ? '收起详情' : '查看详情'}</button>
+      ${state.previousExpanded ? `<div class="b-summary-2x2">
+        <div class="b-s-cell"><span class="b-s-lbl">资产</span><span class="b-s-val tabular">${c.overview}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">买入记录</span><span class="b-s-val tabular">${Math.max(0, c.buy - 1)}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">卖出记录</span><span class="b-s-val tabular">${c.sell}</span></div>
+        <div class="b-s-cell"><span class="b-s-lbl">参数记录</span><span class="b-s-val tabular">${c.param}</span></div>
+      </div>` : ''}
+      <div style="margin-top:12px;"><button class="b-btn-outline" id="btnRestorePrev">恢复上一版本</button></div>
+    </div>`;
+    document.getElementById('btnGenCsv').onclick = () => { state.exportFile = 'stock_backup_20270101_203812.csv'; state.exportState = 'FILE_GENERATED'; renderSafety(); showToast('CSV 文件已生成'); };
+    const sb = document.getElementById('btnSendCsv');
+    if (sb) sb.onclick = () => openNativeModal('模拟文件出口', '微信原生 wx.shareFileMessage 即将调起。用户主动取消会保持「文件已生成」状态且不报红错。', '模拟取消', '模拟发送成功', () => { state.exportState = 'EXTERNAL_BACKUP_READY'; renderSafety(); showToast('已模拟外部转发'); }, false);
+    document.getElementById('btnToggleDetails').onclick = () => { state.previousExpanded = !state.previousExpanded; renderSafety(); };
+    document.getElementById('btnRestorePrev').onclick = () => openNativeModal('恢复上一版本', '恢复将使用上一版本替换当前全部数据，建议先导出 CSV 备份。成功后仍可再次恢复回当前版本。', '取消', '确认恢复', () => showToast('已发布恢复版本（演示）'), true);
+  }
+
+  function renderSettings() {
+    phoneBody.classList.add('no-fab-pad'); fabHost.innerHTML = '';
+    const d = state.draftFontLevel, pStyle = Object.entries(FONT_SCALE[d]).map(([k, v]) => k + ':' + v).join(';');
+    phoneBody.innerHTML = `<div class="b-panel">
+      <div style="font-size:var(--t-section);font-weight:700;">字体大小</div>
+      <div style="font-size:var(--t-body);color:var(--c-muted);margin:4px 0 8px;">调整应用内文字显示大小</div>
+      <div style="font-size:14px;font-weight:700;color:var(--c-primary);">当前：${FONT_LABELS[d - 1]}</div>
+      <input type="range" min="1" max="5" step="1" value="${d}" class="b-slider" id="fontSlider" />
+      <div class="b-font-labels">${FONT_LABELS.map((l, i) => `<span class="${i + 1 === d ? 'active' : ''}">${l}</span>`).join('')}</div>
+    </div>
+    <div class="b-panel">
+      <div style="font-size:var(--t-section);font-weight:700;">字体大小预览</div>
+      <div style="font-size:var(--t-body);color:var(--c-muted);margin-top:4px;">示例界面，仅用于预览</div>
+      <div style="${pStyle};margin-top:12px;border:1px solid var(--c-border);border-radius:14px;background:var(--c-page);padding:12px;">
+        <div style="text-align:center;font-weight:700;font-size:var(--t-nav);padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--c-hairline);">我的资产</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><span style="font-size:var(--t-home-title);font-weight:700;">中证红利ETF</span><span class="b-status holding"><i class="b-dot"></i>持仓中</span></div>
+        <div class="b-gauge" style="padding-top:10px;"><div class="b-gauge-track"></div><div class="b-gauge-dot sow"></div><div class="b-gauge-dot avg"></div><div class="b-gauge-dot harv"></div><div class="b-g-cell sow"><span class="b-g-lbl">播种价</span><span class="b-g-val tabular">1.526</span></div><div class="b-g-cell avg"><span class="b-g-lbl">平均成本</span><span class="b-g-val tabular">1.562</span></div><div class="b-g-cell harv"><span class="b-g-lbl">收割价</span><span class="b-g-val tabular">1.557</span></div></div>
+        <div style="background:var(--c-hero);color:#fff;text-align:center;padding:8px;border-radius:10px;font-size:var(--t-btn);margin-top:12px;">示例按钮</div>
+      </div>
+    </div>
+    <div class="wx-btn-row"><button class="b-btn-secondary" id="btnRestoreStd">恢复标准</button><button class="b-btn-primary" id="btnSaveFont" ${d === state.fontLevel ? 'disabled' : ''}>保存</button></div>`;
+    document.getElementById('fontSlider').oninput = e => { state.draftFontLevel = Number(e.target.value); renderSettings(); };
+    document.getElementById('btnRestoreStd').onclick = () => { state.draftFontLevel = 3; renderSettings(); };
+    document.getElementById('btnSaveFont').onclick = () => { applyFontLevel(state.draftFontLevel); renderSettings(); showToast('字体设置已保存'); };
+  }
+
+  function clearOverlay() { overlayHost.innerHTML = ''; }
+  function openActionSheet(items) {
+    overlayHost.innerHTML = `<div class="wx-overlay bottom" id="ovBg"><div class="wx-actionsheet">${items.map((it, i) => `<button class="wx-as-item ${it.danger ? 'danger' : ''}" data-as="${i}">${esc(it.label)}</button>`).join('')}<div class="wx-as-gap"></div><button class="wx-as-item wx-as-cancel" id="asCancel">取消</button></div></div>`;
+    document.getElementById('ovBg').onclick = e => { if (e.target.id === 'ovBg') clearOverlay(); };
+    document.getElementById('asCancel').onclick = clearOverlay;
+    overlayHost.querySelectorAll('[data-as]').forEach(b => b.onclick = () => { const fn = items[Number(b.dataset.as)].onClick; clearOverlay(); fn(); });
+  }
+  function openNativeModal(title, text, cancelText, confirmText, onConfirm, isDanger) {
+    overlayHost.innerHTML = `<div class="wx-overlay" id="ovBg"><div class="wx-modal"><div class="wx-modal-body"><div class="wx-modal-title">${esc(title)}</div><div class="wx-modal-text">${esc(text)}</div></div><div class="wx-modal-actions"><button class="wx-modal-btn" id="mCancel">${esc(cancelText)}</button><button class="wx-modal-btn ${isDanger ? 'danger' : ''}" id="mConfirm">${esc(confirmText)}</button></div></div></div>`;
+    document.getElementById('mCancel').onclick = clearOverlay;
+    document.getElementById('mConfirm').onclick = () => { clearOverlay(); onConfirm(); };
+  }
+  function openAssetActionSheet(id) {
+    const a = state.assets.find(x => x.id === id);
+    openActionSheet([
+      { label: '修改名称', onClick: () => {
+        overlayHost.innerHTML = `<div class="wx-overlay"><div class="wx-dialog"><div class="wx-dialog-head"><div class="wx-dialog-title">修改名称</div><button class="b-more" id="dClose">${ICONS.close}</button></div><div class="wx-field"><input class="b-input" id="renameInput" value="${esc(a.name)}" /></div><div class="wx-btn-row"><button class="b-btn-secondary" id="dCancel">取消</button><button class="b-btn-primary" id="dSave">保存</button></div></div></div>`;
+        document.getElementById('dClose').onclick = document.getElementById('dCancel').onclick = clearOverlay;
+        document.getElementById('dSave').onclick = () => { const v = document.getElementById('renameInput').value.trim(); if (!v) return showToast('名称不能为空'); a.name = v; clearOverlay(); render(); showToast('已保存'); };
+      }},
+      { label: '删除资产', danger: true, onClick: () => openNativeModal('删除资产', '确定删除「' + a.name + '」吗？演示环境仅在内存中移除。', '取消', '删除', () => { state.assets = state.assets.filter(x => x.id !== id); render(); showToast('已删除'); }, true) }
+    ]);
+  }
+  function openBuyActionSheet(buyId) {
+    const a = state.assets.find(x => x.id === state.selectedAssetId), b = a.buys.find(x => x.id === buyId);
+    openActionSheet([
+      { label: '卖出', onClick: () => openForm('sell', b) },
+      { label: '删除', danger: true, onClick: () => openNativeModal('删除记录', '这条买入记录会被隐藏，后续不再计入持仓。', '取消', '删除', () => { a.buys = a.buys.filter(x => x.id !== buyId); render(); showToast('已删除'); }, true) }
+    ]);
+  }
+  function openSellActionSheet(sellId) {
+    const a = state.assets.find(x => x.id === state.selectedAssetId);
+    openActionSheet([{ label: '卖出撤回', danger: true, onClick: () => openNativeModal('撤回卖出', '确定要撤回这条卖出记录吗？撤回后将恢复买入记录的剩余数量。', '取消', '确定撤回', () => { a.sells = a.sells.filter(x => x.id !== sellId); render(); showToast('已撤回（演示）'); }, true) }]);
+  }
+  function openOperationsSheet() {
+    overlayHost.innerHTML = `<div class="wx-overlay bottom" id="ovBg"><div class="wx-sheet"><div class="wx-grabber"></div><div class="wx-sheet-title">添加操作</div>
+      <button class="wx-choice" data-op="buy"><div class="wx-choice-ico">${ICONS.add}</div><div style="flex:1;"><div style="font-size:14px;font-weight:700;">添加买入记录</div><div style="font-size:12px;color:var(--c-muted);">记录新的买入交易</div></div>${ICONS.right}</button>
+      <button class="wx-choice" data-op="dividend"><div class="wx-choice-ico green">${ICONS.check}</div><div style="flex:1;"><div style="font-size:14px;font-weight:700;">登记分红</div><div style="font-size:12px;color:var(--c-muted);">记录分红收益</div></div>${ICONS.right}</button>
+      <button class="wx-choice" data-op="parameters"><div class="wx-choice-ico">${ICONS.setting}</div><div style="flex:1;"><div style="font-size:14px;font-weight:700;">参数设置</div><div style="font-size:12px;color:var(--c-muted);">设置年化收益和下跌台阶</div></div>${ICONS.right}</button>
+      <div style="margin-top:8px;"><button class="b-btn-secondary" id="sheetCancel">取消</button></div>
+    </div></div>`;
+    document.getElementById('ovBg').onclick = e => { if (e.target.id === 'ovBg') clearOverlay(); };
+    document.getElementById('sheetCancel').onclick = clearOverlay;
+    overlayHost.querySelectorAll('[data-op]').forEach(el => el.onclick = () => openForm(el.dataset.op));
+  }
+  function openForm(kind, buyRec) {
+    const a = state.assets.find(x => x.id === state.selectedAssetId) || state.assets[0];
+    let title = '', fields = '', hint = '', isSell = false;
+    if (kind === 'buy') { title = '添加买入记录'; fields = `<div class="wx-field"><label>买入日期</label><div class="wx-input-row"><span class="tabular">2027.01.01</span>${ICONS.calendar}</div></div><div class="wx-field"><label>买入价格</label><div class="wx-input-row"><input id="fPrice" placeholder="买入价格" /></div></div><div class="wx-field"><label>买入数量</label><div class="wx-input-row"><input id="fQty" placeholder="买入数量" /></div></div>`; }
+    else if (kind === 'sell') { title = '卖出'; isSell = true; hint = '剩余数量：' + (buyRec ? buyRec.quantity : 0); fields = `<div class="wx-field"><label>卖出价格</label><div class="wx-input-row"><input id="fPrice" value="${buyRec ? buyRec.harvestPrice : ''}" /></div></div><div class="wx-field"><label>卖出数量</label><div class="wx-input-row"><input id="fQty" placeholder="卖出数量" /></div></div><div class="wx-field"><label>卖出日期</label><div class="wx-input-row"><span class="tabular">2027.01.01</span>${ICONS.calendar}</div></div>`; }
+    else if (kind === 'dividend') { title = '登记分红'; fields = `<div class="wx-field"><label>分红日期</label><div class="wx-input-row"><span class="tabular">2027.01.01</span>${ICONS.calendar}</div></div><div class="wx-field"><label>每十份分红价格</label><div class="wx-input-row"><input placeholder="每十份分红价格" /></div></div>`; }
+    else { title = '参数设置'; hint = '下跌台阶 = (1 - 播种价 ÷ 收割价) × 100%'; fields = `<div class="wx-field"><label>年化收益率</label><div class="wx-input-row"><input id="fAnnual" value="${a.annual.replace('%','')}" /><span>%</span></div></div><div class="wx-field"><label>下跌台阶</label><div class="wx-input-row"><input id="fDrop" value="${a.drop.replace('%','')}" /><span>%</span></div></div>`; }
+    overlayHost.innerHTML = `<div class="wx-overlay"><div class="wx-dialog"><div class="wx-dialog-head"><div class="wx-dialog-title">${title}</div><button class="b-more" id="dClose">${ICONS.close}</button></div>${fields}${hint ? `<div class="wx-hint">${hint}</div>` : ''}<div style="display:flex;flex-direction:column;gap:8px;margin-top:6px;"><button class="${isSell ? 'b-btn-danger' : 'b-btn-primary'}" id="dSave">保存</button><button class="b-btn-secondary" id="dCancel">取消</button></div></div></div>`;
+    document.getElementById('dClose').onclick = document.getElementById('dCancel').onclick = clearOverlay;
+    document.getElementById('dSave').onclick = () => {
+      if (kind === 'buy') { const p = Number(document.getElementById('fPrice').value), q = Number(document.getElementById('fQty').value); if (!p || !q) return showToast('请输入有效的价格和数量'); a.buys.push({ id: state.nextId++, year: '2027', day: '01.01', buyPrice: p.toFixed(3), quantity: q, sowingPrice: (p * 0.95).toFixed(3), harvestPrice: (p * 1.05).toFixed(3) }); }
+      else if (kind === 'parameters') { const an = Number(document.getElementById('fAnnual').value), dr = Number(document.getElementById('fDrop').value); if (Number.isFinite(an)) a.annual = an.toFixed(1) + '%'; if (Number.isFinite(dr)) a.drop = dr.toFixed(1) + '%'; }
+      clearOverlay(); render(); showToast('已保存');
+    };
+  }
+  function openCsvImportPreview() {
+    const c = tableCounts();
+    overlayHost.innerHTML = `<div class="wx-overlay"><div class="wx-dialog"><div class="wx-dialog-head"><div class="wx-dialog-title">导入预览 · 校验通过</div></div><div class="wx-hint">来源：外部 CSV 文件；目标：正式资产区</div><div class="preview-names">${state.assets.map(a => `<div class="preview-name">${esc(a.name)}</div>`).join('')}</div><div style="font-size:12px;color:var(--c-muted);">资产 / 买入 / 卖出 / 参数</div><div style="font-size:16px;font-weight:700;margin:4px 0 8px;" class="tabular">${c.overview} / ${c.buy} / ${c.sell} / ${c.param}</div><div class="wx-hint">导入模式：整体恢复 · 隐藏记录：0；归档资产：0；同名资产组：0</div><div class="wx-warn">确认后，CSV 中的四表数据将替换当前正式资产数据，不会追加、合并或按名称去重。</div><div class="wx-btn-row"><button class="b-btn-secondary" id="cCancel">取消</button><button class="b-btn-primary" id="cConfirm">确认导入</button></div></div></div>`;
+    document.getElementById('cCancel').onclick = clearOverlay;
+    document.getElementById('cConfirm').onclick = () => { clearOverlay(); showToast('已确认导入（演示）'); };
+  }
+
+  function render() {
+    renderHeader();
+    ({ home: renderHome, detail: renderDetail, history: renderHistory, cleared: renderCleared, add: renderAdd, safety: renderSafety, settings: renderSettings })[state.screen]();
+  }
+
+  document.getElementById('drawerLogo').innerHTML = ICONS.trend;
+  document.querySelectorAll('[data-ico]').forEach(el => { el.innerHTML = ICONS[el.dataset.ico]; });
+  document.getElementById('drawerMask').onclick = closeDrawer;
+  document.querySelectorAll('[data-dact]').forEach(btn => btn.onclick = () => { const a = btn.dataset.dact; closeDrawer(); if (a === 'import') openCsvImportPreview(); else if (a === 'settings') go('settings'); else go('safety'); });
+  document.querySelectorAll('#screenNav .wb-btn').forEach(btn => btn.onclick = () => go(btn.dataset.screen));
+  document.getElementById('btnToggleDrawer').onclick = () => state.drawerOpen ? closeDrawer() : openDrawer();
+  document.getElementById('btnToggleEmpty').onclick = function () { state.emptyPreview = !state.emptyPreview; this.classList.toggle('toggle-on', state.emptyPreview); render(); };
+  document.getElementById('btnOpenCsvPreview').onclick = openCsvImportPreview;
+  document.getElementById('btnResetDemo').onclick = () => { state.assets = seedAssets(); state.filter = 'CURRENT'; state.emptyPreview = false; state.exportState = 'IDLE'; document.getElementById('btnToggleEmpty').classList.remove('toggle-on'); applyFontLevel(3); go('home'); showToast('已重置演示数据'); };
+  document.querySelectorAll('#wbFontPills .font-pill').forEach(btn => btn.onclick = () => { const lv = Number(btn.dataset.lv); state.draftFontLevel = lv; applyFontLevel(lv); if (state.screen === 'settings') renderSettings(); });
+  applyFontLevel(3); render();
+})();
+</script>
+</body>
+</html>

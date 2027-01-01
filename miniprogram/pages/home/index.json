@@ -1,1 +1,12 @@
-{"navigationStyle":"custom","navigationBarTitleText":"我的资产","enablePullDownRefresh":true,"usingComponents":{"asset-card":"/components/asset-card/index","flutter-nav":"/components/flutter-nav/index","flutter-drawer":"/components/flutter-drawer/index"}}
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "鎴戠殑璧勪骇",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "asset-card": "/components/asset-card/index",
+    "flutter-nav": "/components/flutter-nav/index",
+    "flutter-drawer": "/components/flutter-drawer/index",
+    "app-icon": "/components/app-icon/index",
+    "cleared-asset-card": "/components/cleared-asset-card/index"
+  }
+}

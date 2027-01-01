@@ -1,0 +1,34 @@
+{
+  "referenceModified": [],
+  "referenceAdded": [],
+  "frozenModified": [],
+  "protectedModified": [],
+  "projectChanged": [
+    "AGENTS.md",
+    "docs/component-inventory.md",
+    "docs/icon-inventory.md",
+    "docs/ICON_MAP.md",
+    "docs/phase2c-test-results.json",
+    "docs/typography-inventory.md",
+    "docs/ui-optimization-batch-01-test-results.json",
+    "docs/UI_SPEC.md",
+    "docs/ux-polish-test-results.json",
+    "docs/ux-polish-typography-after.json",
+    "miniprogram/components/cleared-asset-card/index.json",
+    "miniprogram/components/cleared-asset-card/index.wxml",
+    "miniprogram/components/cleared-asset-card/index.wxss",
+    "miniprogram/components/flutter-drawer/index.ts",
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "miniprogram/pages/home/index.ts",
+    "tests/phase2c.cjs",
+    "tests/ui-optimization.cjs",
+    "tests/ux-polish.cjs"
+  ],
+  "projectAdded": [
+    "docs/ui-optimization-batch-02-baseline.json",
+    "docs/ui-optimization-batch-02-report.md",
+    "docs/ui-optimization-batch-02-safety-audit.json",
+    "docs/visual/wechat-actual/ui-optimization-batch-02/README.md"
+  ],
+  "projectRemoved": []
+}

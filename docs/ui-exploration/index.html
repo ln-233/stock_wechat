@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>我的资产 · 三版对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef0f4;color:#202734;font:14px system-ui,"Microsoft YaHei",sans-serif}header,nav,section,article div,aside{display:flex;align-items:center}header{padding:18px 3%;gap:18px;flex-wrap:wrap;justify-content:space-between;background:white;border-bottom:1px solid #dde1e8}h1{font-size:20px;letter-spacing:-.5px;margin:0}small{display:block;color:#616b7b;margin-top:5px}nav,aside{gap:10px;flex-wrap:wrap}select,button,a{font:inherit;color:inherit;border:1px solid #d8dde6;border-radius:9px;background:white;padding:9px;cursor:pointer;text-decoration:none}label{font-size:13px;color:#525e70}select{margin-left:6px;color:#192534}button:hover,a:hover{background:#edf2ff}section{justify-content:center;gap:2vw;align-items:flex-start;margin:0 auto 24px}article{min-width:0}article div{gap:9px;margin:18px 0 12px}b{background:var(--ink);color:white;width:27px;height:27px;border-radius:8px;text-align:center;line-height:27px}strong{font-size:16px}a{margin-left:auto;background:none;border:none;padding:5px;color:#49566c;font-size:13px}iframe{border:0;display:block;border-radius:28px;background:white;transform-origin:top left;outline:1px solid #17203320;box-shadow:0 12px 30px #28375e12}aside{display:none}article>div span{color:#647184;font-size:12px}
+@media(max-width:1080px){article>div span{display:none}}
+@media(max-width:800px){header{padding:12px;gap:10px}h1{font-size:17px}nav{gap:6px}select,button{padding:7px;margin:0}label{font-size:0}select{font-size:14px}aside{display:flex;justify-content:center;margin-top:12px}aside button.active{color:white;background:#263349}article:not(.active){display:none}article div{margin-top:10px}}
+</style>
+<header><div><h1>我的资产 · 设计对比</h1><small>模拟数据仅在当前页面有效，刷新即可重置</small></div><nav>
+<label>场景<select id="scene" aria-label="场景"></select></label><label>字号<select id="font" aria-label="字号"><option>小</option><option>较小</option><option selected>标准</option><option>较大</option><option>大</option></select></label>
+<label>宽度<select id="width" aria-label="预览宽度"><option>320</option><option>375</option><option selected>390</option><option>430</option></select></label><button onclick="sync()">同步预览</button><button onclick="location.reload()">重置</button></nav></header>
+<aside></aside><section></section>
+<script>
+const $=s=>document.querySelector(s), scenes='我的资产 持仓中 关注中 已清仓 资产详情 卖出记录 添加资产 添加买入 登记分红 卖出 参数设置 重新开仓 侧边菜单 设置 备份与恢复 导出CSV 导入预览 恢复异常 空资产 加载中 读取失败 只读保护 长名称与大数'.split(' ')
+$('#scene').innerHTML=scenes.map(s=>'<option>'+s+'</option>').join('')
+const list=['A-premium-blue','B-professional-finance','C-minimal-wealth']
+list.forEach((f,i)=>{
+let title=['轻奢金融','专业金融','极简财富'][i],name=f[0]+' '+title
+$('aside').innerHTML+='<button onclick="pick('+i+')">'+name+'</button>'
+$('section').innerHTML+='<article style="--ink:'+['#4f63f6','#2457d6','#235b50'][i]+'"><div><b>'+f[0]+'</b><strong>'+title+'</strong><span>'+['Premium Blue','Professional Finance','Minimal Wealth'][i]+'</span><a href="'+f+'.html" target="_blank" rel="noopener">独立打开</a></div><iframe title="'+name+'" src="'+f+'.html"></iframe></article>'
+})
+function pick(n){for(let sel of ['article','aside button'])document.querySelectorAll(sel).forEach((e,i)=>e.classList.toggle('active',i===n))}
+function size(){let w=+$('#width').value,k=Math.min(1,(innerWidth<=800?innerWidth-24:innerWidth*.93/3)/w);document.querySelectorAll('iframe').forEach(f=>{f.width=w;f.height=844;f.style.transform='scale('+k+')';f.parentNode.style.width=w*k+'px';f.parentNode.style.height=844*k+64+'px'})}
+function sync(onlyFont=false){document.querySelectorAll('iframe').forEach(f=>f.contentWindow.postMessage({scene:onlyFont?null:$('#scene').selectedIndex,font:$('#font').selectedIndex},'*'))}
+pick(0);size();onresize=size;$('#width').onchange=size;$('#scene').onchange=()=>sync();$('#font').onchange=()=>sync(true);window.onload=()=>sync()
+</script></html>

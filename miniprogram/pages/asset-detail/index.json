@@ -1,0 +1,8 @@
+{
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "flutter-nav": "/components/flutter-nav/index",
+    "app-icon": "/components/app-icon/index"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "phase": "2C",
+  "total": 67,
+  "passed": 67,
+  "failed": 0,
+  "results": [
+    {
+      "name": "History 0: header count and original empty state, no write",
+      "status": "PASS"
+    },
+    {
+      "name": "History 1: IDs, date, prices, quantity and profit formatting",
+      "status": "PASS"
+    },
+    {
+      "name": "Multiple history is sell-only, ordered date DESC then frozen ID ASC",
+      "status": "PASS"
+    },
+    {
+      "name": "History filters soft deleted sells and other overview",
+      "status": "PASS"
+    },
+    {
+      "name": "Profit sign/color +400.000",
+      "status": "PASS"
+    },
+    {
+      "name": "Profit sign/color +0.000",
+      "status": "PASS"
+    },
+    {
+      "name": "Profit sign/color -400.000",
+      "status": "PASS"
+    },
+    {
+      "name": "Raw snapshot precision is never rounded by view",
+      "status": "PASS"
+    },
+    {
+      "name": "History date fallback follows source for non-dot input",
+      "status": "PASS"
+    },
+    {
+      "name": "Snapshot profit does not use dividend-adjusted live cost",
+      "status": "PASS"
+    },
+    {
+      "name": "History rejects dr asset",
+      "status": "PASS"
+    },
+    {
+      "name": "History rejects archived asset",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback selection is read-only and includes revision/buy ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "Partial rollback restores quantity, profit, keeps original stored prices",
+      "status": "PASS"
+    },
+    {
+      "name": "Full rollback revives dr=1 buy and cleared → holding",
+      "status": "PASS"
+    },
+    {
+      "name": "Multiple sells: rollback second 300 only, 400 remains, qty 600 profit 400",
+      "status": "PASS"
+    },
+    {
+      "name": "Multiple sells rollback all: qty1000, active0 profit0; soft rows retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback older partial after final full sale preserves later active sale",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate selection rejected, never restores twice",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong route asset rejected without any mutation",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong token buy relation rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong persisted buy relation fails repository validation atomically",
+      "status": "PASS"
+    },
+    {
+      "name": "Adapter rejects foreign/missing buy even if supplied unvalidated state",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale revision rejects after unrelated edit, keeps both edits/quantity",
+      "status": "PASS"
+    },
+    {
+      "name": "Prepared rollback rejects asset later dr",
+      "status": "PASS"
+    },
+    {
+      "name": "Prepared rollback rejects asset later archived",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback storage failure stock.wechat.v1 preserves formal four tables/sequences",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback storage failure stock.wechat.v1.backup preserves formal four tables/sequences",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback updates chosen overview timestamp only, no parameters or other asset",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared 0 with holding/watch/no sells",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared 1: source fields with authoritative formatted profit",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared multiple order recent DESC then frozen ID ASC",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared excludes archived and dr=1 overview",
+      "status": "PASS"
+    },
+    {
+      "name": "Only inactive sells never qualifies as cleared",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero-quantity active buy permits cleared (quantity, not active count)",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared negative profit green, zero plus sign",
+      "status": "PASS"
+    },
+    {
+      "name": "Two buys fully sold; rollback last restores only that lot/Home",
+      "status": "PASS"
+    },
+    {
+      "name": "History onShow reload external sell/rollback with no writes",
+      "status": "PASS"
+    },
+    {
+      "name": "History pull reload stops native indicator",
+      "status": "PASS"
+    },
+    {
+      "name": "Menu only accepts active displayed record, close/cancel zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Confirmation rollback immediate reload and repeated click zero extra commit",
+      "status": "PASS"
+    },
+    {
+      "name": "Readonly history propagated: menu never prepares or writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Busy guard refuses reentrant menu, cancel, confirmation and back",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale confirmation error visible, no write, refreshed list",
+      "status": "PASS"
+    },
+    {
+      "name": "Commit success/readback failure consumes command and reports saved status",
+      "status": "PASS"
+    },
+    {
+      "name": "Page storage failure keeps sell active and visible error, retry fresh selection",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid history route and corrupt formal state error visible/no overwrite",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared onShow reflects rollback and pull without storage writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared click follows Flutter history route and readonly propagation",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared stale click reloads, refuses navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared corrupt state does not masquerade as empty",
+      "status": "PASS"
+    },
+    {
+      "name": "History/cleared back fallback preserves inspect",
+      "status": "PASS"
+    },
+    {
+      "name": "Home history and independent cleared routes retained; Batch02 Drawer cleared removed, export uses authorized read-only route",
+      "status": "PASS"
+    },
+    {
+      "name": "Detail transaction count retains buy count and opens sell-only history",
+      "status": "PASS"
+    },
+    {
+      "name": "History→Cleared→Home→Detail onShow chain reads latest formal snapshot",
+      "status": "PASS"
+    },
+    {
+      "name": "New formal context preserves completed rollback, verification stays isolated",
+      "status": "PASS"
+    },
+    {
+      "name": "Native routes/resources and exact source empty/confirm strings",
+      "status": "PASS"
+    },
+    {
+      "name": "Explicit readonly empty preview never reads or mutates formal records",
+      "status": "PASS"
+    },
+    {
+      "name": "Empty preview query alone never masks formal cleared data",
+      "status": "PASS"
+    },
+    {
+      "name": "Native ActionSheet has exactly one original item; cancellation is silent zero write",
+      "status": "PASS"
+    },
+    {
+      "name": "Native rollback Modal uses original title/body and danger confirmation; cancel zero write",
+      "status": "PASS"
+    },
+    {
+      "name": "Native confirmation callback commits once; repeated callback never replays rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "Native Modal retains revision recheck after intervening change",
+      "status": "PASS"
+    },
+    {
+      "name": "ActionSheet API non-cancel failure visible, retry remains usable without writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Modal API failure consumes selection, visible error and zero commit",
+      "status": "PASS"
+    },
+    {
+      "name": "Unloaded page ignores stale ActionSheet and Modal callbacks",
+      "status": "PASS"
+    },
+    {
+      "name": "No custom History Popover or confirmation overlay remains",
+      "status": "PASS"
+    }
+  ]
+}

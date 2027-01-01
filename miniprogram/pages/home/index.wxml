@@ -1,46 +1,63 @@
-<view class="home-page">
-  <flutter-nav title="我的资产" refresh="{{true}}" busy="{{busy}}" bind:menu="openDrawer" bind:refresh="reload" />
+<page-meta page-style="{{pageScrollLocked ? 'overflow:hidden;position:fixed;top:0;left:0;width:100%;height:100%;' : 'overflow:auto;'}}" />
+<view wx:if="{{pageScrollLocked}}" style="height:{{homeFrozenHeight}}px;"></view>
+<view class="home-page" style="{{fontStyle}};{{homeFreezeStyle}}">
+  <flutter-nav font-style="{{fontStyle}}" title="我的资产" busy="{{busy}}" bind:menu="openDrawer" />
+  <view wx:if="{{snapshotMessage}}" class="error">{{snapshotMessage}}</view>
   <view class="home-content">
     <view wx:if="{{loading}}" class="panel empty"><view class="subtitle">正在加载资产</view><view class="muted">正在读取本地持仓数据</view></view>
-    <view wx:elif="{{error}}" class="panel empty"><view class="subtitle">数据加载失败</view><view class="error">{{error}}</view><button class="primary" bindtap="reload">重新加载</button></view>
-    <block wx:else>
-      <view wx:if="{{!view.empty}}" class="portfolio-overview">
+    <view wx:if="{{error}}" class="panel empty"><view class="subtitle">数据加载失败</view><view class="error">{{error}}</view><button class="primary" bindtap="reload">重新加载</button></view>
+    <block wx:if="{{ready}}">
+      <view class="portfolio-overview">
         <view class="overview-inner">
           <view class="overview-decoration"></view>
           <view class="overview-title">资产总览</view>
           <view class="overview-metrics">
-            <view class="overview-metric"><image src="/assets/icons/layers.svg" /><text class="overview-label">股票数量</text><text class="overview-number">{{view.assetCount}}</text></view>
+            <view class="selection-indicator indicator-{{filter}}" aria-hidden="{{true}}"></view>
+            <button class="overview-metric {{filter === 'CURRENT' ? 'selected' : ''}}" data-filter="CURRENT" bindtap="selectFilter" aria-label="当前资产" aria-pressed="{{filter === 'CURRENT'}}"><image src="/assets/icons/layers.svg" /><text class="overview-label">当前资产</text><text class="overview-number">{{view.currentCount}}</text></button>
             <view class="overview-divider"></view>
-            <view class="overview-metric"><image src="/assets/icons/trend-white.svg" /><text class="overview-label">持仓中</text><text class="overview-number">{{view.holdingCount}}</text></view>
+            <button class="overview-metric {{filter === 'HOLDING' ? 'selected' : ''}}" data-filter="HOLDING" bindtap="selectFilter" aria-label="持仓中" aria-pressed="{{filter === 'HOLDING'}}"><image src="/assets/icons/trend-white.svg" /><text class="overview-label">持仓中</text><text class="overview-number">{{view.holdingCount}}</text></button>
             <view class="overview-divider"></view>
-            <view class="overview-metric"><image src="/assets/icons/star.svg" /><text class="overview-label">关注中</text><text class="overview-number">{{view.watchingCount}}</text></view>
+            <button class="overview-metric {{filter === 'WATCHING' ? 'selected' : ''}}" data-filter="WATCHING" bindtap="selectFilter" aria-label="关注中" aria-pressed="{{filter === 'WATCHING'}}"><image src="/assets/icons/star.svg" /><text class="overview-label">关注中</text><text class="overview-number">{{view.watchingCount}}</text></button>
             <view class="overview-divider"></view>
-            <button class="overview-metric cleared-metric" bindtap="clearedPending"><image src="/assets/icons/archive.svg" /><text class="overview-label">已清仓</text><text class="overview-number">{{view.clearedCount}}</text></button>
+            <button class="overview-metric {{filter === 'CLEARED' ? 'selected' : ''}}" data-filter="CLEARED" bindtap="selectFilter" aria-label="已清仓" aria-pressed="{{filter === 'CLEARED'}}"><image src="/assets/icons/archive.svg" /><text class="overview-label">已清仓</text><text class="overview-number">{{view.clearedCount}}</text></button>
           </view>
         </view>
       </view>
-      <view wx:if="{{view.empty}}" class="panel empty">
+      <view wx:if="{{filter === 'CURRENT' && view.empty}}" class="panel empty">
         <view class="empty-symbol"><image src="/assets/icons/wallet.svg" /></view>
         <view class="subtitle">暂无资产</view><view class="muted">点击右下角添加你的第一只股票 / ETF</view>
         <button class="primary" bindtap="addAsset">添加资产</button>
       </view>
-      <view wx:elif="{{view.currentEmpty}}" class="panel empty"><view class="subtitle">暂无当前资产</view><view class="muted">已清仓资产收纳在总览入口中。</view><button class="primary" bindtap="addAsset">添加资产</button></view>
-      <asset-card wx:for="{{view.cards}}" wx:key="id" asset="{{item}}" bind:open="openAsset" bind:menu="cardMenu" />
+      <view wx:elif="{{filter === 'CURRENT' && view.currentEmpty}}" class="panel empty"><view class="subtitle">暂无当前资产</view><view class="muted">已清仓资产收纳在总览入口中。</view><button class="primary" bindtap="addAsset">添加资产</button></view>
+      <view wx:elif="{{filter !== 'CURRENT' && view.filteredEmpty}}" class="panel empty"><view class="subtitle">{{view.emptyTitle}}</view></view>
+      <cleared-asset-card font-style="{{fontStyle}}" wx:for="{{view.clearedCards}}" wx:key="id" asset="{{item}}" bind:history="openClearedHistory" bind:reopen="reopenCleared" />
+      <asset-card font-style="{{fontStyle}}" wx:for="{{view.cards}}" wx:key="id" asset="{{item}}" bind:open="openAsset" bind:menu="cardMenu" />
     </block>
     <view wx:if="{{actionError}}" class="error panel">{{actionError}}</view>
+    <view wx:if="{{importStatus}}" class="muted panel">{{importStatus}}</view>
   </view>
-  <button class="asset-fab" bindtap="addAsset" disabled="{{busy}}"><image src="/assets/icons/plus.svg" /><text>添加资产</text></button>
-  <flutter-drawer open="{{drawerOpen}}" bind:close="closeDrawer" bind:action="drawerAction" />
-  <view wx:if="{{transferPreview}}" class="overlay">
+  <button class="asset-fab" bindtap="addAsset" disabled="{{busy || snapshotLocked}}"><app-icon semantic="add" /><text>添加资产</text></button>
+  <flutter-drawer font-style="{{fontStyle}}" open="{{drawerOpen}}" development="{{development}}" bind:close="closeDrawer" bind:action="drawerAction" />
+  <view wx:if="{{transferPreview || csvImportPreview}}" class="overlay">
     <view class="dialog panel">
       <view class="subtitle">导入预览 · 校验通过</view>
-      <view class="muted">来源：开发验收区；目标：正式资产区</view>
-      <scroll-view class="preview-names" scroll-y="{{true}}"><view wx:for="{{transferPreview.names}}" wx:key="id" class="preview-name">{{item.name}}{{item.hidden ? '（已隐藏）' : ''}}</view></scroll-view>
+      <view class="muted">来源：{{csvImportPreview ? csvImportPreview.source : '开发验收区'}}；目标：正式资产区</view>
+      <scroll-view class="preview-names" scroll-y="{{true}}"><view wx:for="{{csvImportPreview ? csvImportPreview.names : transferPreview.names}}" wx:key="id" class="preview-name">{{item.name}}{{item.hidden ? '（已隐藏）' : ''}}</view></scroll-view>
       <view class="preview-count-label">资产 / 买入 / 卖出 / 参数</view>
-      <view class="preview-count">{{transferPreview.counts.stock_overview}} / {{transferPreview.counts.buy_record}} / {{transferPreview.counts.sell_record}} / {{transferPreview.counts.parameter_record}}</view>
-      <view wx:if="{{transferPreview.targetHasData}}" class="error">正式区已有数据，确认后将替换四表数据，保留上一版快照。</view>
+      <block wx:if="{{csvImportPreview}}">
+        <view class="muted">导入模式：整体恢复</view>
+        <view class="muted">隐藏记录：{{csvImportPreview.drRecordCount}}；归档资产：{{csvImportPreview.archivedAssetCount}}；同名资产组：{{csvImportPreview.duplicateNameGroupCount}}</view>
+        <view wx:if="{{csvImportPreview.duplicateWarning}}" class="error">{{csvImportPreview.duplicateWarning}}</view>
+        <view class="error">确认后，CSV 中的四表数据将替换当前正式资产数据，不会追加、合并或按名称去重。</view>
+        <view class="muted">已有数据将按现有导入规则保留上一版快照，建议先导出 CSV 保存当前数据。</view>
+      </block>
+      <view class="preview-count" wx:if="{{csvImportPreview}}">{{csvImportPreview.counts.stock_overview}} / {{csvImportPreview.counts.buy_record}} / {{csvImportPreview.counts.sell_record}} / {{csvImportPreview.counts.parameter_record}}</view>
+      <view class="preview-count" wx:else>{{transferPreview.counts.stock_overview}} / {{transferPreview.counts.buy_record}} / {{transferPreview.counts.sell_record}} / {{transferPreview.counts.parameter_record}}</view>
+      <view wx:if="{{csvImportPreview ? csvImportPreview.targetHasData : transferPreview.targetHasData}}" class="error">正式区已有数据，确认后将替换四表数据，保留上一版快照。</view>
+      <view wx:for="{{csvImportPreview.warnings}}" wx:key="*this" class="error">警告：{{item}}</view>
+      <view wx:if="{{importStatus}}" class="muted">{{importStatus}}</view>
       <view wx:if="{{actionError}}" class="error">{{actionError}}</view>
-      <view class="button-row"><button bindtap="cancelTransfer" disabled="{{busy}}">取消</button><button class="primary" bindtap="confirmTransfer" disabled="{{busy}}" loading="{{busy}}">确认导入</button></view>
+      <view class="button-row"><button bindtap="cancelTransfer" disabled="{{busy}}">取消</button><button class="primary" bindtap="confirmTransfer" disabled="{{busy || snapshotLocked}}" loading="{{busy}}">确认导入</button></view>
     </view>
   </view>
   <view wx:if="{{renameId}}" class="overlay">
@@ -48,7 +65,7 @@
       <view class="subtitle">修改名称</view>
       <input class="name-input" value="{{renameName}}" maxlength="-1" bindinput="onRenameInput" placeholder="股票名称" confirm-type="done" bindconfirm="saveRename" disabled="{{busy}}" />
       <view wx:if="{{renameError}}" class="error">{{renameError}}</view>
-      <view class="button-row"><button bindtap="cancelRename" disabled="{{busy}}">取消</button><button class="primary" bindtap="saveRename" disabled="{{busy}}" loading="{{busy}}">保存</button></view>
+      <view class="button-row"><button bindtap="cancelRename" disabled="{{busy}}">取消</button><button class="primary" bindtap="saveRename" disabled="{{busy || snapshotLocked}}" loading="{{busy}}">保存</button></view>
     </view>
   </view>
 </view>

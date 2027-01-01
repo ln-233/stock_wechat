@@ -1,0 +1,54 @@
+:host{display:block}
+.cleared-card{
+  padding:var(--space-card-padding);
+  border:1rpx solid var(--color-border);
+  border-radius:var(--radius-card);
+  box-shadow:var(--shadow-card);
+  background:var(--color-card);
+  color:var(--color-text);
+  margin-bottom:var(--space-card-gap);
+}
+.cleared-card-pressed{opacity:.92}
+.card-heading{display:flex;align-items:center;gap:var(--space-sm);margin-bottom:var(--space-card-gap)}
+.card-copy{flex:1;min-width:0}
+.asset-name{
+  display:block;
+  font-size:var(--type-home-card-title);
+  font-weight:var(--type-weight-medium);
+  line-height:var(--type-line-body);
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+}
+.metric-panel{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:var(--space-card-gap) var(--space-action);
+  padding:var(--space-card-padding);
+  background:var(--color-data-panel);
+  border:1rpx solid var(--color-border);
+  border-radius:var(--radius-panel);
+}
+.metric{display:flex;flex-direction:column;align-items:center;gap:var(--space-xs);min-width:0;text-align:center}
+.metric-label{
+  font-size:var(--type-label);
+  font-weight:var(--type-weight-regular);
+  line-height:var(--type-line-home-label);
+  color:var(--color-muted);
+}
+.metric-value{
+  display:block;max-width:100%;word-break:break-all;
+  font-size:var(--type-home-value);
+  font-weight:var(--type-weight-medium);
+  line-height:var(--type-line-home-value);
+}
+.metric-profit .metric-value{font-size:var(--type-card-title);font-weight:var(--type-weight-semibold)}
+.metric-date .metric-value{font-size:var(--type-caption);font-weight:var(--type-weight-regular);color:var(--color-muted)}
+.positive{color:var(--color-danger)}
+.negative{color:var(--color-success)}
+.reopen-button{
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;gap:var(--space-2);
+  min-height:var(--button-height-compact);margin:0;padding:0 var(--space-sm);
+  border-radius:var(--radius-button);background:transparent;color:var(--color-primary);
+  font-size:var(--type-label);font-weight:var(--type-weight-medium);line-height:var(--type-line-body);
+}
+.reopen-button::after{border:0}
+.reopen-button-pressed{background:var(--color-soft-blue);opacity:.85}

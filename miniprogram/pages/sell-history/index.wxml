@@ -1,0 +1,18 @@
+<flutter-nav font-style="{{fontStyle}}" title="{{name || '卖出记录'}}" back="{{true}}" busy="{{busy}}" bindback="back" />
+  <view wx:if="{{snapshotMessage}}" class="error">{{snapshotMessage}}</view>
+<view class="history-page" style="{{fontStyle}}">
+  <text wx:if="{{loading}}" class="message">正在读取…</text>
+  <view wx:if="{{error}}" class="error"><text>{{error}}</text><button bindtap="reload">重新加载</button></view>
+  <text wx:if="{{actionError}}" class="error">{{actionError}}</text>
+  <block wx:if="{{ready && view}}">
+    <view class="history-summary"><view class="summary-copy"><text class="summary-title">卖出记录</text><text class="summary-subtitle">共 {{view.count}} 条卖出记录</text></view><view class="trend-circle"><image class="trend-icon" src="/assets/icons/trend-white.svg" /></view></view>
+    <view wx:if="{{view.empty}}" class="empty-card"><view class="empty-icon-container"><app-icon semantic="history" tone="danger" level="display" /></view><text class="empty-title">暂无卖出记录</text><text class="empty-subtitle">卖出股票后将在这里展示历史记录</text></view>
+    <view wx:for="{{view.records}}" wx:key="id" class="history-card">
+      <view class="date-block"><text class="year">{{item.year}}</text><text class="day">{{item.day}}</text></view>
+      <view class="record-body">
+        <view class="metrics-row"><view class="metric"><text class="metric-label">买入价</text><text class="metric-value">{{item.buyPrice}}</text></view><view class="metric"><text class="metric-label">卖出价</text><text class="metric-value">{{item.sellPrice}}</text></view><button class="record-menu" data-id="{{item.id}}" catchtap="recordMenu" aria-label="卖出记录菜单"><app-icon semantic="more" /></button></view>
+        <view class="metrics-row"><view class="metric"><text class="metric-label">数量</text><text class="metric-value">{{item.quantity}}</text></view><view class="metric"><text class="metric-label">收益</text><text class="metric-value {{item.profitClass}}">{{item.profit}}</text></view><view class="menu-space"></view></view>
+      </view>
+    </view>
+  </block>
+</view>

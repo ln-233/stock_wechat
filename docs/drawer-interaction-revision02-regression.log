@@ -1,0 +1,215 @@
+
+COMMAND: npm run typecheck EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 typecheck
+> tsc --noEmit
+
+COMMAND: npm run test EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test
+> npm run build:test && node tests/run.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"total":120,"passed":120,"failed":0,"notRun":0}
+COMMAND: npm run test:acceptance EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:acceptance
+> npm run build:test && node tests/phase15.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"total":18,"passed":18,"failed":0,"notRun":0}
+COMMAND: npm run test:ui EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ui
+> npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[CSV_IMPORT] transfer commit { started: true, targetNamespace: 'stock.wechat.v1' }
+[CSV_IMPORT] transfer readback {
+  namespace: 'stock.wechat.v1',
+  schemaVersion: 1,
+  assetCount: 1,
+  buyCount: 0,
+  sellCount: 0,
+  parameterCount: 1
+}
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[CSV_IMPORT] transfer commit { started: true, targetNamespace: 'stock.wechat.v1' }
+{"total":41,"passed":41,"failed":0}
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 0 }
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+{"phase":"2A-R","total":6,"passed":6,"failed":0}
+COMMAND: npm run test:csv-import EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:csv-import
+> npm run build:test && node tests/csv-import-bugfix.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"bugfix":18,"passed":18,"failed":0}
+COMMAND: npm run test:phase2b EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:phase2b
+> npm run build:test && node tests/phase2b.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+{"phase":"2B","total":72,"passed":72,"failed":0}
+COMMAND: npm run test:phase2c EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:phase2c
+> npm run build:test && node tests/phase2c.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+[HOME_LOAD] { namespace: 'stock.wechat.v1', assetCount: 1 }
+{"phase":"2C","total":67,"passed":67,"failed":0}
+COMMAND: npm run test:ui-system EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ui-system
+> npm run build:test && node tests/ui-system.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"UI System","total":16,"passed":16,"failed":0}
+COMMAND: npm run test:ui-optimization EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ui-optimization
+> npm run build:test && node tests/ui-optimization.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"UI Optimization Batch 01 + Batch 02 regression","total":62,"passed":62,"failed":0}
+COMMAND: npm run test:ux-polish EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:ux-polish
+> npm run build:test && node tests/ux-polish.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"UX Polish Addendum","total":30,"passed":30,"failed":0}
+COMMAND: npm run test:batch02-revision01 EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:batch02-revision01
+> npm run build:test && node tests/batch02-revision01.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"UI Optimization Batch02 Revision01","total":45,"passed":45,"failed":0}
+COMMAND: npm run test:drawer-swipe EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:drawer-swipe
+> npm run build:test && node tests/drawer-swipe.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"Drawer Swipe-to-Close (dormant model regression; live swipe suspended)","total":32,"passed":32,"failed":0}
+COMMAND: npm run test:font-settings EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:font-settings
+> npm run build:test && node tests/font-settings.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+[drawer-interaction] page-lock:on
+[drawer-interaction] page-lock:off
+{"suite":"Font Size Settings","total":78,"passed":78,"failed":0}
+COMMAND: npm run test:drawer-interaction EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:drawer-interaction
+> npm run build:test && node tests/drawer-interaction.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"Drawer Interaction Fix - Menu/Scroll wiring (Swipe suspended)","total":28,"passed":28,"failed":0}
+COMMAND: npm run test:drawer-revision02 EXIT: 0
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:drawer-revision02
+> npm run build:test && node tests/drawer-revision02.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"Drawer Interaction Revision02","total":39,"passed":39,"failed":0}

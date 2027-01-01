@@ -1,0 +1,28 @@
+{
+  "referenceModified": [],
+  "referenceAdded": [],
+  "frozenModified": [],
+  "protectedModified": [],
+  "projectChanged": [
+    "AGENTS.md",
+    "docs/component-inventory.md",
+    "docs/UI_SPEC.md",
+    "miniprogram/components/flutter-drawer/index.ts",
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "package.json",
+    "tests/phase2ar.cjs",
+    "tests/ui-optimization.cjs",
+    "tests/ux-polish.cjs",
+    "tools/check-ui-resources.py"
+  ],
+  "projectAdded": [
+    "docs/drawer-swipe-baseline.json",
+    "docs/drawer-swipe-report.md",
+    "docs/drawer-swipe-safety-audit.json",
+    "docs/drawer-swipe-test-results.json",
+    "miniprogram/components/flutter-drawer/swipe.wxs",
+    "tests/drawer-swipe.cjs"
+  ],
+  "projectRemoved": [],
+  "productionScopeViolations": []
+}

@@ -1,0 +1,256 @@
+{
+  "suite": "UI Optimization Batch 01 + Batch 02 regression",
+  "total": 62,
+  "passed": 62,
+  "failed": 0,
+  "results": [
+    {
+      "name": "CURRENT: holding + watching, first count excludes cleared/hidden/archived",
+      "status": "PASS"
+    },
+    {
+      "name": "HOLDING uses existing derived status",
+      "status": "PASS"
+    },
+    {
+      "name": "WATCHING uses derived status, without any favorite field",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEARED matches authoritative history VM byte for byte",
+      "status": "PASS"
+    },
+    {
+      "name": "All four filtered empty results are valid, explicit and read only",
+      "status": "PASS"
+    },
+    {
+      "name": "Only cleared data retains current empty semantics",
+      "status": "PASS"
+    },
+    {
+      "name": "Filter tap changes Home list only, never navigates or writes",
+      "status": "PASS"
+    },
+    {
+      "name": "onShow preserves filter and reapplies it to latest business state",
+      "status": "PASS"
+    },
+    {
+      "name": "Recreated Home defaults CURRENT; no filter persisted",
+      "status": "PASS"
+    },
+    {
+      "name": "Zero result remains selected after onShow and pull down",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed filter is ignored without read/write/navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Rollback removes cleared Home result through existing query",
+      "status": "PASS"
+    },
+    {
+      "name": "Cleared history event navigates existing record route, stale group rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared cleared component emits only ID; both pages use identical native component",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate UI create rejects trim exact match before any write",
+      "status": "PASS"
+    },
+    {
+      "name": "Native duplicate Modal cancel does zero writes and navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate confirm + actual Detail onLoad/onShow performs zero writes, no new rows/parameters",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate read-only initial entry keeps normal business operations available",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate saving while modal pending and replayed callback cannot duplicate navigation/write",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate modal callback after unload is ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate target renamed while modal pending refuses stale navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate target deleted while modal pending refuses navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate Modal failure displays error, does not write",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate navigation failure remains zero write and shows failure",
+      "status": "PASS"
+    },
+    {
+      "name": "Rename duplicate rejected, original name/relationships/metadata unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Home rename exposes duplicate error without committing or closing form",
+      "status": "PASS"
+    },
+    {
+      "name": "Rename excludes self; unique trimmed name uses existing service",
+      "status": "PASS"
+    },
+    {
+      "name": "Guard excludes dr=1 and archived=1 but includes active cleared assets",
+      "status": "PASS"
+    },
+    {
+      "name": "Guard is exact: no case folding, code matching or Unicode normalization",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing duplicate group is kept separate; lowest ID chosen without merge",
+      "status": "PASS"
+    },
+    {
+      "name": "CSV parser and formal import preserve duplicate names and independent ID relations",
+      "status": "PASS"
+    },
+    {
+      "name": "Repository/Domain still express duplicate names; historical data remains recoverable",
+      "status": "PASS"
+    },
+    {
+      "name": "trial: developer Drawer actions hidden/blocked, import/export retained, obsolete cleared ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "release: developer Drawer actions hidden/blocked, import/export retained, obsolete cleared ignored",
+      "status": "PASS"
+    },
+    {
+      "name": "Development retains Verify, transfer, inspect and empty preview",
+      "status": "PASS"
+    },
+    {
+      "name": "Development transfer preview preserved without formal writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Ordinary-user mode in develop hides/blocks all developer entry points and persists in session",
+      "status": "PASS"
+    },
+    {
+      "name": "App launch ordinary-user flag applies before direct developer deep link",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown/unsupported env cannot enable development by query",
+      "status": "PASS"
+    },
+    {
+      "name": "home: release inspect/empty deep link exits safely with zero reads/writes",
+      "status": "PASS"
+    },
+    {
+      "name": "asset-detail: release inspect/empty deep link exits safely with zero reads/writes",
+      "status": "PASS"
+    },
+    {
+      "name": "sell-history: release inspect/empty deep link exits safely with zero reads/writes",
+      "status": "PASS"
+    },
+    {
+      "name": "cleared-assets: release inspect/empty deep link exits safely with zero reads/writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Verify deep link and every public action blocked in trial/release/ordinary mode",
+      "status": "PASS"
+    },
+    {
+      "name": "Developer transfer callback cannot commit after environment changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Diagnostics log only in development; explicit switch cannot bypass release or ordinary mode",
+      "status": "PASS"
+    },
+    {
+      "name": "Release retains formal CSV Import with duplicate names",
+      "status": "PASS"
+    },
+    {
+      "name": "Home nav Refresh absent, onShow/pull-down/error Retry retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Detail Star absent, sell-history wording exists; buy count only in holding header",
+      "status": "PASS"
+    },
+    {
+      "name": "Long navigation names centered and capsule-safe at 320/375/430 widths",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 Revision01 Cleared keeps whole-card history and metrics; only header reopen action added",
+      "status": "PASS"
+    },
+    {
+      "name": "Add search removed; approved large visual, label/input, bottom Save retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Overview preserves approved gradient/tokens, four illustrations/columns, lightweight selected state only",
+      "status": "PASS"
+    },
+    {
+      "name": "Every WXML document is well formed; event handlers, components, resources and tokens resolve",
+      "status": "PASS"
+    },
+    {
+      "name": "Frozen core, CSV/transfer services, approved evidence and global tokens unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 home card event → matching Sell History, inspect=false, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 home card event → matching Sell History, inspect=true, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 cleared-assets card event → matching Sell History, inspect=false, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 cleared-assets card event → matching Sell History, inspect=true, zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 home whole-card stale event after rollback refuses navigation and refreshes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 cleared-assets whole-card stale event after rollback refuses navigation and refreshes",
+      "status": "PASS"
+    },
+    {
+      "name": "Batch02 Drawer obsolete cleared action does not emit or consume next valid action",
+      "status": "PASS"
+    }
+  ]
+}

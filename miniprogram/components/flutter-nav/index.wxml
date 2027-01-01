@@ -1,12 +1,13 @@
 <view class="navigation-space" style="height:{{layout.totalHeight}}px"></view>
-<view class="navigation" style="padding-top:{{layout.statusHeight}}px">
+<view class="navigation" style="padding-top:{{layout.statusHeight}}px;{{fontStyle}}">
   <view class="navigation-row {{back ? 'with-divider' : ''}}" style="height:{{layout.barHeight}}px">
     <button class="navigation-button left" catchtap="leftTap" disabled="{{busy}}" aria-label="{{back ? '返回' : '菜单'}}">
-      <image class="navigation-icon" src="{{back ? '/assets/icons/back.svg' : '/assets/icons/menu.svg'}}" mode="aspectFit" />
+      <app-icon semantic="{{back ? 'back' : 'menu'}}" />
     </button>
-    <text class="navigation-title" style="left:{{layout.titleCenter}}px">{{title}}</text>
+    <text class="navigation-title" style="left:{{layout.titleCenter}}px;max-width:{{star ? layout.actionLeft - 64 : layout.titleMaxWidth}}px">{{title}}</text>
+    <button wx:if="{{star}}" class="navigation-button refresh" style="left:{{layout.actionLeft}}px" catchtap="starTap" disabled="{{busy}}" aria-label="收藏"><app-icon semantic="star" /></button>
     <button wx:if="{{refresh}}" class="navigation-button refresh" style="left:{{layout.actionLeft}}px" catchtap="refreshTap" disabled="{{busy}}" aria-label="刷新">
-      <image class="navigation-icon" src="/assets/icons/refresh.svg" mode="aspectFit" />
+      <app-icon semantic="refresh" />
     </button>
   </view>
 </view>

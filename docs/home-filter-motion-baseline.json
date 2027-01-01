@@ -1,0 +1,866 @@
+{
+  "date": "2026-10-04",
+  "scope": "Home Overview shared selection indicator only",
+  "editable": [
+    "miniprogram/pages/home/index.wxml",
+    "miniprogram/pages/home/index.wxss"
+  ],
+  "before": {
+    "miniprogram/pages/home/index.wxml": "<page-meta page-style=\"{{pageScrollLocked ? 'overflow:hidden;position:fixed;top:0;left:0;width:100%;height:100%;' : 'overflow:auto;'}}\" />\r\n<view wx:if=\"{{pageScrollLocked}}\" style=\"height:{{homeFrozenHeight}}px;\"></view>\r\n<view class=\"home-page\" style=\"{{fontStyle}};{{homeFreezeStyle}}\">\r\n  <flutter-nav font-style=\"{{fontStyle}}\" title=\"我的资产\" busy=\"{{busy}}\" bind:menu=\"openDrawer\" />\r\n  <view class=\"home-content\">\r\n    <view wx:if=\"{{loading}}\" class=\"panel empty\"><view class=\"subtitle\">正在加载资产</view><view class=\"muted\">正在读取本地持仓数据</view></view>\r\n    <view wx:if=\"{{error}}\" class=\"panel empty\"><view class=\"subtitle\">数据加载失败</view><view class=\"error\">{{error}}</view><button class=\"primary\" bindtap=\"reload\">重新加载</button></view>\r\n    <block wx:if=\"{{ready}}\">\r\n      <view class=\"portfolio-overview\">\r\n        <view class=\"overview-inner\">\r\n          <view class=\"overview-decoration\"></view>\r\n          <view class=\"overview-title\">资产总览</view>\r\n          <view class=\"overview-metrics\">\r\n            <button class=\"overview-metric {{filter === 'CURRENT' ? 'selected' : ''}}\" data-filter=\"CURRENT\" bindtap=\"selectFilter\" aria-label=\"当前资产\" aria-pressed=\"{{filter === 'CURRENT'}}\"><image src=\"/assets/icons/layers.svg\" /><text class=\"overview-label\">当前资产</text><text class=\"overview-number\">{{view.currentCount}}</text></button>\r\n            <view class=\"overview-divider\"></view>\r\n            <button class=\"overview-metric {{filter === 'HOLDING' ? 'selected' : ''}}\" data-filter=\"HOLDING\" bindtap=\"selectFilter\" aria-label=\"持仓中\" aria-pressed=\"{{filter === 'HOLDING'}}\"><image src=\"/assets/icons/trend-white.svg\" /><text class=\"overview-label\">持仓中</text><text class=\"overview-number\">{{view.holdingCount}}</text></button>\r\n            <view class=\"overview-divider\"></view>\r\n            <button class=\"overview-metric {{filter === 'WATCHING' ? 'selected' : ''}}\" data-filter=\"WATCHING\" bindtap=\"selectFilter\" aria-label=\"关注中\" aria-pressed=\"{{filter === 'WATCHING'}}\"><image src=\"/assets/icons/star.svg\" /><text class=\"overview-label\">关注中</text><text class=\"overview-number\">{{view.watchingCount}}</text></button>\r\n            <view class=\"overview-divider\"></view>\r\n            <button class=\"overview-metric {{filter === 'CLEARED' ? 'selected' : ''}}\" data-filter=\"CLEARED\" bindtap=\"selectFilter\" aria-label=\"已清仓\" aria-pressed=\"{{filter === 'CLEARED'}}\"><image src=\"/assets/icons/archive.svg\" /><text class=\"overview-label\">已清仓</text><text class=\"overview-number\">{{view.clearedCount}}</text></button>\r\n          </view>\r\n        </view>\r\n      </view>\r\n      <view wx:if=\"{{filter === 'CURRENT' && view.empty}}\" class=\"panel empty\">\r\n        <view class=\"empty-symbol\"><image src=\"/assets/icons/wallet.svg\" /></view>\r\n        <view class=\"subtitle\">暂无资产</view><view class=\"muted\">点击右下角添加你的第一只股票 / ETF</view>\r\n        <button class=\"primary\" bindtap=\"addAsset\">添加资产</button>\r\n      </view>\r\n      <view wx:elif=\"{{filter === 'CURRENT' && view.currentEmpty}}\" class=\"panel empty\"><view class=\"subtitle\">暂无当前资产</view><view class=\"muted\">已清仓资产收纳在总览入口中。</view><button class=\"primary\" bindtap=\"addAsset\">添加资产</button></view>\r\n      <view wx:elif=\"{{filter !== 'CURRENT' && view.filteredEmpty}}\" class=\"panel empty\"><view class=\"subtitle\">{{view.emptyTitle}}</view></view>\r\n      <cleared-asset-card font-style=\"{{fontStyle}}\" wx:for=\"{{view.clearedCards}}\" wx:key=\"id\" asset=\"{{item}}\" bind:history=\"openClearedHistory\" bind:reopen=\"reopenCleared\" />\r\n      <asset-card font-style=\"{{fontStyle}}\" wx:for=\"{{view.cards}}\" wx:key=\"id\" asset=\"{{item}}\" bind:open=\"openAsset\" bind:menu=\"cardMenu\" />\r\n    </block>\r\n    <view wx:if=\"{{actionError}}\" class=\"error panel\">{{actionError}}</view>\r\n    <view wx:if=\"{{importStatus}}\" class=\"muted panel\">{{importStatus}}</view>\r\n  </view>\r\n  <button class=\"asset-fab\" bindtap=\"addAsset\" disabled=\"{{busy}}\"><app-icon semantic=\"add\" /><text>添加资产</text></button>\r\n  <flutter-drawer font-style=\"{{fontStyle}}\" open=\"{{drawerOpen}}\" development=\"{{development}}\" bind:close=\"closeDrawer\" bind:action=\"drawerAction\" />\r\n  <view wx:if=\"{{transferPreview || csvImportPreview}}\" class=\"overlay\">\r\n    <view class=\"dialog panel\">\r\n      <view class=\"subtitle\">导入预览 · 校验通过</view>\r\n      <view class=\"muted\">来源：{{csvImportPreview ? csvImportPreview.source : '开发验收区'}}；目标：正式资产区</view>\r\n      <scroll-view class=\"preview-names\" scroll-y=\"{{true}}\"><view wx:for=\"{{csvImportPreview ? csvImportPreview.names : transferPreview.names}}\" wx:key=\"id\" class=\"preview-name\">{{item.name}}{{item.hidden ? '（已隐藏）' : ''}}</view></scroll-view>\r\n      <view class=\"preview-count-label\">资产 / 买入 / 卖出 / 参数</view>\r\n      <view class=\"preview-count\" wx:if=\"{{csvImportPreview}}\">{{csvImportPreview.counts.stock_overview}} / {{csvImportPreview.counts.buy_record}} / {{csvImportPreview.counts.sell_record}} / {{csvImportPreview.counts.parameter_record}}</view>\r\n      <view class=\"preview-count\" wx:else>{{transferPreview.counts.stock_overview}} / {{transferPreview.counts.buy_record}} / {{transferPreview.counts.sell_record}} / {{transferPreview.counts.parameter_record}}</view>\r\n      <view wx:if=\"{{csvImportPreview ? csvImportPreview.targetHasData : transferPreview.targetHasData}}\" class=\"error\">正式区已有数据，确认后将替换四表数据，保留上一版快照。</view>\r\n      <view wx:for=\"{{csvImportPreview.warnings}}\" wx:key=\"*this\" class=\"error\">警告：{{item}}</view>\r\n      <view wx:if=\"{{importStatus}}\" class=\"muted\">{{importStatus}}</view>\r\n      <view wx:if=\"{{actionError}}\" class=\"error\">{{actionError}}</view>\r\n      <view class=\"button-row\"><button bindtap=\"cancelTransfer\" disabled=\"{{busy}}\">取消</button><button class=\"primary\" bindtap=\"confirmTransfer\" disabled=\"{{busy}}\" loading=\"{{busy}}\">确认导入</button></view>\r\n    </view>\r\n  </view>\r\n  <view wx:if=\"{{renameId}}\" class=\"overlay\">\r\n    <view class=\"dialog panel\">\r\n      <view class=\"subtitle\">修改名称</view>\r\n      <input class=\"name-input\" value=\"{{renameName}}\" maxlength=\"-1\" bindinput=\"onRenameInput\" placeholder=\"股票名称\" confirm-type=\"done\" bindconfirm=\"saveRename\" disabled=\"{{busy}}\" />\r\n      <view wx:if=\"{{renameError}}\" class=\"error\">{{renameError}}</view>\r\n      <view class=\"button-row\"><button bindtap=\"cancelRename\" disabled=\"{{busy}}\">取消</button><button class=\"primary\" bindtap=\"saveRename\" disabled=\"{{busy}}\" loading=\"{{busy}}\">保存</button></view>\r\n    </view>\r\n  </view>\r\n</view>\r\n",
+    "miniprogram/pages/home/index.wxss": ".home-page{min-height:100vh;background:var(--color-page)}\r\n.home-content{padding:20rpx var(--space-page) calc(192rpx + env(safe-area-inset-bottom));box-sizing:border-box}\r\n.portfolio-overview{padding:30rpx 28rpx 28rpx;margin-bottom:var(--space-card-gap);border-radius:var(--radius-overview);background:var(--gradient-portfolio);box-shadow:var(--shadow-overview);color:#fff}\r\n.overview-inner{position:relative;overflow:hidden}.overview-decoration{position:absolute;right:-48rpx;top:-56rpx;width:208rpx;height:208rpx;border-radius:50%;background:var(--color-glow);pointer-events:none}\r\n.overview-title{position:relative;font-size:var(--type-section-title);font-weight:var(--type-weight-medium);line-height:var(--type-line-overview-title)}\r\n.overview-metrics{position:relative;display:flex;align-items:center;min-height:164rpx;margin-top:28rpx}\r\n.overview-metric{flex:1;min-width:0;min-height:164rpx;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}\r\n.overview-metric image{width:44rpx;height:44rpx;margin-bottom:12rpx}\r\n.overview-label{font-size:var(--type-overview-label);font-weight:var(--type-weight-regular);line-height:var(--type-line-label);color:#fff;white-space:nowrap}\r\n.overview-number{font-size:var(--type-display);font-weight:var(--type-weight-medium);line-height:var(--type-line-nav-content);margin-top:4rpx;color:#fff;font-variant-numeric:tabular-nums}\r\n.overview-divider{width:1rpx;height:108rpx;flex-shrink:0;background:rgba(255,255,255,.18)}\r\n.overview-metric{margin:0;padding:0;min-height:164rpx;line-height:var(--type-line-natural);background:transparent;border-radius:24rpx;color:#fff}.overview-metric::after{border:0}\r\n.asset-fab{position:fixed;right:var(--space-page);bottom:calc(32rpx + env(safe-area-inset-bottom));z-index:10;display:flex;align-items:center;justify-content:center;gap:20rpx;min-height:112rpx;height:112rpx;line-height:var(--type-line-natural);width:auto;margin:0;padding:0 32rpx;border-radius:var(--radius-fab);background:var(--color-primary);color:#fff;box-shadow:var(--shadow-fab);font-size:var(--type-fab-button);font-weight:var(--type-weight-medium)}\r\n.asset-fab::after{border:0}\r\n.empty-symbol{width:112rpx;height:112rpx;margin:0 auto 28rpx;border-radius:32rpx;background:var(--color-soft-blue);display:flex;align-items:center;justify-content:center}.empty-symbol image{width:60rpx;height:60rpx}\r\n.overlay{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.38);z-index:65;display:flex;align-items:center;justify-content:center;padding:40rpx;box-sizing:border-box}\r\n.dialog{width:100%;max-width:640rpx;max-height:80vh;overflow:auto;margin-bottom:0;border-radius:40rpx}\r\n.preview-names{height:200rpx}.preview-name{padding:14rpx 0;word-break:break-all}.preview-count-label{margin-top:20rpx;font-size:var(--type-label-secondary);color:var(--color-muted)}.preview-count{font-size:var(--type-primary-value);margin-top:12rpx;font-variant-numeric:tabular-nums}\r\n\r\n\n.overview-metric.selected{background:rgba(255,255,255,.28);box-shadow:inset 0 0 0 2rpx rgba(255,255,255,.65)}\r\n"
+  },
+  "protectedFiles": [
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/06_sell_history_action_sheet_true_device.png",
+      "hash": "4A05D921557819BC6A2EB5B1EEC26722E345FED796772E41ADFA79C80ABBC28B"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/07_rollback_modal_true_device.png",
+      "hash": "621458A838B35FE8C0A56F47ED973E96F10EFF01DBF59E78716FC30449DD33B5"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/08_cleared_nonempty_true_device.png",
+      "hash": "EBDB2DDF7C7F7F643F2FA3AB6693B43915D1C34DB1EC5927E704D7DB3F3B83A2"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/README.md",
+      "hash": "E9D968FBA56F1CB784E027D466113A65000E0A0401E165CE685CA3E622A7591C"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/approval-record.json",
+      "hash": "0B501CFCA1C77C5E7D0CD321838C41443B8A487FE0B012BC431F467F4FD715F7"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/evidence-manifest.json",
+      "hash": "C8EBC315EA2AFF8AB0A2822DB49477BE1082E991C6A54D4F2D4F2FB1DE9293C7"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/01_home.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/01_home_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/01_home_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/02_drawer.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/02_drawer_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/02_drawer_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/03_add_asset.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/03_add_asset_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/03_add_asset_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/04_asset_detail.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/04_asset_detail_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/04_asset_detail_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/05_sell_history.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/05_sell_history_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/05_sell_history_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/06_sell_history_action_sheet.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/06_sell_history_action_sheet_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/06_sell_history_action_sheet_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/07_rollback_modal.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/07_rollback_modal_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/07_rollback_modal_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/08_cleared_nonempty.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/08_cleared_nonempty_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/08_cleared_nonempty_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/10_native_input_long_text.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/10_native_input_long_text_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/10_native_input_long_text_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/11_home_scroll_test_asset.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/11_home_scroll_test_asset_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/11_home_scroll_test_asset_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/12_operation_choices.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/12_operation_choices_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/12_operation_choices_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/13_buy_form_icons.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/13_buy_form_icons_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/13_buy_form_icons_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/14_native_date_picker.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/14_native_date_picker_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/14_native_date_picker_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/15_modal_cancel_unchanged.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/15_modal_cancel_unchanged_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/15_modal_cancel_unchanged_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/16_action_sheet_cancel_unchanged.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/16_action_sheet_cancel_unchanged_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/16_action_sheet_cancel_unchanged_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/17_detail_after_cancellations.png",
+      "hash": "3633987F4B03836130DD6895AD93A5BCA2EC8A438706099CEFDEF8A1398F74D9"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/17_detail_after_cancellations_accessibility.txt",
+      "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "docs/visual/wechat-actual/ui-system-consolidation-01/unusable-captures/17_detail_after_cancellations_devtools.jpg",
+      "hash": "061481BB7FFFB39042D15FC9DBA6509BF1FFD2D32CDB0B510FA02A1B35AC9A03"
+    },
+    {
+      "path": "miniprogram/app.json",
+      "hash": "B2153F177A549D1FFE69EC8A404A6918F8D162BE067A203CCB6571C8136B7A15"
+    },
+    {
+      "path": "miniprogram/app.ts",
+      "hash": "E3C3F57247622F07315B66B42A47E1BAA279D22EFF13E24AF2110630B4C07216"
+    },
+    {
+      "path": "miniprogram/app.wxss",
+      "hash": "3E91E15992C637EEE24D04710A94406207EEB0DCDCD39E67E4453DC0A6DC1F7E"
+    },
+    {
+      "path": "miniprogram/assets/icons/archive-primary.svg",
+      "hash": "B2E6121A51309E11510966EBC3FB3B4E173080B22BBD2C5EAE6AB8039FCABF83"
+    },
+    {
+      "path": "miniprogram/assets/icons/archive.svg",
+      "hash": "22DDCDAE133E0A0955FBF924D6DFA52822A6F58AEFE1C5ABF44DB5406345C7D1"
+    },
+    {
+      "path": "miniprogram/assets/icons/auto-graph-white.svg",
+      "hash": "6605B125571C75C7736204A6E92BB7E13C1A1135F6828AD12153FDAE1914BFF4"
+    },
+    {
+      "path": "miniprogram/assets/icons/back.svg",
+      "hash": "7D15A3FBAB668B216A1DC0ABF2B1F6E4D9091ED11874FC7074B3DF2FB63D2D70"
+    },
+    {
+      "path": "miniprogram/assets/icons/calendar.svg",
+      "hash": "931AA713E95ABD0FC5713F7D2E42C560C5D6212779345C1D8F113E4929334C86"
+    },
+    {
+      "path": "miniprogram/assets/icons/export.svg",
+      "hash": "50B634474009BDD2E98DC5187719C542F34FAA5AA9BD902CAA5AB0B3BE57F3C3"
+    },
+    {
+      "path": "miniprogram/assets/icons/history-danger.svg",
+      "hash": "5A86E86E7264CB39B9A4E28D0E2FB0C78EF0DF419C8B09810C7C8481924E6550"
+    },
+    {
+      "path": "miniprogram/assets/icons/import.svg",
+      "hash": "20F22F325D20474A7DE837D41353C04F1A23F5EB3A871D639A10FF03F93DA0D6"
+    },
+    {
+      "path": "miniprogram/assets/icons/info.svg",
+      "hash": "761E131EB88A3C1C980D902CFBE6FBE1B5E8BE50797AAA89B7F92640D2A9D05E"
+    },
+    {
+      "path": "miniprogram/assets/icons/layers.svg",
+      "hash": "210B9226D56CC6EADCBF264192D8BCB9B2038DEB457CFCBF23EE5904C91B6FF2"
+    },
+    {
+      "path": "miniprogram/assets/icons/menu.svg",
+      "hash": "D26C4986299E6092905DCFA70D2A5D193A0EC0C1F92E60349475DBE1B939F320"
+    },
+    {
+      "path": "miniprogram/assets/icons/more.svg",
+      "hash": "4DA81F0185F1ECC450F9AC17F384CA007DF2E99D5DAA6E23CAB7C5C8251E5B58"
+    },
+    {
+      "path": "miniprogram/assets/icons/plus.svg",
+      "hash": "F72E98636CAA46DA94531D61781255D27D894FB7238CD5A4204490DB2466926D"
+    },
+    {
+      "path": "miniprogram/assets/icons/refresh.svg",
+      "hash": "9B67A7059203DABA4AAB4612CE35098BE997160FEB263E2D115B0E9CD842100D"
+    },
+    {
+      "path": "miniprogram/assets/icons/search.svg",
+      "hash": "3B5C33F79DF94266C1A5E2033DC60144F6ABB226FB7B92BB01E6142622A60F47"
+    },
+    {
+      "path": "miniprogram/assets/icons/settings.svg",
+      "hash": "E01238231355DF453FBFC9B0E4EEA748B6E99A28F5AAC8157D026F82A6890886"
+    },
+    {
+      "path": "miniprogram/assets/icons/star-outline.svg",
+      "hash": "B0FAB625DF2266FBA39311A54930A9C7E721958AF065E369F40606E843DD96DC"
+    },
+    {
+      "path": "miniprogram/assets/icons/star.svg",
+      "hash": "1D557E5BF22247D93A8FCC5F94C0DD44DAB8648E33919B83A0F6F1B0A9B1532F"
+    },
+    {
+      "path": "miniprogram/assets/icons/trend-primary.svg",
+      "hash": "686E4ADA911E7B1D016C3990CC8557EBF446E65BA146633DB8844BEA38DA1B42"
+    },
+    {
+      "path": "miniprogram/assets/icons/trend-white.svg",
+      "hash": "9B0883F71E00E2DBBABEAEC1CB61D86965C3386BED57DFB9E22367CC86C5E682"
+    },
+    {
+      "path": "miniprogram/assets/icons/undo-danger.svg",
+      "hash": "CB3B57E188165AA833C29F3712D276EE3F2AA6BC8B7EEBABCB29A2D22074E3E6"
+    },
+    {
+      "path": "miniprogram/assets/icons/update.svg",
+      "hash": "C989B2FC942BA4897FFDD5056A1C7331EA8EE164AA646963C6BA0613E17867CC"
+    },
+    {
+      "path": "miniprogram/assets/icons/wallet.svg",
+      "hash": "0A6161C04884E0C9532F97594120D60F6FB38C6839DEF82D49AD73CD320DC311"
+    },
+    {
+      "path": "miniprogram/assets/icons/warning.svg",
+      "hash": "2E80859F53E4185612A6DAF1DE28DA7ED68C54EA878D4BBD394AFE120B288823"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/LICENSE.txt",
+      "hash": "B3DBCB89DCF4A11ABF1B70D043795A3DA0C458AF16FEFD2FF315D9FF5875312F"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/add--primary.png",
+      "hash": "1D2DDBB8F0E73E087B70CDEE9D1D70161F4A7059AA174BA6F90E4C0295F37DBC"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/add--white.png",
+      "hash": "FA78F12AB728BB5C17CA69D6D35FFB6FC320E802822217CA0C740F8741005897"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/arrow-left--text.png",
+      "hash": "31EA5EEA08478A878E41275B9617E7763A0A5EF32EF833083714EB720AC148D0"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/calendar--muted.png",
+      "hash": "6433B2C1F7251F1FE162E3D90002DA9A6DA5F052F200CE8A75BD3280E8B96ADA"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/check--success.png",
+      "hash": "E0EDF6FE33EF7CD3BD41424E36E7CDD18A24378A47FD5AAB63DF2DF43C7B684F"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/chevron-right--muted.png",
+      "hash": "236BB9C6B3BF16325BCFA5DD7022114BD127162FB04BF13953E0688500EC688C"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/chevron-right--text.png",
+      "hash": "2D11E62842BB2ACF443BDFCB7BCE0CD1A7184FC628640187CFF4F272D131370D"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/close--muted.png",
+      "hash": "A06107EF1D321ED9A236BD496786AFD2FE07D8B4878E0F75670AF2CAA725A692"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/delete--danger.png",
+      "hash": "081DEA8EC368CCED932C7D17F96AEBFB16D7B38C204282A936D28AAF51ECB22F"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/download--primary.png",
+      "hash": "BADCA533B6D862F6DCB843E69C741D0299D848745B19FBB7E3E32C8414042D59"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/edit--text.png",
+      "hash": "3567B9D739BDDC9C4550E543D899ED6A8CF62D8349BF69B7B9BEAC88714171FE"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/ellipsis--text.png",
+      "hash": "5E0ECCD5CC0C1B7CCF03C8E08A7EF21BC4A6EB77D55FDDBD2EA40C395323891E"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/error-circle--danger.png",
+      "hash": "B76B6EA01B87F55355B212085B10EEECB7FC404641CD87F0E905A3FFDA9A8915"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/error-triangle--danger.png",
+      "hash": "2D5825F0F85C9FBC490D57E3422BA8D0F81A890206D01C6D45C2B383D6C8801D"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/file--primary.png",
+      "hash": "81E81971C3C2D3AF04655FD40D485C689AB78DEDE2D722C1D49CF25F323542F2"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/filter--muted.png",
+      "hash": "94729CB37608F9764087B6ECB5CB4BAE021DE395AB7F145E08DF90837BE173E5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder--primary.png",
+      "hash": "26BA9F65D1F81AF43C658B3E22E6007FD3FF895993F4E02E4EF2868D8671ECC5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder-export--primary.png",
+      "hash": "A993779A5B5E7F7113B91A6706DE7C05338783677EA80EE4BFFB4CBB43E2FDF7"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/folder-import--primary.png",
+      "hash": "356E5DF6C8C764ABBA42E2841F4CC65862A5C4B257B0278AD50E105F27EB9BA8"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--danger.png",
+      "hash": "7F54DA770A23A259E92CEAD3B0CC2902861AF769ADFE087293F9EEFEA785F5C1"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--primary.png",
+      "hash": "0AFF610467BD23CAF9E4BEFBBC4C94D7A2B16EC8ED3518A5D07D336B0CE089BD"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/history--white.png",
+      "hash": "67C25CC521DF9F6AB5E46690B59E61F58501208F2A400D9715AA75445F3660FF"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/info-circle-filled--primary.png",
+      "hash": "30E401CC6EC1BAF788DB3C4E499C217255D8308B8D929FF6D99593289384CF02"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/refresh--primary.png",
+      "hash": "1CA44476F192BBF188C5C036EC5D74D93CE617FA1E2A9B292B4250C4EA22AAE2"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/refresh--text.png",
+      "hash": "74D70495D4838E5AA4BD2E8C0EF6FB3DC5F619186AFC01ACBE1AAF5A47B2CD54"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/rollback--danger.png",
+      "hash": "7B994A09AD9C2CEB9BDECA6C13FA8E6AE3F60924EBA8E35ABCBBD16882E5CCEF"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/search--muted.png",
+      "hash": "B1ECE994A00DFD46D3C6D96A087A87E8C51B45B0B77FF04F33353C57335A54E8"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/setting--primary.png",
+      "hash": "5B0B37FE21D6935F5C5B8965A7B93B14FF8ABEDFE13BC62B337DF8E0C325F93B"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/star--text.png",
+      "hash": "7A58459FCB1E361CDECB4DA686FBD5FB9AED0A85474BE85BF0922B7D7EF54DE5"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/star-filled--primary.png",
+      "hash": "499BF3645C40F64A957C152156F8F8B39C4648A32A6C42A9E6BAFFFF13B3FE6F"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/time--muted.png",
+      "hash": "64A3C9DC41D57BB28ECA08F431BCB11753B05F9AD53BCCE3DC03189958F0EECB"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/upload--primary.png",
+      "hash": "31D4E8164B9EBAA096880E2AD2AF0C308AC65B8C8B69C7E77744340342FA73C3"
+    },
+    {
+      "path": "miniprogram/assets/tdesign/view-list--text.png",
+      "hash": "01E3AF9C7A03B97FEEFBEEC07123957CAF175BAF2A33C1185A27738782A10AFB"
+    },
+    {
+      "path": "miniprogram/components/app-icon/config.ts",
+      "hash": "71C4A71E56C8313F0F0E8C5A578A2008E9312ABD9A4B6BC0C0AAE2B10F736A05"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.json",
+      "hash": "6BCC2E9E536384851FCFBDD823AEE8AE4331243636ADC4A656A64A44D9CF9318"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.ts",
+      "hash": "F60CED01087BCCB26E0E0F96E8A18FE26A3293C47EAE65A7B0523A7DD2007882"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.wxml",
+      "hash": "3D5F83BEAF30D2496D032612F996A55EF24A64614D0AB79052D8DB5FE6A7A159"
+    },
+    {
+      "path": "miniprogram/components/app-icon/index.wxss",
+      "hash": "7BCEE1A0B3CA816E2511D320E56DE08EA1BA268A79315000960E7783AF07F9EB"
+    },
+    {
+      "path": "miniprogram/components/app-icon/resolve.ts",
+      "hash": "63789CE50D6527420E056A62C07E8FC464388303336800418FF8128CD3840F7B"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.json",
+      "hash": "A91EA8ACDEB9F57F64B3421BAA61638B4B1F1918E5638801479B45F6FD16C25A"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.ts",
+      "hash": "410E32ABBFC70222967E8E50946B0D649A6F06B239C0F2ECA0214F8210DE40EE"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.wxml",
+      "hash": "DB99C8A508688EA01F887CAC7055D2F8514DFF41A1A43A65384775AC55284F40"
+    },
+    {
+      "path": "miniprogram/components/asset-card/index.wxss",
+      "hash": "DD57C611CAFD183254ADFC0ECF3E7D09E6404C7F1E0E1D6E97A6DCBAEAEE37DE"
+    },
+    {
+      "path": "miniprogram/components/cleared-asset-card/index.json",
+      "hash": "955A1678658E51A56B0DF0378FF54E4DE392743B0A56BBB7B44382EE6F9C7937"
+    },
+    {
+      "path": "miniprogram/components/cleared-asset-card/index.ts",
+      "hash": "A19CDD4AFA0D740BEF513B5C1517E6F464A18787E9976CAA688A6A96D96D0256"
+    },
+    {
+      "path": "miniprogram/components/cleared-asset-card/index.wxml",
+      "hash": "1B6A439858BFC473322DEBC8E6EFABA2543144791C0933CCD9E8B99FD7BE736B"
+    },
+    {
+      "path": "miniprogram/components/cleared-asset-card/index.wxss",
+      "hash": "2108698FF52AD24F35E739AC4F2AE8B6666E789DCEDF9EE5449DEEC3AA5C66EC"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.json",
+      "hash": "A91EA8ACDEB9F57F64B3421BAA61638B4B1F1918E5638801479B45F6FD16C25A"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.ts",
+      "hash": "B314F6C527F32C4691196222C8E3E4C0FABA73CF7B42CDAEF24E8ECEB7132DF8"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.wxml",
+      "hash": "9BCECC67121F5E9CC9AC45ABE16B120B160055A80887B57F23376C1852180F9B"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/index.wxss",
+      "hash": "E4040DA0323BF14BC519A9D47A661FDED0C4827EF16A50695B2CD8F773B169C2"
+    },
+    {
+      "path": "miniprogram/components/flutter-drawer/swipe.wxs",
+      "hash": "25CE9BA1F72617F7C345C4C83437A1D0B6520DE6A56FED604F9343F9106D8523"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.json",
+      "hash": "A91EA8ACDEB9F57F64B3421BAA61638B4B1F1918E5638801479B45F6FD16C25A"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.ts",
+      "hash": "A5327DA9629A2835A0EF128C837619D15B081D318599B1A1F7F02C0F0EAE06BA"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.wxml",
+      "hash": "4499B2277C75BA198506B5FBC2E1BBF2840547AD5D7BBCB79E365062CD5049FC"
+    },
+    {
+      "path": "miniprogram/components/flutter-nav/index.wxss",
+      "hash": "A14E4DD26E7A3BC1A09E0B582553D1BFAFBB670A8F8CC0D9D01F69B24A4C45CF"
+    },
+    {
+      "path": "miniprogram/domain/operations.ts",
+      "hash": "A820C976CC3B70692AFE9501E33D1896010D9C1B2A164490EDAB1C42634AD9C0"
+    },
+    {
+      "path": "miniprogram/domain/prices.ts",
+      "hash": "90EC5109F3AB9AF352046B4CAFBDCB9B6BC13D9C62ED079CA7F866F324A9E8C4"
+    },
+    {
+      "path": "miniprogram/domain/queries.ts",
+      "hash": "B754A7D0CD34EAC8FE5308C77C5277D5A1D4F185E45873144E78A448D3049C13"
+    },
+    {
+      "path": "miniprogram/domain/regression.ts",
+      "hash": "F4F722E189809466E1B95402CCAFCDE47C91B5710682A642F5628BB320CE6524"
+    },
+    {
+      "path": "miniprogram/formatters/display.ts",
+      "hash": "1796D53814F1572738F3BF8680AADBFA1A28C56D07915DE60A8103243B697723"
+    },
+    {
+      "path": "miniprogram/models/state.ts",
+      "hash": "BEDF5BC1FC7A74FE14695E3EB175AA4B0EC0304C5CE61D23659B9B445DA74AC1"
+    },
+    {
+      "path": "miniprogram/models/validate.ts",
+      "hash": "0E8120D86CFD9788A444C1D131A8FCC38D23271FEADFDC44A2F704620BAFBA2B"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.json",
+      "hash": "A7D3F57216B38E88C97310AFDD699873C7579C1E06110B6FFBB76F096851DA8E"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.ts",
+      "hash": "006C3E213978566C035CEFCF6EAD289F2FC569F9910A2DFCC08DDF3C42B6F677"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.wxml",
+      "hash": "404879073F0A6AF028E29F872F817BB6D6A62868EB0713D9B3CF45D0F83148A5"
+    },
+    {
+      "path": "miniprogram/pages/add-asset/index.wxss",
+      "hash": "5F0953CC97FB09EFCE5FA2E6000D1D37F2D416AFA20261AFF6FB328E8FAABC47"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.json",
+      "hash": "4AE5C7CEA52820DFE4B99A704269A6BB617D978E6ED6218649ACC2651E04C194"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.ts",
+      "hash": "930AED087AEDFD4D4E9C7D6D0AF3DAED3822272D31F4763CBD856D7D2F8A467F"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.wxml",
+      "hash": "C13E0057F888646F2752C0B361F38A2B996E29A389C7E9B8D7B240CA31C4F906"
+    },
+    {
+      "path": "miniprogram/pages/asset-detail/index.wxss",
+      "hash": "2911B9279C548C0D9D9296456680B00FE675834A804CD824E7420AD024FA6B9D"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.json",
+      "hash": "48352973B883EDA433C86FB28165DF4CDE0896419306C40E702D43ED71AC1016"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.ts",
+      "hash": "A8ABCAA6D4A25B60A10698AFAB49FC9B6DEA4CD762F182D9252855EBDEC85089"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.wxml",
+      "hash": "0B4D9C54922748431A01C86AF87589595860A2B0D3518D57D00AA0EE92F2B910"
+    },
+    {
+      "path": "miniprogram/pages/cleared-assets/index.wxss",
+      "hash": "5AAF445E74B73D321F38D148791B0EC52660E68E36CC041E9CBC13C5A48CBC03"
+    },
+    {
+      "path": "miniprogram/pages/home/index.json",
+      "hash": "6C01796DA5D66182ECB2BEDC5108EFCEB998AEA1FF87E6A3230424F8865416B4"
+    },
+    {
+      "path": "miniprogram/pages/home/index.ts",
+      "hash": "4814C0A6ACBE9280589B3CBF2ECBB44587234D211BC0CEBBFFA91627E4913C34"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.json",
+      "hash": "4AE5C7CEA52820DFE4B99A704269A6BB617D978E6ED6218649ACC2651E04C194"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.ts",
+      "hash": "A61E2B00E3E6F3BCBA54DE4BB508549DB50FD1931692D1A21D6654C1726F153F"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.wxml",
+      "hash": "B1C3F25B01D0582E37CE33E6BB78B7F2D3A7124BF746B0D961A3BCE15FBCAFEC"
+    },
+    {
+      "path": "miniprogram/pages/sell-history/index.wxss",
+      "hash": "A435E0F5A553BA44CB64FD17660836B928295EB02CC0DB8619363D52A55A7B20"
+    },
+    {
+      "path": "miniprogram/pages/settings/index.json",
+      "hash": "3B14DEC04F19F9F07276B1CB1F3D042A4996EAAE7B570ECD90185F05A5A819B5"
+    },
+    {
+      "path": "miniprogram/pages/settings/index.ts",
+      "hash": "492426E14F96FDA7EB41CFEEC5A5C6C292A9BBAF47237CCA753262D5A6585811"
+    },
+    {
+      "path": "miniprogram/pages/settings/index.wxml",
+      "hash": "9B68AC43FCCFBBB06B3D6F2B1AA83CA06377D1A54FD4C7A7203FD82E5D24263F"
+    },
+    {
+      "path": "miniprogram/pages/settings/index.wxss",
+      "hash": "C484B9A853604CCB167B9F5AAB0747EE8828A66266F0C36A15BD3F88107A99AC"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.json",
+      "hash": "C2C69E24EDA120BC31EAD1B2D3CDA2899B269A527C7FE30A13F7085EE3D74338"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.ts",
+      "hash": "EF42802114472E6ACD41740DF74229B17EE738EFD4C2C0C1715B86F47702549D"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.wxml",
+      "hash": "91FE06DF8582D72988A076CCDCD0F78E239CCE1CE116FCAE5FE801D9E3720194"
+    },
+    {
+      "path": "miniprogram/pages/verify/index.wxss",
+      "hash": "94D9D4E64A1FAB99F82E24B0D57FF811A5FD7A2CEFE66E192C982A23744BA31D"
+    },
+    {
+      "path": "miniprogram/repositories/asset-repository.ts",
+      "hash": "11320D51601544508D1BD1B95BE0C384D89284DE5545D9E2926182575CFE52C0"
+    },
+    {
+      "path": "miniprogram/services/app-environment.ts",
+      "hash": "E72B61F04154DEAADE3390E7E0B56513D60669B7B381E8CCD7A7B5CB26C9E00C"
+    },
+    {
+      "path": "miniprogram/services/asset-service.ts",
+      "hash": "5BFD5FB34A619D0E3390D7D5DB54F6694BB36D843109428139215B59BB0A4D23"
+    },
+    {
+      "path": "miniprogram/services/formal-csv-import-service.ts",
+      "hash": "454C669CE0A39FD2D93D8CF3237B2DA04AE35DF5E518D3674A491791B24E0AAE"
+    },
+    {
+      "path": "miniprogram/services/import-debug.ts",
+      "hash": "7E6FEC685601775954F2F5A7961F9FE2DA237FF0F20A1F3678859D5FE7C1EAE6"
+    },
+    {
+      "path": "miniprogram/services/import-readback.ts",
+      "hash": "F80B698D92A09D28F7D80372849D7250D6FD1B79ABB4C4C063788146B0C6B950"
+    },
+    {
+      "path": "miniprogram/services/storage-namespaces.ts",
+      "hash": "E5AA11B05081602742B47D7CC11B561494B4F365CDAEE4240FE9CED6798398FD"
+    },
+    {
+      "path": "miniprogram/services/ui-asset-service.ts",
+      "hash": "A2CF4E485079588FF5E7D40CAF9AEF3CCD96CFC8D181349F95E3FE76979D1E58"
+    },
+    {
+      "path": "miniprogram/services/ui-context.ts",
+      "hash": "A94202DD6DCBFEF827F111C2633AD0C98F9A8FDAE5D78C86207A0A148F67FB68"
+    },
+    {
+      "path": "miniprogram/services/ui-detail-service.ts",
+      "hash": "8A2A5EED2713B061A9EEE0DCBFB1B96E0CEAED71FC5B9D8C1B4C017256DA4D56"
+    },
+    {
+      "path": "miniprogram/services/ui-history-service.ts",
+      "hash": "AC44E5BDC472B10F24FF66774E81F4B35212E4250227E7C5B034A1C20965C929"
+    },
+    {
+      "path": "miniprogram/services/verification-service.ts",
+      "hash": "6C2555999D28D995245B0C4EC5A516079B4C1C53B1FAA2E987D50494ADF79667"
+    },
+    {
+      "path": "miniprogram/services/verified-transfer-service.ts",
+      "hash": "2E7248885630467F10E27BC5933449ECF353DC8DD1F230107C4009DC6F1A2600"
+    },
+    {
+      "path": "miniprogram/sitemap.json",
+      "hash": "A2236782365CAE9B019A3081EF41FA3BFDBE092588A069FD8844F0E37B7A26F9"
+    },
+    {
+      "path": "miniprogram/storage/adapter.ts",
+      "hash": "1FE6C22184CBE80145CA056261722F5116EB9DFFC1FB4161A99E77E1E51A5BF7"
+    },
+    {
+      "path": "miniprogram/storage/migrations.ts",
+      "hash": "C0178CE40A8B1896E15F72F315C6FF8A0EF8F08DAA9F54F38DC1F6BF352AF130"
+    },
+    {
+      "path": "miniprogram/storage/snapshot.ts",
+      "hash": "671DF617A995B01B55E672A1A15C52372539AAE53D7C13395E0FF3BF6BB14FDE"
+    },
+    {
+      "path": "miniprogram/styles/tokens.wxss",
+      "hash": "FDBF6B2C12698D91819BA9BDA66BBE8269067077A747EEAFCAB5C93FF7DA24B8"
+    },
+    {
+      "path": "miniprogram/ui-adapter/drawer-presentation.ts",
+      "hash": "46868A160AE4CC5D4F42634320308AF77774ED8DFA9BBD9D0C853CA8EECF41BB"
+    },
+    {
+      "path": "miniprogram/ui-adapter/font-presentation.ts",
+      "hash": "86ADBAC2A0324F7B36834E2B3246077A4D1DA7758856BAD7B29D9F0AF9AA9FF1"
+    },
+    {
+      "path": "miniprogram/ui-adapter/font-profiles.ts",
+      "hash": "701BFA42732936A9107AFBE730B897CC6778E41C0A4DAAFC1489B2E0066EC76B"
+    },
+    {
+      "path": "miniprogram/ui-adapter/import-file-picker.ts",
+      "hash": "E1EB51ACBFB4194F87105AAA2AF33E3D89CDB8CCA58F3EF407AF6A44BF95DA1A"
+    },
+    {
+      "path": "miniprogram/ui-adapter/loading-presentation.ts",
+      "hash": "2A8CB66A91C85FB37EAC5C37BF274EE62CE4C2DC73A0055C78A2832A674FAE8C"
+    },
+    {
+      "path": "miniprogram/ui-adapter/navigation-layout.ts",
+      "hash": "89ABF0AB2CFC573BE8132D448FC5BF442AEE5A227628E77C635D8936946ACAB8"
+    },
+    {
+      "path": "miniprogram/ui-adapter/operation-form.ts",
+      "hash": "1AF075A07A4F26944882455B3DAE70DF3809B952CE7D8C6B22CDD2E4A5F7A262"
+    },
+    {
+      "path": "miniprogram/ui-adapter/reopen-navigation.ts",
+      "hash": "1A07181649D494A0D1D281FD0DE2523C82CD03A97B23256AD9E0A438F754A727"
+    },
+    {
+      "path": "miniprogram/ui-adapter/ui-preferences.ts",
+      "hash": "6B2A9F122CB894BD8417BA1D0C48A18016B52927202BE9831FDC9B8D333BED04"
+    },
+    {
+      "path": "miniprogram/utils/date.ts",
+      "hash": "2E2FCA0AC2390D74FA00ADB1A379D6A70427C84CD39DEAECB3B422BF9AE299BD"
+    },
+    {
+      "path": "miniprogram/utils/flutter-csv.ts",
+      "hash": "18F6550AB16E3F8A7002C2A870591A00D5F32425755E979F9231CF19276FECFC"
+    },
+    {
+      "path": "miniprogram/utils/format.ts",
+      "hash": "A8C7F92F9AE526589C3E1EF72FFE5614D71696F06573D55E6F6CA51E4A0A0946"
+    },
+    {
+      "path": "miniprogram/utils/verification-file.ts",
+      "hash": "3BB73A71831227914AEB5991C86253ED2E7F4DA392FB84368612607B1C9682D1"
+    },
+    {
+      "path": "miniprogram/view-model/detail.ts",
+      "hash": "313CF2AB5B23CC6902F66C249E7F13DB10A0AE5B13B28A4A669E18D0C5C501B3"
+    },
+    {
+      "path": "miniprogram/view-model/history.ts",
+      "hash": "DCF29720AA81F8AB5437E7EFC917101EBE537788AF7D3FF5AA0134BB698ECCC3"
+    },
+    {
+      "path": "miniprogram/view-model/home.ts",
+      "hash": "D5BCA9A2A4FD0A0FD36119FF14A42A96F30CA5558F9391B1ED485A513F67D699"
+    }
+  ],
+  "packageBefore": {
+    "name": "stock-wechat-phase1",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+      "typecheck": "tsc --noEmit",
+      "build:test": "tsc -p tsconfig.test.json",
+      "test": "npm run build:test && node tests/run.cjs",
+      "oracle": "node tools/flutter-oracle.cjs",
+      "verify:csv": "npm run build:test && node tools/verify-csv.cjs",
+      "test:acceptance": "npm run build:test && node tests/phase15.cjs",
+      "test:ui": "npm run build:test && node tests/phase2a.cjs && node tests/phase2ar.cjs",
+      "test:csv-import": "npm run build:test && node tests/csv-import-bugfix.cjs",
+      "test:phase2b": "npm run build:test && node tests/phase2b.cjs",
+      "test:phase2c": "npm run build:test && node tests/phase2c.cjs",
+      "build:icons": "node tools/build-ui-icons.cjs",
+      "test:ui-system": "npm run build:test && node tests/ui-system.cjs",
+      "test:ui-optimization": "npm run build:test && node tests/ui-optimization.cjs",
+      "test:ux-polish": "npm run build:test && node tests/ux-polish.cjs",
+      "test:batch02-revision01": "npm run build:test && node tests/batch02-revision01.cjs",
+      "test:drawer-swipe": "npm run build:test && node tests/drawer-swipe.cjs",
+      "test:font-settings": "npm run build:test && node tests/font-settings.cjs",
+      "test:drawer-interaction": "npm run build:test && node tests/drawer-interaction.cjs",
+      "test:drawer-revision02": "npm run build:test && node tests/drawer-revision02.cjs"
+    },
+    "devDependencies": {
+      "@resvg/resvg-js": "2.6.2",
+      "miniprogram-api-typings": "4.1.0",
+      "tdesign-icons-svg": "0.4.7",
+      "typescript": "5.9.3"
+    }
+  }
+}

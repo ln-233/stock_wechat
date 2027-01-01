@@ -1,0 +1,19 @@
+{
+  "phase": "2A-R Round 2",
+  "referenceFileCount": 7176,
+  "referenceModified": [],
+  "referenceAdded": [],
+  "referenceRemoved": [],
+  "agentReferenceWrites": 0,
+  "gitStatusUnchanged": true,
+  "coreModified": [],
+  "protectedModified": [],
+  "projectChanged": [],
+  "projectAdded": [
+    "docs/phase2ar-round2-baseline.json",
+    "docs/visual/flutter-visual-spec.md",
+    "docs/visual/phase2ar-round2-report.md",
+    "tools/phase2ar-round2-audit.cjs"
+  ],
+  "note": "Only UI, adapter, native components, icon resources, tests and documentation may change. Codex-created Git refs are reported separately if present."
+}

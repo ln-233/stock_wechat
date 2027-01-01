@@ -1,0 +1,34 @@
+WAServiceMainContext.js?t=wechat&v=3.17.3:1 [system] WeChatLib: 3.17.3 (2026.9.30 08:19:56)
+WAServiceMainContext.js?t=wechat&v=3.17.3:1 [system] Subpackages: N/A
+WAServiceMainContext.js?t=wechat&v=3.17.3:1 [system] LazyCodeLoading: false
+[基础库] 正在使用灰度中的基础库 3.17.3 进行调试。如有问题，请前往工具栏-详情-本地设置更改基础库版本。
+import-debug.ts:11 [HOME_LOAD] {namespace: "stock.wechat.v1", assetCount: 4}
+import-debug.ts:11 [HOME_LOAD] {namespace: "stock.wechat.v1", assetCount: 4}
+The resource http://127.0.0.1:11918/__dev__/WAAutoService.js?t=wechat&v=3.17.3 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+The resource http://127.0.0.1:11918/__dev__/WAServiceMainContext.js?t=wechat&v=3.17.3 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+wx.navigateTo({url:'/pages/cleared-assets/index?inspect=1&preview=empty'})
+Promise {<pending>, then: ƒ, catch: ƒ}
+[自动热重载] 已开启代码文件保存后自动热重载
+WAWorker.js:1 [worker] reportRealtimeAction:fail not support
+B @ WAWorker.js:1
+invoke @ WAWorker.js:1
+invoke @ WAWorker.js:1
+V @ WAWorker.js:1
+(anonymous) @ WAWorker.js:1
+Ke @ WAWorker.js:1
+Z @ WAWorker.js:1
+d @ WAWorker.js:1
+(anonymous) @ WAWorker.js:1
+(anonymous) @ WAWorker.js:1
+setTimeout (async)
+globalThis.setTimeout @ WAWorker.js:1
+ee @ WAWorker.js:1
+Fe @ WAWorker.js:1
+(anonymous) @ WAWorker.js:1
+r @ WAWorker.js:1
+s @ WAWorker.js:1
+callAndRemove @ WAWorker.js:1
+invokeCallbackHandler @ WAWorker.js:1
+eval @ VM11:1
+JSON.stringify((()=>{const e=JSON.parse(wx.getStorageSync('stock.wechat.v1'));const s=JSON.parse(e.payload);const a=s.stockOverviews.find(x=>x.stockName==='UI_TEST_PHASE2C');return {namespace:'stock.wechat.v1',appId:wx.getAccountInfoSync().miniProgram.appId,checksum:e.checksum,state:{schemaVersion:s.schemaVersion,metadata:s.metadata,stockOverviews:[a],buyRecords:s.buyRecords.filter(x=>x.overviewId===a.id),sellRecords:s.sellRecords.filter(x=>x.overviewId===a.id),parameterRecords:s.parameterRecords.filter(x=>x.overviewId===a.id)}};})())
+"{"namespace":"stock.wechat.v1","appId":"wx97ea4f727c0f951e","checksum":"39c4cf93","state":{"schemaVersion":1,"metadata":{"revision":23,"nextIds":{"stockOverviews":6,"buyRecords":47,"sellRecords":30,"parameterRecords":6}},"stockOverviews":[{"id":5,"stockName":"UI_TEST_PHASE2C","archived":0,"dr":0,"createdAt":"2026-10-03T17:34:27.438","updatedAt":"2026-10-03T17:58:07.085"}],"buyRecords":[{"id":45,"overviewId":5,"buyDate":"2026.10.03","buyPrice":10,"sellPrice":10.125,"residualQuantity":0,"nextBuyPrice":9.82125,"dr":1,"createdAt":"2026-10-03T17:36:33.087","updatedAt":"2026-10-03T17:48:45.536"},{"id":46,"overviewId":5,"buyDate":"2026.10.03","buyPrice":9,"sellPrice":9.112499999999999,"residualQuantity":500,"nextBuyPrice":8.839125,"dr":0,"createdAt":"2026-10-03T17:38:18.086","updatedAt":"2026-10-03T17:58:07.085"}],"sellRecords":[{"id":26,"overviewId":5,"buyRecordId":45,"sellDate":"2026.10.03","buyPrice":10,"sellPrice":11,"sellQuantity":400,"dr":1,"createdAt":"2026-10-03T17:40:17.679","updatedAt":"2026-10-03T17:45:25.593"},{"id":27,"overviewId":5,"buyRecordId":45,"sellDate":"2026.10.03","buyPrice":10,"sellPrice":12,"sellQuantity":300,"dr":1,"createdAt":"2026-10-03T17:42:16.804","updatedAt":"2026-10-03T17:43:32.276"},{"id":28,"overviewId":5,"buyRecordId":45,"sellDate":"2026.10.03","buyPrice":10,"sellPrice":11,"sellQuantity":1000,"dr":0,"createdAt":"2026-10-03T17:48:45.536","updatedAt":"2026-10-03T17:48:45.536"},{"id":29,"overviewId":5,"buyRecordId":46,"sellDate":"2026.10.03","buyPrice":9,"sellPrice":10,"sellQuantity":500,"dr":1,"createdAt":"2026-10-03T17:56:38.727","updatedAt":"2026-10-03T17:58:07.085"}],"parameterRecords":[{"id":5,"overviewId":5,"annualPercentageRate":0.15,"dropStep":0.97,"dr":0,"createdAt":"2026-10-03T17:34:27.438","updatedAt":"2026-10-03T17:34:27.438"}]}}"

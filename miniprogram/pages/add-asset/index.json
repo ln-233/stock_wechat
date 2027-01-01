@@ -1,1 +1,8 @@
-{"navigationStyle":"custom","navigationBarTitleText":"添加资产","usingComponents":{"flutter-nav":"/components/flutter-nav/index"}}
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "娣诲姞璧勪骇",
+  "usingComponents": {
+    "flutter-nav": "/components/flutter-nav/index",
+    "app-icon": "/components/app-icon/index"
+  }
+}

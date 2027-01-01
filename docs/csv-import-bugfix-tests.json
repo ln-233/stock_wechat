@@ -1,0 +1,79 @@
+{
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "results": [
+    {
+      "name": "正式区空库：CSV预览不写入，确认后正式Repository回读2资产",
+      "status": "PASS"
+    },
+    {
+      "name": "验证区有数据、正式区空：正式文件导入不修改验证区",
+      "status": "PASS"
+    },
+    {
+      "name": "只写验证区：首页仍为空，namespace绝不合并",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage静默丢写：commit无throw但正式readback为空必须失败",
+      "status": "PASS"
+    },
+    {
+      "name": "异步Storage提交桥：完成写入前不得resolve或触发成功",
+      "status": "PASS"
+    },
+    {
+      "name": "首页曾读取空状态：正式导入后reload立即读取2资产",
+      "status": "PASS"
+    },
+    {
+      "name": "正式Repository回读抛异常：FAIL且页面不显示成功",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage主key写入异常：旧正式数据保持、没有成功",
+      "status": "PASS"
+    },
+    {
+      "name": "重复导入仍为明确确认后的四表替换，无追加重复",
+      "status": "PASS"
+    },
+    {
+      "name": "相同数量但ID/内容不同的合法回读不能通过",
+      "status": "PASS"
+    },
+    {
+      "name": "预览后正式区发生变化：拒绝覆盖并保留现状",
+      "status": "PASS"
+    },
+    {
+      "name": "验证区转正式区也必须强制回读，丢写不能成功",
+      "status": "PASS"
+    },
+    {
+      "name": "验证页自身丢写不再报告验证区导入成功",
+      "status": "PASS"
+    },
+    {
+      "name": "文件异步读取未完成：没有预览/写入/成功，UTF8完成后才能预览",
+      "status": "PASS"
+    },
+    {
+      "name": "正式入口确认取消：两区不变；非法CSV有拒绝原因不写入",
+      "status": "PASS"
+    },
+    {
+      "name": "Drawer正式导入接线：实际菜单import事件选择文件，不进入验证页",
+      "status": "PASS"
+    },
+    {
+      "name": "首页刷新错误：已提交仍不得显示导入成功",
+      "status": "PASS"
+    },
+    {
+      "name": "日志可关闭且只含元信息/数量，禁止输出CSV或资产内容",
+      "status": "PASS"
+    }
+  ]
+}

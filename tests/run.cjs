@@ -1,4 +1,5 @@
-const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+require('./storage-v2-legacy.cjs');
+const fs=require('./storage-v2-legacy.cjs').historicalFs(require('fs')),path=require('path'),assert=require('assert/strict');
 const root=path.resolve(__dirname,'..'),load=p=>require(path.join(root,'.test-build',p));
 const {emptyState,cloneState}=load('models/state.js'),{validateState}=load('models/validate.js');
 const {AssetService}=load('services/asset-service.js'),{AssetRepository}=load('repositories/asset-repository.js');
@@ -103,7 +104,7 @@ test('开发验证命名空间独立',()=>{const adapter=new MemoryStorage(),pro
 test('工程结构与所有页面资源匹配',()=>{const config=JSON.parse(fs.readFileSync(path.join(root,'project.config.json'),'utf8'));assert.equal(config.compileType,'miniprogram');assert(config.setting.useCompilerPlugins.includes('typescript'));const app=JSON.parse(fs.readFileSync(path.join(root,'miniprogram/app.json'),'utf8'));for(const page of app.pages)for(const ext of ['.ts','.json','.wxml','.wxss'])assert(fs.existsSync(path.join(root,config.miniprogramRoot,page+ext)));assert(!app.cloud);});
 test('验证页 App/Page 和真实 wx 适配 API 模拟',()=>{
  const values=new Map();let registered;
- global.wx={getStorageSync:key=>values.get(key)||'',setStorageSync:(key,value)=>values.set(key,value),showModal:options=>options.success({confirm:true,cancel:false})};
+ global.wx={getAccountInfoSync:()=>({miniProgram:{envVersion:"develop"}}),getStorageSync:key=>values.get(key)||'',setStorageSync:(key,value)=>values.set(key,value),showModal:options=>options.success({confirm:true,cancel:false})};
  global.Page=config=>{registered=config;};global.App=config=>assert.equal(typeof config,'object');
  require(path.join(root,'.test-build/app.js'));require(path.join(root,'.test-build/pages/verify/index.js'));
  const instance={...registered,data:{...registered.data},setData(patch){Object.assign(this.data,patch);}};

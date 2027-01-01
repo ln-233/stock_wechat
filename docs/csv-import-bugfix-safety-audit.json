@@ -1,0 +1,53 @@
+{
+  "phase": "CSV import bugfix",
+  "referenceFileCount": 7175,
+  "referenceModified": [],
+  "referenceAdded": [],
+  "referenceRemoved": [],
+  "agentReferenceWrites": 0,
+  "gitStatusUnchanged": true,
+  "coreModified": [],
+  "protectedModified": [
+    {
+      "path": "miniprogram/services/ui-context.ts",
+      "hash": "34541B6C7DD544A637019D7142692086244AA29A2DBCA76C0B350C02D28FF3C7"
+    },
+    {
+      "path": "miniprogram/services/verification-service.ts",
+      "hash": "4EDA2FDED9A2B4D10550B220947C29F65216BB79AF32A9DAE220BE53508F39AD"
+    },
+    {
+      "path": "miniprogram/services/verified-transfer-service.ts",
+      "hash": "DF2E4216379EF79F049F37DD01C5BA702CCE429343B98AD1CB74C291D9C629CC"
+    },
+    {
+      "path": "miniprogram/utils/verification-file.ts",
+      "hash": "AD94413F5A8B65E815295C934CD4A2DDBE4B13130B3F3DF8DA24C72BA9FA488C"
+    }
+  ],
+  "projectChanged": [
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "miniprogram/pages/home/index.ts",
+    "miniprogram/pages/home/index.wxml",
+    "miniprogram/pages/verify/index.ts",
+    "miniprogram/pages/verify/index.wxml",
+    "miniprogram/services/ui-context.ts",
+    "miniprogram/services/verification-service.ts",
+    "miniprogram/services/verified-transfer-service.ts",
+    "miniprogram/utils/verification-file.ts",
+    "package.json"
+  ],
+  "projectAdded": [
+    "docs/csv-import-bugfix-baseline.json",
+    "docs/csv-import-bugfix-report.md",
+    "docs/csv-import-bugfix-safety-audit.json",
+    "docs/csv-import-bugfix-tests.json",
+    "miniprogram/services/formal-csv-import-service.ts",
+    "miniprogram/services/import-debug.ts",
+    "miniprogram/services/import-readback.ts",
+    "miniprogram/services/storage-namespaces.ts",
+    "tests/csv-import-bugfix.cjs",
+    "tools/csv-import-bugfix-audit.cjs"
+  ],
+  "note": "Only UI, adapter, native components, icon resources, tests and documentation may change. Codex-created Git refs are reported separately if present."
+}

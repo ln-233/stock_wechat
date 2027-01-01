@@ -1,0 +1,4 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {"flutter-nav":"/components/flutter-nav/index"}
+}

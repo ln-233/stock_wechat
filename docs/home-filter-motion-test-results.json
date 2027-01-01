@@ -1,0 +1,92 @@
+{
+  "suite": "Home Overview Filter Motion",
+  "total": 21,
+  "passed": 21,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Four native buttons retain tap targets, order, labels, values and aria-pressed",
+      "status": "PASS"
+    },
+    {
+      "name": "One persistent decorative indicator belongs to the existing metrics container",
+      "status": "PASS"
+    },
+    {
+      "name": "Indicator cannot consume taps or cover item content",
+      "status": "PASS"
+    },
+    {
+      "name": "CURRENT maps to visual index 0",
+      "status": "PASS"
+    },
+    {
+      "name": "HOLDING maps to visual index 1",
+      "status": "PASS"
+    },
+    {
+      "name": "WATCHING maps to visual index 2",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEARED maps to visual index 3",
+      "status": "PASS"
+    },
+    {
+      "name": "Motion uses only translate3d transform, 180ms and the approved ease-out curve",
+      "status": "PASS"
+    },
+    {
+      "name": "No scale or typography size/layout animation is introduced",
+      "status": "PASS"
+    },
+    {
+      "name": "No bounce, spring, keyframes, WXS, Canvas or animation API",
+      "status": "PASS"
+    },
+    {
+      "name": "Width and left are static geometry; transition never animates layout",
+      "status": "PASS"
+    },
+    {
+      "name": "First/new Home render is CURRENT at zero offset with no entrance scheduling",
+      "status": "PASS"
+    },
+    {
+      "name": "Rapid CURRENT → CLEARED → HOLDING immediately resolves to latest data and indicator index",
+      "status": "PASS"
+    },
+    {
+      "name": "Filter semantics remain identical, no navigation, Storage write or revision change",
+      "status": "PASS"
+    },
+    {
+      "name": "onShow, reload and pull-down retain filter without indicator remount/state update",
+      "status": "PASS"
+    },
+    {
+      "name": "All four positions align with unchanged flex cells and 1rpx dividers at multiple widths",
+      "status": "PASS"
+    },
+    {
+      "name": "Approved white translucency, inset border and cell radius are preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact motion-only normalization restores both Home files, retaining every other byte",
+      "status": "PASS"
+    },
+    {
+      "name": "Home TS, view models, frozen core, Drawer, fonts, other pages and approved evidence stay byte locked",
+      "status": "PASS"
+    },
+    {
+      "name": "Package change only adds the filter-motion test; no runtime dependency",
+      "status": "PASS"
+    },
+    {
+      "name": "WXML, event bindings, routes and native resources pass the static checker",
+      "status": "PASS"
+    }
+  ]
+}

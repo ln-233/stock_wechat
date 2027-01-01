@@ -1,0 +1,39 @@
+{
+  "phase": "2A-R Screenshot Review",
+  "referenceFileCount": 7175,
+  "referenceModified": [],
+  "referenceAdded": [],
+  "referenceRemoved": [],
+  "agentReferenceWrites": 0,
+  "gitStatusUnchanged": true,
+  "coreModified": [],
+  "protectedModified": [],
+  "projectChanged": [
+    "docs/phase2a-resource-check.json",
+    "miniprogram/assets/icons/back.svg",
+    "miniprogram/assets/icons/export.svg",
+    "miniprogram/assets/icons/import.svg",
+    "miniprogram/assets/icons/info.svg",
+    "miniprogram/assets/icons/settings.svg",
+    "miniprogram/assets/icons/trend-primary.svg",
+    "miniprogram/assets/icons/update.svg",
+    "miniprogram/assets/icons/wallet.svg",
+    "miniprogram/components/asset-card/index.wxss",
+    "miniprogram/components/flutter-drawer/index.wxml",
+    "miniprogram/components/flutter-drawer/index.wxss",
+    "miniprogram/components/flutter-nav/index.wxss",
+    "miniprogram/pages/add-asset/index.wxss",
+    "miniprogram/pages/home/index.wxss",
+    "miniprogram/styles/tokens.wxss"
+  ],
+  "projectAdded": [
+    "docs/phase2ar-screenshot-baseline.json",
+    "docs/phase2ar-screenshot-safety-audit.json",
+    "docs/visual/phase2ar-screenshot-differences.md",
+    "docs/visual/phase2ar-screenshot-review-report.md",
+    "docs/visual/wechat-actual/round-02/README.md",
+    "miniprogram/assets/icons/auto-graph-white.svg",
+    "tools/phase2ar-screenshot-audit.cjs"
+  ],
+  "note": "Only UI, adapter, native components, icon resources, tests and documentation may change. Codex-created Git refs are reported separately if present."
+}

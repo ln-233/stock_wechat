@@ -1,0 +1,1 @@
+<view wx:if="{{src}}" class="icon-container icon--{{resolvedLevel}}" aria-hidden="{{true}}"><image class="icon-image" src="{{src}}" mode="aspectFit" aria-hidden="{{true}}" /></view>

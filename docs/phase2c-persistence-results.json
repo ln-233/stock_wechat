@@ -1,0 +1,44 @@
+{
+  "status": "SIMULATOR GUI PERSISTENCE PASS",
+  "project": "G:/Project/stock_wechat",
+  "appId": "wx97ea4f727c0f951e",
+  "namespace": "stock.wechat.v1",
+  "userDataRoot": "C:\\Users\\admin\\AppData\\Local\\微信开发者工具\\User Data\\4ee921e5245aefbf48d8a396294b8d7c",
+  "contextPathBefore": "C:\\Users\\admin\\AppData\\Local\\微信开发者工具\\User Data\\4ee921e5245aefbf48d8a396294b8d7c\\WeappSimulator\\WeappFileSystem\\wx97ea4f727c0f951e",
+  "contextPathAfter": "C:\\Users\\admin\\AppData\\Local\\微信开发者工具\\User Data\\4ee921e5245aefbf48d8a396294b8d7c\\WeappSimulator\\WeappFileSystem\\o6zAJs-N9aFwgIrq1G_VI3aW1pzw\\wx97ea4f727c0f951e",
+  "contextIdUnchanged": true,
+  "fileSystemSessionSubpathChanged": true,
+  "revision": 23,
+  "checksum": "39c4cf93",
+  "exactSnapshotReadbackUnchanged": true,
+  "summary": {
+    "id": 5,
+    "stockName": "UI_TEST_PHASE2C",
+    "archived": 0,
+    "activeBuyCount": 1,
+    "recordCount": 1,
+    "holdingQuantity": 500,
+    "holdingCost": 4500,
+    "averageCost": 9,
+    "lowestSellPrice": 9.112499999999999,
+    "lowestNextBuyPrice": 8.839125,
+    "sellCount": 1,
+    "totalSellQuantity": 1000,
+    "realizedProfit": 1000,
+    "latestSellDate": "2026.10.03",
+    "assetStatus": "holding",
+    "hasRecords": true
+  },
+  "activeBuyIds": [
+    46
+  ],
+  "activeSellIds": [
+    28
+  ],
+  "rolledBackSellIds": [
+    26,
+    27,
+    29
+  ],
+  "trueDeviceVerified": false
+}

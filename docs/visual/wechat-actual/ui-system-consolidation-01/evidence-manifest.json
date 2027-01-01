@@ -1,0 +1,31 @@
+{
+  "source": "Previous Computer Use archive",
+  "status": "UNUSABLE: stale Home state saved under other page names",
+  "rawJpgCount": 16,
+  "distinctFrames": 1,
+  "sha256": {
+    "01_home_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "02_drawer_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "03_add_asset_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "04_asset_detail_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "05_sell_history_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "06_sell_history_action_sheet_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "07_rollback_modal_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "08_cleared_nonempty_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "10_native_input_long_text_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "11_home_scroll_test_asset_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "12_operation_choices_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "13_buy_form_icons_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "14_native_date_picker_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "15_modal_cancel_unchanged_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "16_action_sheet_cancel_unchanged_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03",
+    "17_detail_after_cancellations_devtools.jpg": "061481bb7fffb39042d15fc9dba6509bf1ffd2d32cdb0b510fa02a1b35ac9a03"
+  },
+  "verifiedCriticalPageCaptures": 0,
+  "trueDeviceVerified": false,
+  "missingRequiredTrueDevice": [
+    "06_sell_history_action_sheet_true_device.png",
+    "07_rollback_modal_true_device.png",
+    "08_cleared_nonempty_true_device.png"
+  ]
+}

@@ -1,0 +1,10 @@
+Window: "WeChat Web Devtools", App: 微信开发者工具.exe.
+	0 窗格 WeChat Web Devtools Secondary Actions: Raise
+		1 窗格 (disabled)
+		2 窗格
+			3 窗格
+				4 窗格
+					5 窗格
+						6 窗格
+							7 窗格
+							8 窗格

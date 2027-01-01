@@ -1,0 +1,92 @@
+{
+  "method": "Actual sky.get_window_state captures; *_devtools originals; other PNGs are crop only",
+  "crop": [
+    1057,
+    90,
+    1338,
+    697
+  ],
+  "keyboard": "NOT CAPTURED - soft keyboard did not appear",
+  "files": [
+    {
+      "file": "01_wechat_home.png",
+      "size": [
+        281,
+        607
+      ],
+      "sha256": "1dd18ab498d7775e33c2c4e241e3644e2ac1fa51d3cb9b64f3656eab095eb7bc"
+    },
+    {
+      "file": "01_wechat_home_devtools.png",
+      "size": [
+        1536,
+        816
+      ],
+      "sha256": "05e8ff0e338152e978bd40aea598a9f45f040e3cb0d0d745da512d740ac6cb96"
+    },
+    {
+      "file": "05_wechat_drawer.png",
+      "size": [
+        281,
+        607
+      ],
+      "sha256": "257dbc5e8d268d617d945330bbe09986bca31955106071609e701e8f6f9ec942"
+    },
+    {
+      "file": "05_wechat_drawer_devtools.png",
+      "size": [
+        1536,
+        816
+      ],
+      "sha256": "51e133d01f05b2c6c0b7559434ebb6b5d5bdaddf1e5aea7246333a27c1abf266"
+    },
+    {
+      "file": "05b_wechat_drawer_bottom.png",
+      "size": [
+        281,
+        607
+      ],
+      "sha256": "4c59164aea2f326396413579888d916cf5823964e2138eab82c20560eb56b75c"
+    },
+    {
+      "file": "05b_wechat_drawer_bottom_devtools.png",
+      "size": [
+        1536,
+        816
+      ],
+      "sha256": "9f2967e11aafa2b7f197cef91444756bbe1215a68f7ab709acb41563dba1f403"
+    },
+    {
+      "file": "06_wechat_add_asset.png",
+      "size": [
+        281,
+        607
+      ],
+      "sha256": "94c03774fd056bf5ea5453aa3b186fe642c6a9f18d7c67ed657d716d127ed31e"
+    },
+    {
+      "file": "06_wechat_add_asset_devtools.png",
+      "size": [
+        1536,
+        816
+      ],
+      "sha256": "9603bccd12a236c671257b783e66677e54163612552f8388d0bd3aed61158aa1"
+    },
+    {
+      "file": "06c_wechat_add_asset_input_focus.png",
+      "size": [
+        281,
+        607
+      ],
+      "sha256": "48fe9bd84df14728632939cc6e715d2799db78b45e16b205ba1e47e619027c3b"
+    },
+    {
+      "file": "06c_wechat_add_asset_input_focus_devtools.png",
+      "size": [
+        1536,
+        816
+      ],
+      "sha256": "9c10772485ee1ea08b145388ebdd2ce8a1ad8202e39f19bea9718d8494a31c8c"
+    }
+  ]
+}

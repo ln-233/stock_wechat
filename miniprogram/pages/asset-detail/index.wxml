@@ -1,0 +1,53 @@
+<flutter-nav font-style="{{fontStyle}}" title="{{name || '资产详情'}}" back="{{true}}" busy="{{saving}}" bindback="back" />
+  <view wx:if="{{snapshotMessage}}" class="error">{{snapshotMessage}}</view>
+<view class="detail-page" style="{{fontStyle}}">
+  <text wx:if="{{loading}}" class="empty">正在读取…</text>
+  <text wx:if="{{error}}" class="error">{{error}}</text>
+  <text wx:if="{{actionError}}" class="error">{{actionError}}</text>
+  <block wx:if="{{ready && view}}">
+    <view class="parameter-row">
+      <view class="parameter-card annual"><text class="parameter-label">年化收益</text><text class="parameter-value">{{view.annual}}</text></view>
+      <view class="parameter-card drop"><text class="parameter-label">下跌台阶</text><text class="parameter-value">{{view.drop}}</text></view>
+    </view>
+    <view class="transaction-strip" bindtap="openHistory" role="button" aria-label="查看卖出记录"><text>查看卖出记录</text></view>
+    <view class="holding-heading"><text>持仓记录</text><text class="count">{{view.count}} 条</text></view>
+    <view wx:if="{{view.empty}}" class="empty-card">暂无持仓记录</view>
+    <view wx:for="{{view.records}}" wx:key="id" class="holding-card">
+      <view class="date-block"><text class="year">{{item.year}}</text><text class="day">{{item.day}}</text></view>
+      <view class="holding-metrics">
+        <view class="metric"><text class="metric-label">买入价</text><text class="metric-value">{{item.buyPrice}}</text></view>
+        <view class="metric"><text class="metric-label">剩余数量</text><text class="metric-value">{{item.quantity}}</text></view>
+        <view class="metric"><text class="metric-label">播种价</text><text class="metric-value sowing">{{item.sowingPrice}}</text></view>
+        <view class="metric"><text class="metric-label">收割价</text><text class="metric-value harvest">{{item.harvestPrice}}</text></view>
+      </view>
+      <button class="record-menu" data-id="{{item.id}}" catchtap="recordMenu" aria-label="持仓记录菜单"><app-icon semantic="more" /></button>
+    </view>
+  </block>
+</view>
+<button wx:if="{{view}}" class="operation-fab" bindtap="openOperations"><app-icon semantic="add" /><text>添加操作</text></button>
+<view wx:if="{{sheetOpen}}" class="overlay sheet-overlay" catchtap="closeSheet">
+  <view class="operation-sheet" catchtap="noop">
+    <view class="grabber"></view><text class="sheet-title">添加操作</text>
+    <button class="operation-choice" data-kind="buy" bindtap="chooseOperation"><view class="choice-icon"><app-icon semantic="add" level="control" tone="primary" /></view><view class="choice-copy"><text class="choice-title">添加买入记录</text><text class="choice-subtitle">记录新的买入交易</text></view><app-icon semantic="forward" /></button>
+    <button class="operation-choice" data-kind="dividend" bindtap="chooseOperation"><view class="choice-icon green"><app-icon semantic="check" /></view><view class="choice-copy"><text class="choice-title">登记分红</text><text class="choice-subtitle">记录分红收益</text></view><app-icon semantic="forward" /></button>
+    <button class="operation-choice" data-kind="parameters" bindtap="chooseOperation"><view class="choice-icon"><app-icon semantic="setting" level="control" /></view><view class="choice-copy"><text class="choice-title">参数设置</text><text class="choice-subtitle">设置年化收益和下跌台阶</text></view><app-icon semantic="forward" /></button>
+    <button class="sheet-cancel" bindtap="closeSheet">取消</button>
+  </view>
+</view>
+<view wx:if="{{form}}" class="overlay form-overlay" catchtap="closeForm">
+  <view class="form-dialog" catchtap="noop">
+    <view class="dialog-heading"><text>{{form.title}}</text><button class="close-button" bindtap="closeForm" disabled="{{saving}}" aria-label="关闭"><app-icon semantic="close" /></button></view>
+    <scroll-view class="form-scroll" scroll-y="{{true}}">
+      <view wx:for="{{form.fields}}" wx:key="key" class="form-field">
+        <text class="field-label">{{item.label}}</text>
+        <picker wx:if="{{item.date}}" mode="date" value="{{form.pickerDate}}" end="{{form.maxDate}}" bindchange="dateField" disabled="{{saving}}"><view class="date-input"><text>{{form.values.date}}</text><app-icon semantic="calendar" /></view></picker>
+        <view wx:else class="input-row"><input class="form-input" type="{{item.integer ? 'number' : 'digit'}}" value="{{form.values[item.key]}}" data-key="{{item.key}}" bindinput="inputField" disabled="{{saving}}" placeholder="{{item.label}}" adjust-position="{{true}}" cursor-spacing="24" /><text wx:if="{{item.suffix}}" class="suffix">{{item.suffix}}</text></view>
+      </view>
+      <text wx:if="{{form.hint}}" class="hint">{{form.hint}}</text>
+      <text wx:if="{{inspect}}" class="hint">只读验收：查看表单，不保存数据</text>
+      <text wx:if="{{formError}}" class="error form-error">{{formError}}</text>
+      <button class="cancel-button" bindtap="closeForm" disabled="{{saving}}">取消</button>
+      <button class="save-button {{form.kind === 'sell' ? 'sell-button' : ''}} {{saving ? 'inactive-save' : ''}}" bindtap="saveForm" disabled="{{saving || snapshotLocked}}" loading="{{saving}}">保存</button>
+    </scroll-view>
+  </view>
+</view>

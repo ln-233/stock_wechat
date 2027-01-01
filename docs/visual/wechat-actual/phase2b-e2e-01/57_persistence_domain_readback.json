@@ -1,0 +1,65 @@
+{
+  "scope": "UI_TEST_PERSISTENCE only; formal Storage records copied before cleanup",
+  "source": "native DevTools Console wx.getStorageSync read-only result",
+  "calculation": "existing frozen Domain summarize on the exported test-only records; offline, not a full live Repository export",
+  "simulatorPersistence": "PASS",
+  "originalEnvironmentPersistence": "NOT TESTED IN ORIGINAL ENVIRONMENT DUE TO DEVTOOLS CONTEXT SWITCH",
+  "appId": "wx97ea4f727c0f951e",
+  "key": "stock.wechat.v1",
+  "schemaVersion": 1,
+  "revision": 8,
+  "formalSnapshotChecksum": "78659af5",
+  "beforeAfterEqual": true,
+  "asset": {
+    "id": 4,
+    "stockName": "UI_TEST_PERSISTENCE",
+    "archived": 0,
+    "dr": 0,
+    "createdAt": "2026-10-02T00:07:17.345",
+    "updatedAt": "2026-10-02T00:09:32.506"
+  },
+  "parameters": [
+    {
+      "id": 4,
+      "overviewId": 4,
+      "annualPercentageRate": 0.15,
+      "dropStep": 0.97,
+      "dr": 0,
+      "createdAt": "2026-10-02T00:07:17.345",
+      "updatedAt": "2026-10-02T00:07:17.345"
+    }
+  ],
+  "buyRecordCount": 1,
+  "activeBuyCount": 1,
+  "sellRecordCount": 0,
+  "activeSellCount": 0,
+  "holdingQuantity": 100,
+  "cleared": false,
+  "realizedProfit": 0,
+  "summary": {
+    "id": 4,
+    "stockName": "UI_TEST_PERSISTENCE",
+    "archived": 0,
+    "activeBuyCount": 1,
+    "recordCount": 1,
+    "holdingQuantity": 100,
+    "holdingCost": 1000,
+    "averageCost": 10,
+    "lowestSellPrice": 10.125,
+    "lowestNextBuyPrice": 9.82125,
+    "sellCount": 0,
+    "totalSellQuantity": 0,
+    "realizedProfit": 0,
+    "latestSellDate": null,
+    "assetStatus": "holding",
+    "hasRecords": true
+  },
+  "originalE2E": {
+    "name": "UI_TEST_PHASE2B",
+    "id": 4,
+    "found": false,
+    "finalReadback": "UNAVAILABLE IN CURRENT ENVIRONMENT",
+    "realizedProfit": null,
+    "expectedFromPriorInputsNotReadback": 1610
+  }
+}

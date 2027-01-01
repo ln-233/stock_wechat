@@ -1,5 +1,8 @@
 <view class="container">
  <view class="title">本地资产工具 · Phase 1.5 验收</view>
+ <text wx:if="{{loading}}">正在读取…</text>
+ <view wx:if="{{error}}" class="error">读取失败：{{error}}</view>
+ <block wx:if="{{ready}}">
  <view>{{startupStatus}}</view>
  <view>Schema Version：{{schemaVersion}}；提交版本：{{revision}}</view>
  <view>Storage：{{storageStatus}}</view>
@@ -25,8 +28,8 @@
  <button bindtap="previewCsv" disabled="{{busy}}">校验粘贴的 CSV / 预览报告</button>
  <view>文件来源：{{csvSource}}</view>
  <button bindtap="importCsv" disabled="{{busy || !canImport}}">将已校验 CSV 写入验证 Storage</button>
- <view class="note">导入会替换当前验证数据，并保留上一版快照。校验失败整份拒绝，不导入任何行。</view>
- <text class="report" selectable="true">{{csvReport}}</text>
+ <view class="note">此入口只写独立验证区，不会导入正式首页。正式导入请使用首页 Drawer 的“导入数据库”。导入会替换当前验证数据，并保留上一版快照。校验失败整份拒绝，不导入任何行。</view>
+ <text class="report" user-select="true">{{csvReport}}</text>
  <view class="title section">当前 Storage 业务对照</view>
  <view>资产总数（含软删/归档）：{{summary.assetCount}}</view>
  <view>首页可见资产数：{{summary.visibleAssetCount}}</view>
@@ -37,4 +40,5 @@
  <view>总持仓数量（首页口径）：{{summary.totalHoldingQuantity}}</view>
  <view>总持仓成本（首页口径）：{{summary.holdingCost}}</view>
  <view>已实现收益汇总（首页口径）：{{summary.realizedProfit}}</view>
+ </block>
 </view>

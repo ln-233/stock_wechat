@@ -1,0 +1,11 @@
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 test:drawer-interaction
+> npm run build:test && node tests/drawer-interaction.cjs
+
+npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
+
+> stock-wechat-phase1@0.1.0 build:test
+> tsc -p tsconfig.test.json
+
+{"suite":"Drawer Interaction Fix - Menu/Scroll wiring (Swipe suspended)","total":28,"passed":28,"failed":0}

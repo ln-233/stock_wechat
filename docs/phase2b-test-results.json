@@ -1,0 +1,296 @@
+{
+  "phase": "2B",
+  "total": 72,
+  "passed": 72,
+  "failed": 0,
+  "results": [
+    {
+      "name": "新资产首次买入：日期、原始精度、数量、正式命名空间",
+      "status": "PASS"
+    },
+    {
+      "name": "再次买入保留原记录并刷新 detail / home",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝空价格，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝零价格，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝负价格，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝非数字，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝无穷，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝空数量，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝零数量，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝负数量，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝小数数量，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝整数格式小数，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝不安全整数，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝未来日期，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入拒绝无效日期，不产生半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "买入 Storage 写入失败，四表与序列保持",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出默认价格是该记录收割价三位，数量为空日期今天",
+      "status": "PASS"
+    },
+    {
+      "name": "部分卖出保留 active lot，历史成本快照和收益一致",
+      "status": "PASS"
+    },
+    {
+      "name": "全部卖出 qty==remaining：dr=1，overview不归档，Domain判定已清仓",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝超过持仓，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝零数量，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝负数量，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝小数数量，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝零价格，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝负价格，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出拒绝未来日期，无半记录",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出只能操作当前资产所属 active buy",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出已删除或已完全卖出的记录拒绝",
+      "status": "PASS"
+    },
+    {
+      "name": "卖出主快照失败无 sell 半记录，remaining不变",
+      "status": "PASS"
+    },
+    {
+      "name": "分红仅调整全部active成本、保留日期，不新增表/记录",
+      "status": "PASS"
+    },
+    {
+      "name": "分红选择日期不会改变价格，基于原买入日期重算",
+      "status": "PASS"
+    },
+    {
+      "name": "分红0允许，巨大分红负成本保持冻结规则，显示负值",
+      "status": "PASS"
+    },
+    {
+      "name": "分红不改变已经卖出历史的成本和收益",
+      "status": "PASS"
+    },
+    {
+      "name": "分红拒绝非法金额 \"\"",
+      "status": "PASS"
+    },
+    {
+      "name": "分红拒绝非法金额 \"-1\"",
+      "status": "PASS"
+    },
+    {
+      "name": "分红拒绝非法金额 \"NaN\"",
+      "status": "PASS"
+    },
+    {
+      "name": "分红拒绝非法金额 \"Infinity\"",
+      "status": "PASS"
+    },
+    {
+      "name": "分红存储失败无部分成本调整",
+      "status": "PASS"
+    },
+    {
+      "name": "参数表单读取正式值，更新两参数并重算全部 active，首页同步",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 年化0 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 年化负 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 年化超100 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 下跌0 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 下跌负 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 下跌超100 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 空 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数非法 NaN 不写半状态",
+      "status": "PASS"
+    },
+    {
+      "name": "参数100边界允许，播种价0格式为0.000",
+      "status": "PASS"
+    },
+    {
+      "name": "参数存储失败，参数与价格同步保持旧状态",
+      "status": "PASS"
+    },
+    {
+      "name": "首次进入价格变化只提交一次；再次进入/读取不重复写",
+      "status": "PASS"
+    },
+    {
+      "name": "进入详情仅重算当前资产active记录，不改参数/历史/其他资产",
+      "status": "PASS"
+    },
+    {
+      "name": "进入详情写失败无状态改变；pure read仍可看旧价格",
+      "status": "PASS"
+    },
+    {
+      "name": "详情参数缺失使用冻结默认值，读取不插入参数",
+      "status": "PASS"
+    },
+    {
+      "name": "详情 count 为active买入数量，排序播种ASC并列ID，与日期无关",
+      "status": "PASS"
+    },
+    {
+      "name": "ViewModel 不写回展示精度，不增加收藏或分红字段",
+      "status": "PASS"
+    },
+    {
+      "name": "空持仓详情显示真实0条，隐藏/归档/不存在资产拒绝所有操作",
+      "status": "PASS"
+    },
+    {
+      "name": "删除买入软隐藏，菜单不提供编辑，保留历史",
+      "status": "PASS"
+    },
+    {
+      "name": "详情 onLoad 重算一次，onShow/下拉pure read，星标不写",
+      "status": "PASS"
+    },
+    {
+      "name": "只读验收跳过 entry 重算，打开所有表单/保存/删除零写入",
+      "status": "PASS"
+    },
+    {
+      "name": "Home只读条件传递到Detail，普通导航无inspect标记",
+      "status": "PASS"
+    },
+    {
+      "name": "页面表单字段局部更新，日期picker保存点分隔，未提交不写",
+      "status": "PASS"
+    },
+    {
+      "name": "页面 buy 保存立即reload；再次点击不重复提交",
+      "status": "PASS"
+    },
+    {
+      "name": "页面 sell 保存立即reload；再次点击不重复提交",
+      "status": "PASS"
+    },
+    {
+      "name": "页面 dividend 保存立即reload；再次点击不重复提交",
+      "status": "PASS"
+    },
+    {
+      "name": "页面 parameters 保存立即reload；再次点击不重复提交",
+      "status": "PASS"
+    },
+    {
+      "name": "页面存储失败保留输入，解除故障重试一次成功",
+      "status": "PASS"
+    },
+    {
+      "name": "保存成功但重读失败：命令已消费，不允许重复卖出",
+      "status": "PASS"
+    },
+    {
+      "name": "提交中防重入，删除取消无写，确认只删除指定buy ID",
+      "status": "PASS"
+    },
+    {
+      "name": "持仓菜单只有卖出/删除；AddOperation没有卖出/历史/rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "返回 Home onShow反映四种操作最新结果且不触发重算",
+      "status": "PASS"
+    },
+    {
+      "name": "损坏正式区不覆盖或伪装空持仓，错误可见",
+      "status": "PASS"
+    },
+    {
+      "name": "导航星标不产生任何事件或Storage写，320/430宽度避让",
+      "status": "PASS"
+    }
+  ]
+}

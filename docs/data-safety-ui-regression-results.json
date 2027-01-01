@@ -1,0 +1,139 @@
+[
+  {
+    "script": "test",
+    "exitCode": 0,
+    "summary": [
+      "{\"total\":120,\"passed\":120,\"failed\":0,\"notRun\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test.log"
+  },
+  {
+    "script": "test:acceptance",
+    "exitCode": 0,
+    "summary": [
+      "{\"total\":18,\"passed\":18,\"failed\":0,\"notRun\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-acceptance.log"
+  },
+  {
+    "script": "test:ui",
+    "exitCode": 0,
+    "summary": [
+      "{\"total\":41,\"passed\":41,\"failed\":0}",
+      "{\"phase\":\"2A-R\",\"total\":6,\"passed\":6,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-ui.log"
+  },
+  {
+    "script": "test:csv-import",
+    "exitCode": 0,
+    "summary": [
+      "{\"bugfix\":18,\"passed\":18,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-csv-import.log"
+  },
+  {
+    "script": "test:phase2b",
+    "exitCode": 0,
+    "summary": [
+      "{\"phase\":\"2B\",\"total\":72,\"passed\":72,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-phase2b.log"
+  },
+  {
+    "script": "test:phase2c",
+    "exitCode": 0,
+    "summary": [
+      "{\"phase\":\"2C\",\"total\":67,\"passed\":67,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-phase2c.log"
+  },
+  {
+    "script": "test:ui-system",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"UI System\",\"total\":16,\"passed\":16,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-ui-system.log"
+  },
+  {
+    "script": "test:ui-optimization",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"UI Optimization Batch 01 + Batch 02 regression\",\"total\":62,\"passed\":62,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-ui-optimization.log"
+  },
+  {
+    "script": "test:ux-polish",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"UX Polish Addendum\",\"total\":30,\"passed\":30,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-ux-polish.log"
+  },
+  {
+    "script": "test:batch02-revision01",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"UI Optimization Batch02 Revision01\",\"total\":45,\"passed\":45,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-batch02-revision01.log"
+  },
+  {
+    "script": "test:drawer-swipe",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Drawer Swipe-to-Close (dormant model regression; live swipe suspended)\",\"total\":32,\"passed\":32,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-drawer-swipe.log"
+  },
+  {
+    "script": "test:font-settings",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Font Size Settings\",\"total\":78,\"passed\":78,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-font-settings.log"
+  },
+  {
+    "script": "test:drawer-interaction",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Drawer Interaction Fix - Menu/Scroll wiring (Swipe suspended)\",\"total\":28,\"passed\":28,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-drawer-interaction.log"
+  },
+  {
+    "script": "test:drawer-revision02",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Drawer Interaction Revision02\",\"total\":39,\"passed\":39,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-drawer-revision02.log"
+  },
+  {
+    "script": "test:filter-motion",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Home Overview Filter Motion\",\"total\":21,\"passed\":21,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-filter-motion.log"
+  },
+  {
+    "script": "test:phase2d-a",
+    "exitCode": 0,
+    "summary": [
+      "{\"suite\":\"Phase 2D-A CSV Export & Safe Backup UX\",\"total\":101,\"passed\":101,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-phase2d-a.log"
+  },
+  {
+    "script": "test:storage-v2",
+    "exitCode": 0,
+    "summary": [
+      "{\"total\":266,\"passed\":266,\"failed\":0}"
+    ],
+    "log": "docs/data-safety-ui-regression-test-storage-v2.log"
+  }
+]

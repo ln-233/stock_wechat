@@ -1,0 +1,1072 @@
+{
+  "suite": "Snapshot V2 real state machine / fault injection",
+  "total": 266,
+  "passed": 266,
+  "failed": 0,
+  "results": [
+    {
+      "name": "SHA256 vector \"\"",
+      "status": "PASS"
+    },
+    {
+      "name": "SHA256 vector \"abc\"",
+      "status": "PASS"
+    },
+    {
+      "name": "SHA256 vector \"中文,\\r\\n😀\"",
+      "status": "PASS"
+    },
+    {
+      "name": "SHA256 vector \"aaaaaaaaaaaa\"",
+      "status": "PASS"
+    },
+    {
+      "name": "SHA256 vector \"\\ud800\"",
+      "status": "PASS"
+    },
+    {
+      "name": "Canonical sorts objects but preserves array order and raw strings",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON undefined",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON NaN",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON Infinity",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON ()=>{}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON Symbol(x)",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject non-JSON [object Object]",
+      "status": "PASS"
+    },
+    {
+      "name": "Envelope roundtrip all 33 fields / revision / nextIds / raw row ordering",
+      "status": "PASS"
+    },
+    {
+      "name": "State checksum includes metadata, envelope digest includes generation, excludes physical slot",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed slot {bad",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed slot {\"format\":\"wrong\"}",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed slot null",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed slot 3",
+      "status": "PASS"
+    },
+    {
+      "name": "Checksum-valid orphan relation rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown State members rejected without projection",
+      "status": "PASS"
+    },
+    {
+      "name": "Normal A/B/A pipeline / receipt / full tokens / previous",
+      "status": "PASS"
+    },
+    {
+      "name": "Shared gate rejects nested/second Repository writer before Domain runs",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual remove fault driver changes or retains bytes; publisher never removes",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 1 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 1 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 2 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 2 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 3 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 3 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 4 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 4 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 5 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 5 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 6 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 6 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 7 info quota before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 7 info quota kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 8 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 8 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 9 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 9 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 10 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 10 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 11 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 11 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 12 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 12 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 13 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 13 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 14 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 14 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 15 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 15 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 16 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 16 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 17 set stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 17 set stock.wechat.state.manifest.previous torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 17 set stock.wechat.state.manifest.previous after",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 17 set stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 18 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 18 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 19 set stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 19 set stock.wechat.state.slotB torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 19 set stock.wechat.state.slotB after",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 19 set stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 20 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 20 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 21 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 21 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 22 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 22 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 23 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 23 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 24 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 24 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 25 set stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 25 set stock.wechat.state.manifest torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 25 set stock.wechat.state.manifest after",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 25 set stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 26 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 26 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 27 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Publish op 27 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Fault driver persists then throws rather than prethrow masquerading",
+      "status": "PASS"
+    },
+    {
+      "name": "Candidate failure may consume old previous, active always preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown locks a second Store too; explicit reconciliation unlocks",
+      "status": "PASS"
+    },
+    {
+      "name": "Second facade reconciliation proves active without falsely identifying old/new operation outcome",
+      "status": "PASS"
+    },
+    {
+      "name": "Unknown persisted new head then next read fails, no rollback writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Failed head set then reconciliation verifies OLD_ACTIVE without replay",
+      "status": "PASS"
+    },
+    {
+      "name": "Higher valid inactive orphan never wins over valid head",
+      "status": "PASS"
+    },
+    {
+      "name": "Manifest missing preserves anchored old / newer candidate readonly",
+      "status": "PASS"
+    },
+    {
+      "name": "Manifest corrupt preserves anchored old / newer candidate readonly",
+      "status": "PASS"
+    },
+    {
+      "name": "Manifest+anchor invalid keeps candidates readonly, no max-generation publication",
+      "status": "PASS"
+    },
+    {
+      "name": "Active corrupt with valid inactive needs explicit selection, uses new high-water generation",
+      "status": "PASS"
+    },
+    {
+      "name": "Both slots invalid never initialize empty or delete evidence",
+      "status": "PASS"
+    },
+    {
+      "name": "Same generation different content and stale pointer high-water are conflicts",
+      "status": "PASS"
+    },
+    {
+      "name": "Generation mismatch / corrupt larger sequence does not supersede valid active",
+      "status": "PASS"
+    },
+    {
+      "name": "Quota exhaustion rejects before candidate/head without deleting legacy",
+      "status": "PASS"
+    },
+    {
+      "name": "Persistent get failure is unavailable, not missing/fresh install",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale restored preview cannot overwrite newer generation",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore and reverse restore are new publishes preserving original business payload",
+      "status": "PASS"
+    },
+    {
+      "name": "Native restore cancellation and candidate-selection cancellation zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration zero-loss includes current/previous/raw legacy unchanged and cold activation",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 1 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 2 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 3 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 4 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 5 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 6 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 7 info quota before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 8 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 9 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 10 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 11 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 12 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 13 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 14 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 15 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 16 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 17 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 18 set stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 18 set stock.wechat.state.slotB torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 18 set stock.wechat.state.slotB after",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 18 set stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 19 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 20 set stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 20 set stock.wechat.state.slotA torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 20 set stock.wechat.state.slotA after",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 20 set stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 21 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 22 set stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 22 set stock.wechat.state.manifest.previous torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 22 set stock.wechat.state.manifest.previous after",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 22 set stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 23 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 24 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 25 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 26 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 27 set stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 27 set stock.wechat.state.manifest torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 27 set stock.wechat.state.manifest after",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 27 set stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 28 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 29 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 30 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 31 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 32 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 33 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 34 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Migration op 35 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy source drift after activation locks rather than merges",
+      "status": "PASS"
+    },
+    {
+      "name": "Legacy previous unreadable prevents migration, readable current remains readonly",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid legacy current with valid previous never initializes empty",
+      "status": "PASS"
+    },
+    {
+      "name": "Live V2 Context / Formal Import publishes via receipt, no extra postcommit read",
+      "status": "PASS"
+    },
+    {
+      "name": "Live Import Unknown is typed, locks and never ordinary import failure",
+      "status": "PASS"
+    },
+    {
+      "name": "All real AssetService mutations and transfer are blocked in Unknown, zero additional writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Real Domain operations V1/V2 yield same business state and revision",
+      "status": "PASS"
+    },
+    {
+      "name": "Recovery orphan selection uses same publisher; later restore reverses and protects fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Independent preference and CSV contract untouched across publish/restore/recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 1 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 1 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 2 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 2 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 3 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 3 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 4 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 4 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 5 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 5 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 6 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 6 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 7 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 7 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 8 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 8 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 9 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 9 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 10 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 10 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 11 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 11 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 12 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 12 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 13 info quota before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 13 info quota kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 14 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 14 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 15 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 15 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 16 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 16 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 17 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 17 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 18 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 18 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 19 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 19 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 20 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 20 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 21 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 21 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 22 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 22 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 23 set stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 23 set stock.wechat.state.manifest.previous torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 23 set stock.wechat.state.manifest.previous after",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 23 set stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 24 get stock.wechat.state.manifest.previous before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 24 get stock.wechat.state.manifest.previous kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 25 set stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 25 set stock.wechat.state.slotB torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 25 set stock.wechat.state.slotB after",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 25 set stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 26 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 26 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 27 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 27 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 28 get stock.wechat.state.slotA before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 28 get stock.wechat.state.slotA kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 29 get stock.wechat.v1 before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 29 get stock.wechat.v1 kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 30 get stock.wechat.v1.backup before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 30 get stock.wechat.v1.backup kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 31 set stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 31 set stock.wechat.state.manifest torn",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 31 set stock.wechat.state.manifest after",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 31 set stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 32 get stock.wechat.state.manifest before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 32 get stock.wechat.state.manifest kill",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 33 get stock.wechat.state.slotB before",
+      "status": "PASS"
+    },
+    {
+      "name": "Restore fault 33 get stock.wechat.state.slotB kill",
+      "status": "PASS"
+    },
+    {
+      "name": "External CSV restore with both slots invalid retains legacy/prefs, uses new high-water and seed, not rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "External recovery preflight/cancel invalid file/stale identity cause zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "External CSV recovery uses protected valid fallback, not third snapshot slot",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid legacy current explicitly restores valid previous using publisher, raw legacy unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Unsafe generation/revision never wrap or publish",
+      "status": "PASS"
+    },
+    {
+      "name": "Checksum-valid parent conflict locks / invalid huge sequence cannot win",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed non-JSON raw values fail closed rather than crash or fake fresh install",
+      "status": "PASS"
+    },
+    {
+      "name": "Unsupported newer slot or anchor format never gets silently overwritten",
+      "status": "PASS"
+    },
+    {
+      "name": "Portable codec capacity rejects oversized UTF8 envelope before active/head changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Exact envelope 900KiB boundary and pointer 4KiB boundary count UTF8 bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Out-of-contract set corrupting both slots reports no valid state rather than fake recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "Live app startup migration / preference level 1 remains independent and byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Live app startup migration / preference level 3 remains independent and byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Live app startup migration / preference level 5 remains independent and byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 1",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 2",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 3",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 4",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 5",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 6",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 7",
+      "status": "PASS"
+    },
+    {
+      "name": "Seeded real Domain sequence cold restart oracle seed 8",
+      "status": "PASS"
+    },
+    {
+      "name": "Real production getUiContext always V2; separate Wechat facades share write gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Live Home V2 filters/onShow stay read-only after startup, gate flags initialized",
+      "status": "PASS"
+    },
+    {
+      "name": "Live Home Unknown Import uses neutral reconciliation message / locks / no blind retry text",
+      "status": "PASS"
+    },
+    {
+      "name": "Live Detail Unknown entry uses pure read, no implicit recalculation, save remains blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Live Add readonly flag and repository rejection survive direct handler invocation",
+      "status": "PASS"
+    },
+    {
+      "name": "Live History Unknown rollback does not write, selection consumed and gate remains visible",
+      "status": "PASS"
+    },
+    {
+      "name": "Live DataSafety restore confirmation cancel is neutral, confirm publishes then reverse restore",
+      "status": "PASS"
+    },
+    {
+      "name": "Live DataSafety reconciliation and version choice use native ActionSheet/Modal and protected slot",
+      "status": "PASS"
+    },
+    {
+      "name": "Live V2 CSV generation/share cancel retained; native TAP invokes without Storage reads",
+      "status": "PASS"
+    },
+    {
+      "name": "Live external recovery CSV picker cancel remains neutral with zero writes",
+      "status": "PASS"
+    },
+    {
+      "name": "Live external recovery parsed preview precedes Modal; cancel zero writes; confirm uses publisher",
+      "status": "PASS"
+    },
+    {
+      "name": "Live sources/native controls and exact approved edits, thirteen still-frozen core hashes",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical test assertions/fixtures unchanged; only explicit V1 backend/static version adapter added",
+      "status": "PASS"
+    }
+  ]
+}

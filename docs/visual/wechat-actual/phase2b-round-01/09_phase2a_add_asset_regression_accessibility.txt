@@ -1,0 +1,429 @@
+Window: "stock-wechat-phase1", App: 微信开发者工具.exe.
+	0 窗格 stock-wechat-phase1 Secondary Actions: Raise
+		1 文档 Value: file:///G:/Project/%E5%BE%AE%E4%BF%A1web%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7/resources/app.asar/html/electron-project.html?projectpath=G%3A%5CProject%5Cstock_wechat&projectname=stock-wechat-phase1&projectid=G%3A%5CProject%5Cstock_wechat&theme=dark&skeletonPath=C%3A%5CUsers%5Cadmin%5CAppData%5CLocal%5C%E5%BE%AE%E4%BF%A1%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7%5CUser%20Data%5C4ee921e5245aefbf48d8a396294b8d7c%5CWeappCache%5CskeletonCache%5C44bc1c41a9af1c23b784afe428fc9d51%2Fpageskeleton.html&appid=wx97ea4f727c0f951e&frame=0&devid=s0&runtimeid=0&devtype=miniprogram&proxyPort=53221&userDataPath=C%3A%255CUsers%255Cadmin%255CAppData%255CLocal%255C%25E5%25BE%25AE%25E4%25BF%25A1%25E5%25BC%2580%25E5%258F%2591%25E8%2580%2585%25E5%25B7%25A5%25E5%2585%25B7%255CUser%2520Data%255C4ee921e5245aefbf48d8a396294b8d7c&appVersion=2.02.2608080&appVersionType=0 ID: 844912
+			2 文本 微信开发者工具
+			3 文本 项目
+			4 文本 文件
+			5 文本 编辑
+			6 文本 工具
+			7 文本 ...
+			8 文本 微信开发者工具 Stable 2.02.2608080
+			9 文本 小程序模式
+			10 文本 
+			11 文本 预览
+			12 文本 真机调试
+			13 文本 上传
+			14 未加标签的图片 要获取缺失的图片说明，请打开上下文菜单。
+			15 链接
+			16 链接
+			17 链接
+			18 文本 预览
+			19 文本 编辑
+			20 文本 Phase2B只读验收
+			21 文本 
+			22 文本 22
+			23 文本 :
+			24 文本 34
+			1605 链接 ID: simulator-navigationbar-right
+			1606 链接 ID: simulator-navigationbar-right-exit
+			1607 窗格
+				1625 文档 Webview: pages/home/index Value: http://127.0.0.1:48152/__pageframe__/pages/home/index
+					1647 按钮 菜单
+						1648 图像
+					1649 文本 我的资产
+					1650 按钮 刷新
+						1651 图像
+					2416 文本 资产总览
+					2417 图像
+					2418 文本 股票数量
+					2419 文本 2
+					2420 图像
+					2421 文本 持仓中
+					2422 文本 2
+					2423 图像
+					2424 文本 关注中
+					2425 文本 0
+					2426 按钮 已清仓 0
+						2427 图像
+						2428 文本 已清仓
+						2429 文本 0
+					2430 文本 中证红利ETF
+					2431 文本 持仓中
+					2432 按钮 资产菜单
+						2433 图像
+					2434 文本 记录数
+					2435 文本 11
+					2436 文本 持仓数量
+					2437 文本 28400
+					2438 文本 平均成本
+					2439 文本 1.562
+					2440 文本 收割价
+					2441 文本 1.557
+					2442 文本 播种价
+					2443 文本 1.526
+					2444 文本 自由现金流
+					2445 文本 持仓中
+					2446 按钮 资产菜单
+						2447 图像
+					2448 文本 记录数
+					2449 文本 9
+					2450 文本 持仓数量
+					2451 文本 9000
+					2452 文本 平均成本
+					2453 文本 1.338
+					2454 文本 收割价
+					2455 文本 1.327
+					2456 文本 播种价
+					2457 文本 1.294
+					1694 按钮 添加资产
+						1695 图像
+						1696 文本 添加资产
+			2569 链接 ID: simulator-navigationbar-right
+			2570 链接 ID: simulator-navigationbar-right-exit
+			2573 窗格
+				2576 文档 Webview: pages/add-asset/index Value: http://127.0.0.1:48152/__pageframe__/pages/add-asset/index
+					2578 按钮 返回
+						2579 图像
+					2580 文本 添加资产
+					2581 图像
+					2582 文本 添加股票 / ETF / 基金
+					2583 文本 输入股票、ETF 或基金名称，
+					2584 文本 用于后续记录买入、卖出和分红。
+					2585 文本 股票名称
+					2586 图像
+					2587 编辑 (settable, string) Value: 请输入股票名称
+						2588 编辑 (settable, string)
+						2589 文本 请输入股票名称
+					2590 按钮 保存
+			79 组
+				80 组 ID: appservice
+					81 窗格
+						1610 文档 小程序逻辑层 Value: http://127.0.0.1:48152/appservice/s0/_sessionId/simulator-app-session-s0/mainframe?load
+							1611 窗格
+								1612 文档 小程序逻辑层 Value: http://127.0.0.1:48152/appservice/instanceframe?s=1790864264751&autoload#id_1
+							1614 窗格
+								1626 文档 Value: http://127.0.0.1:48152/appservice/appContext?contextName=app&id=ifr-1_2#id_1
+							1615 窗格
+								1627 文档 Value: http://127.0.0.1:48152/appservice/app_xrframe_renderContext?contextName=app_xrframe_render&id=ifr-1_3&empty=true#id_1
+							1628 窗格
+								1697 文档 Value: http://127.0.0.1:48152/appservice/app_sub_debugContext?contextName=app_sub_debug&id=ifr-1_4&empty=true#id_1
+							1698 窗格
+								1699 文档 小程序逻辑层 Value: http://127.0.0.1:48152/appservice/instanceframe?s=1790864264751#id_2
+			93 链接 ID: simulator-navigationbar-right
+			94 链接 ID: simulator-navigationbar-right-exit
+			95 文本 iPhone 15 Pro Max 65% 16
+			96 文本 
+			97 文本 页面路径
+			98 文本 pages/add-asset/index
+			99 链接 复制
+			100 组 ID: editor-root
+				101 应用程序 Secondary Actions: Raise
+					102 内容信息 ID: workbench.parts.titlebar
+						740 文本 project.config.json - stock_wechat - WeChat Web Devtools
+						104 工具栏
+							105 按钮 Toggle Primary Side Bar (Ctrl+Shift+Alt+B)
+								106 文本 
+							107 按钮 切换面板 (Ctrl+J)
+								108 文本 
+							109 按钮 Toggle Secondary Side Bar (Ctrl+Alt+B)
+								110 文本 
+					111 选项卡 活动视图切换器
+						112 选项卡项目 (selectable) 资源管理器 (Ctrl+K Ctrl+Shift+E)
+							113 文本 
+						114 选项卡项目 (selectable) Search (Ctrl+Shift+F)
+							115 文本 
+						116 选项卡项目 (selectable) 源代码管理 (Ctrl+Shift+G)
+							117 文本 
+						118 选项卡项目 (selectable) 扩展 (Ctrl+Shift+X)
+							119 文本 
+						120 菜单项目 其他视图
+							121 文本 
+					122 列表 资源管理器操作
+						123 菜单项目 Views and More Actions...
+					124 按钮 文件资源管理器部分
+						2592 文本 
+						126 文本 STOCK_WECHAT
+						2593 工具栏 stock_wechat操作
+							2594 按钮 新建文件
+								2595 文本 
+							2596 按钮 新建文件夹
+								2597 文本 
+							2598 按钮 刷新资源管理器
+								2599 文本 
+							2600 按钮 在资源管理器中折叠文件夹
+								2601 文本 
+					127 树 树
+						128 树项目 (selectable) phase15.cjs ID: list_id_1_11
+							129 文本 phase15.cjs
+						130 树项目 (selectable) run.cjs ID: list_id_1_12
+							131 文本 run.cjs
+						132 树项目 (selectable) package.json ID: list_id_1_16
+							133 文本 package.json
+							2602 文本 1
+						135 树项目 (selectable) project.config.json ID: list_id_1_17
+							136 文本 project.config.json
+						137 树项目 (selectable) project.private.config.json ID: list_id_1_18
+							138 文本 project.private.config.json
+						139 树项目 (selectable) README.md ID: list_id_1_19
+							140 文本 README.md
+						141 树项目 (selectable) tsconfig.json ID: list_id_1_20
+							142 文本 tsconfig.json
+						143 树项目 (selectable) .npm-cache ID: list_id_1_0
+							2603 文本 
+							145 文本 .npm-cache
+						146 树项目 (selectable) .test-build ID: list_id_1_1
+							2604 文本 
+							148 文本 .test-build
+						149 树项目 (selectable) docs ID: list_id_1_2
+							2605 文本 
+							151 文本 docs
+						152 树项目 (selectable) miniprogram ID: list_id_1_3
+							2606 文本 
+							154 文本 miniprogram
+						155 树项目 (selectable) .gitignore ID: list_id_1_14
+							156 文本 .gitignore
+						157 树项目 (selectable) package-lock.json ID: list_id_1_15
+							158 文本 package-lock.json
+						159 树项目 (selectable) tools ID: list_id_1_13
+							2607 文本 
+							161 文本 tools
+						162 树项目 (selectable) node_modules ID: list_id_1_4
+							2608 文本 
+							164 文本 node_modules
+						165 树项目 (selectable) tests ID: list_id_1_5
+							2609 文本 
+							167 文本 tests
+						168 树项目 (selectable) fixtures ID: list_id_1_6
+							2610 文本 
+							170 文本 fixtures
+						171 树项目 (selectable) csv-import-bugfix.cjs ID: list_id_1_7
+							172 文本 csv-import-bugfix.cjs
+						173 树项目 (selectable) phase2a.cjs ID: list_id_1_8
+							174 文本 phase2a.cjs
+						175 树项目 (selectable) phase2ar.cjs ID: list_id_1_9
+							176 文本 phase2ar.cjs
+						177 树项目 (selectable) phase2b.cjs ID: list_id_1_10
+							178 文本 phase2b.cjs
+						179 树项目 (selectable) tsconfig.test.json ID: list_id_1_21
+							180 文本 tsconfig.test.json
+					181 按钮 大纲 Section
+						182 文本 
+					183 按钮 时间线 Section
+						184 文本 
+					185 主要 ID: workbench.parts.editor
+						186 选项卡
+							187 选项卡项目 (selectable) 预览版
+								734 文本 project.config.json
+								189 列表 Tab actions
+									190 按钮 关闭 (Ctrl+F4)
+										191 文本 
+						192 工具栏 Editor actions
+							741 按钮 Settings Editor: Open File in Settings Editor
+								742 文本 
+							743 按钮 向右拆分编辑器 (Ctrl+\) [Alt] 向下拆分编辑器
+								744 文本 
+							745 菜单项目 更多操作...
+								746 文本 
+						197 列表
+							198 列表项目 (selectable)
+								739 文本 project.config.json
+								2252 文本 
+							748 列表项目 (selectable)
+								749 文本 …
+						750 editor (settable, string) 现在无法访问编辑器。按 Alt+F1 显示选项。
+					212 选项卡 活动视图切换器
+						213 选项卡项目 (selectable) 构建 - Logs: 95
+							214 文本 构建
+							2591 文本 95
+						216 选项卡项目 (selectable) 调试器 - Errors: 0, Warnings: 7
+							217 文本 调试器
+							2575 文本 7
+						218 选项卡项目 (selectable) 问题 (Ctrl+K Ctrl+Shift+M) - 总计 1 个问题
+							219 文本 问题
+							220 文本 1
+						221 选项卡项目 (selectable) 输出
+						222 菜单项目 其他视图
+							223 文本 
+					224 工具栏 调试器操作
+					225 工具栏
+						226 按钮 最大化面板大小
+							227 文本 
+						228 按钮 关闭面板
+							229 文本 
+					230 窗格
+						231 文档 Value: devtools://devtools/bundled/devtools_app.html?remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@d2d27ce0ec51a3e5b5d20a0c4c6458456140ad50/&can_dock=&toolbarColor=rgba(223,223,223,1)&textColor=rgba(0,0,0,1)&experiments=true
+							232 组
+								233 按钮 Select an element in the page to inspect it
+								234 选项卡 Panels
+									235 选项卡项目 (selectable) Wxml ID: tab-wxml
+									236 选项卡项目 (selectable) Console ID: tab-console
+									237 选项卡项目 (selectable) Sources ID: tab-sources
+								238 菜单项目 More tabs
+								239 按钮 Settings
+								240 菜单项目 Customize and control DevTools
+								241 选项卡面板 Console panel
+									242 按钮 Show console sidebar
+									243 按钮 Clear console
+									244 按钮 JavaScript context: top
+									245 按钮 Create live expression
+									246 菜单项目 Log level: Default levels
+										247 文本 Default levels
+									248 按钮 Console settings
+									249 组
+										1616 组
+											1617 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												1618 文本 WAServiceMainContext
+												1619 文本 …
+												1620 文本 t=wechat&v=3.17.3:1
+											1621 文本 
+											1622 文本 [system]
+											1623 文本 
+											1624 文本 WeChatLib: 3.17.3 (2026.9.30 08:19:56)
+										1629 组
+											1630 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												1631 文本 WAServiceMainContext
+												1632 文本 …
+												1633 文本 t=wechat&v=3.17.3:1
+											1634 文本 
+											1635 文本 [system]
+											1636 文本 
+											1637 文本 Subpackages: N/A
+										1638 组
+											1639 链接 WAServiceMainContext…t=wechat&v=3.17.3:1
+												1640 文本 WAServiceMainContext
+												1641 文本 …
+												1642 文本 t=wechat&v=3.17.3:1
+											1643 文本 
+											1644 文本 [system]
+											1645 文本 
+											1646 文本 LazyCodeLoading: false
+										1701 组
+											1702 文本 [基础库] 正在使用灰度中的基础库 3.17.3 进行调试。如有问题，请前往工具栏-详情-本地设置更改基础库版本。
+										1703 组
+											1704 链接 import-debug.ts:11
+											1705 文本 
+											1706 文本 [HOME_LOAD]
+											1707 文本 
+											1708 树
+												1709 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 2}
+													1710 文本 
+													1711 组
+														1712 文本 {
+														1713 文本 namespace
+														1714 文本 :
+														1715 文本 "
+														1716 文本 stock.wechat.v1
+														1717 文本 "
+														1718 文本 ,
+														1719 文本 assetCount
+														1720 文本 :
+														1721 文本 2
+														1722 文本 }
+										1723 组
+											1724 链接 import-debug.ts:11
+											1725 文本 
+											1726 文本 [HOME_LOAD]
+											1727 文本 
+											1728 树
+												1729 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 2}
+													1730 文本 
+													1731 组
+														1732 文本 {
+														1733 文本 namespace
+														1734 文本 :
+														1735 文本 "
+														1736 文本 stock.wechat.v1
+														1737 文本 "
+														1738 文本 ,
+														1739 文本 assetCount
+														1740 文本 :
+														1741 文本 2
+														1742 文本 }
+										1744 组
+											1745 文本 The resource
+											1746 链接 http://127.0.0.1:48152/__dev__/WAServiceMainContext.js?t=wechat&v=3.17.3
+											1747 文本 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+										1748 组
+											1749 文本 The resource
+											1750 链接 http://127.0.0.1:48152/__dev__/WAAutoService.js?t=wechat&v=3.17.3
+											1751 文本 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+										1768 组
+											1769 文本 [自动热重载] 已开启代码文件保存后自动热重载
+										1983 树项目 (selectable) Warning WAWorker.js:1 [worker] reportRealtimeAction:fail not support
+											1984 组
+												1985 链接 WAWorker.js:1
+												1986 文本 
+												1987 文本 [worker] reportRealtimeAction:fail not support
+										2414 组
+											2415 文本 [自动热重载] 已开启代码文件保存后自动热重载
+										2459 组
+											2460 链接 import-debug.ts:11
+											2461 文本 
+											2462 文本 [HOME_LOAD]
+											2463 文本 
+											2464 树
+												2465 树项目 (selectable) {namespace: "stock.wechat.v1", assetCount: 2}
+													2466 文本 
+													2467 组
+														2468 文本 {
+														2469 文本 namespace
+														2470 文本 :
+														2471 文本 "
+														2472 文本 stock.wechat.v1
+														2473 文本 "
+														2474 文本 ,
+														2475 文本 assetCount
+														2476 文本 :
+														2477 文本 2
+														2478 文本 }
+										2571 组
+											2572 文本 [自动热重载] 已开启代码文件保存后自动热重载
+									319 组
+										320 编辑 (settable, string) Console prompt
+										321 组
+											323 文本 ​
+							324 组
+								325 菜单项目 More Tools
+								326 选项卡
+									327 选项卡项目 (selectable) Console ID: tab-console-view
+									328 选项卡项目 (selectable) Task ID: tab-task
+								329 按钮 Close drawer
+								330 选项卡面板 Console panel
+					331 状态 ID: workbench.parts.statusbar
+						332 组 1 条警告 ID: status.problems
+							333 按钮 1 条警告
+								334 文本 
+								335 文本 0
+								336 文本 
+								337 文本 1
+						338 组 进度和简要通知 ID: status.ext.sntc
+						751 组 JSON ID: status.editor.mode
+							752 按钮 JSON
+						753 组 Editor Language Status: Schema Validated, JSON schema configured ID: status.languageStatus
+							754 按钮 Editor Language Status: Schema Validated, JSON schema configured
+						755 组 CRLF ID: status.editor.eol
+							756 按钮 CRLF
+						757 组 UTF-8 ID: status.editor.encoding
+							758 按钮 UTF-8
+						759 组 空格: 2 ID: status.editor.indentation
+							760 按钮 空格: 2
+						345 组 undefined ID: status.devtools.compiletext
+						761 组 行 1，列 1 ID: status.editor.selection
+							762 按钮 行 1，列 1
+						346 组
+					347 警报
+					348 警报
+					349 补充
+					350 补充
+		358 窗格 (disabled)
+		359 窗格
+			360 窗格
+				361 窗格
+					362 窗格
+						363 窗格
+							364 窗格
+							365 窗格
+
+Document text: ```
+top         Default levels          WAServiceMainContext…t=wechat&v=3.17.3:1 [system] WeChatLib: 3.17.3 (2026.9.30 08:19:56)  WAServiceMainContext…t=wechat&v=3.17.3:1 [system] Subpackages: N/A  WAServiceMainContext…t=wechat&v=3.17.3:1 [system] LazyCodeLoading: false   [基础库] 正在使用灰度中的基础库 3.17.3 进行调试。如有问题，请前往工具栏-详情-本地设置更改基础库版本。  import-debug.ts:11 [HOME_LOAD]     {namespace: "stock.wechat.v1", assetCount: 2}      import-debug.ts:11 [HOME_LOAD]     {namespace: "stock.wechat.v1", assetCount: 2}       The resource http://127.0.0.1:48152/__dev__/WAServiceMainContext.js?t=wechat&v=3.17.3 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.   The resource http://127.0.0.1:48152/__dev__/WAAutoService.js?t=wechat&v=3.17.3 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.   [自动热重载] 已开启代码文件保存后自动热重载     WAWorker.js:1 [worker] reportRealtimeAction:fail not support    [自动热重载] 已开启代码文件保存后自动热重载  import-debug.ts:11 [HOME_LOAD]     {namespace: "stock.wechat.v1", assetCount: 2}       [自动热重载] 已开启代码文件保存后自动热重载          ​
+```

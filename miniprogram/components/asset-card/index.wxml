@@ -1,8 +1,8 @@
-<view wx:if="{{asset.id}}" class="card" bindtap="open">
+<view wx:if="{{asset.id}}" class="card {{fontStyle ? 'font-adjusted' : ''}}" style="{{fontStyle}}" bindtap="open">
   <view class="heading">
     <view class="name">{{asset.name}}</view>
     <view class="status {{asset.status}}">{{asset.statusText}}</view>
-    <button class="more" catchtap="menu" aria-label="资产菜单"><image src="/assets/icons/more.svg" mode="aspectFit" /></button>
+    <button class="more" catchtap="menu" aria-label="资产菜单"><app-icon semantic="more" level="md" /></button>
   </view>
   <view class="data-panel">
     <view class="metric-row">

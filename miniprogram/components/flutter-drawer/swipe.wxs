@@ -1,0 +1,112 @@
+// Native WXS view-layer gestures. Only the final close/tap crosses to the component.
+var INTENT = 10;
+var AXIS_RATIO = 1.2;
+var CLOSE_RATIO = 0.28;
+var FLICK_DISTANCE = 32;
+var FLICK_SPEED = 0.65;
+var DRAWER_TRANSITION = 'transform 220ms cubic-bezier(.2,0,0,1)';
+var MASK_TRANSITION = 'opacity 200ms ease';
+function state(owner) {
+  var local = owner.getState();
+  if (!local.swipe) local.swipe = {open:false,width:0,epoch:0,active:false,mode:'idle',suppressTap:false};
+  return local.swipe;
+}
+function validNumber(n) { return typeof n === 'number' && n === n && n > -1000000000000000 && n < 1000000000000000; }
+function timestamp(event) { return validNumber(event.timeStamp) ? event.timeStamp : 0; }
+function point(event, ending) {
+  var touches = ending ? event.changedTouches : event.touches;
+  if (!touches || touches.length !== 1) return null;
+  var p = touches[0];
+  return validNumber(p.clientX) && validNumber(p.clientY) ? p : null;
+}
+function paint(owner, offset, progress, dragging) {
+  var drawer = owner.selectComponent('.drawer'), mask = owner.selectComponent('.drawer-mask');
+  if (drawer) drawer.setStyle({transform:'translate3d(' + offset + 'px,0,0)',transition:dragging ? 'none' : DRAWER_TRANSITION});
+  // The .54 background alpha stays in WXSS; opacity multiplies it by progress.
+  if (mask) mask.setStyle({opacity:progress,transition:dragging ? 'none' : MASK_TRANSITION});
+}
+function target(owner, open) {
+  var drawer = owner.selectComponent('.drawer'), mask = owner.selectComponent('.drawer-mask');
+  if (drawer) drawer.setStyle({transform:open ? 'translate3d(0,0,0)' : 'translate3d(-100%,0,0)',transition:DRAWER_TRANSITION});
+  if (mask) mask.setStyle({opacity:open ? 1 : 0,transition:MASK_TRANSITION});
+}
+function onConfig(config, oldConfig, owner) {
+  if (!config) return;
+  var s = state(owner), width = validNumber(config.width) && config.width > 0 ? config.width : 0;
+  if (s.open === config.open && s.width === width && s.epoch === config.epoch) return;
+  s.open = config.open; s.width = width; s.epoch = config.epoch;
+  s.active = false; s.mode = 'idle'; s.offset = 0; s.suppressTap = false;
+  target(owner, s.open);
+}
+function cancel(owner) {
+  var s = state(owner), dragged = s.mode === 'horizontal';
+  if (s.active) s.suppressTap = true;
+  s.active = false;
+  if (dragged) { s.offset = 0; s.suppressTap = true; target(owner, s.open); }
+  if (s.mode !== 'closing') s.mode = 'idle';
+  return dragged ? false : undefined;
+}
+function touchStart(event, owner) {
+  var s = state(owner);
+  if (!s.open || s.width <= 0 || s.mode === 'closing') return;
+  var p = point(event, false);
+  if (!p) return cancel(owner);
+  if (s.active) cancel(owner);
+  s.active = true; s.mode = 'possible'; s.suppressTap = false;
+  s.startX = p.clientX; s.startY = p.clientY; s.startTime = timestamp(event); s.touchId = p.identifier;
+  s.offset = 0; s.samples = [{x:p.clientX,t:s.startTime}];
+}
+function sample(s, x, t) {
+  var list = s.samples;
+  if (t < list[list.length - 1].t) list = s.samples = [];
+  list.push({x:x,t:t});
+  while (list.length > 1 && (t - list[0].t > 100 || list.length > 8)) list.shift();
+}
+function touchMove(event, owner) {
+  var s = state(owner);
+  if (!s.open || !s.active) return;
+  var p = point(event, false);
+  if (!p || p.identifier !== s.touchId) return cancel(owner);
+  var dx = p.clientX - s.startX, dy = p.clientY - s.startY;
+  var ax = Math.abs(dx), ay = Math.abs(dy);
+  if (s.mode === 'possible') {
+    if (dx < 0 && ax >= INTENT && ax > ay * AXIS_RATIO) s.mode = 'horizontal';
+    else if (ay >= INTENT && ay >= ax / AXIS_RATIO) s.mode = 'vertical';
+    else if (dx >= INTENT && ax > ay * AXIS_RATIO) s.mode = 'right';
+  }
+  if (s.mode !== 'horizontal') return;
+  sample(s, p.clientX, timestamp(event));
+  s.offset = Math.max(-s.width, Math.min(0, dx));
+  s.suppressTap = true;
+  paint(owner, s.offset, 1 + s.offset / s.width, true);
+  return false;
+}
+function touchEnd(event, owner) {
+  var s = state(owner);
+  if (!s.open || !s.active) return;
+  if (s.mode !== 'horizontal') { s.active = false; s.suppressTap = s.mode === 'vertical' || s.mode === 'right'; s.mode = 'idle'; return; }
+  var p = point(event, true);
+  if (!p || p.identifier !== s.touchId) return cancel(owner);
+  var now = timestamp(event), dx = p.clientX - s.startX;
+  sample(s, p.clientX, now);
+  s.offset = Math.max(-s.width, Math.min(0, dx));
+  var oldest = s.samples[0], elapsed = now - oldest.t;
+  var velocity = elapsed > 0 ? (p.clientX - oldest.x) / elapsed : 0;
+  var distance = -s.offset;
+  // Fractional viewport pixels must not miss an exactly-at-threshold release.
+  var close = distance + 0.001 >= s.width * CLOSE_RATIO || (distance >= FLICK_DISTANCE && velocity <= -FLICK_SPEED);
+  s.active = false; s.suppressTap = true; s.mode = close ? 'closing' : 'idle';
+  s.offset = close ? -s.width : 0;
+  target(owner, !close);
+  if (close) owner.callMethod('gestureClose', {epoch:s.epoch});
+  return false;
+}
+function touchCancel(event, owner) { return cancel(owner); }
+function menuTap(event, owner) {
+  var s = state(owner);
+  if (!s.open || s.suppressTap || s.mode === 'closing' || s.mode === 'vertical' || s.mode === 'right') return false;
+  var dataset = event.currentTarget.dataset;
+  owner.callMethod('gestureAction', {epoch:s.epoch,action:dataset.action});
+  return false;
+}
+module.exports = {onConfig:onConfig,touchStart:touchStart,touchMove:touchMove,touchEnd:touchEnd,touchCancel:touchCancel,menuTap:menuTap};

@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-04",
+  "environment": {
+    "node": "v16.16.0",
+    "platform": "win32",
+    "architecture": "x64",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz"
+  },
+  "scope": "Node + Map/fault adapter desktop observation; not wx latency, physical durability or a true-device performance PASS",
+  "memory": "heap/RSS sampled after phases; these are observed samples, NOT a measured peak or a hard bound",
+  "samples": [
+    {
+      "name": "small",
+      "envelopeBytes": 950,
+      "slotCapBytes": 921600,
+      "totalStorageKiB": 4.3544921875,
+      "remainingQuotaKiB": 10235.6455078125,
+      "safetyReserveKiB": 512,
+      "timings": {
+        "encodeHash": {
+          "p50_ms": 0.27,
+          "p95_ms": 3.32,
+          "rounds": 7
+        },
+        "decodeValidateHash": {
+          "p50_ms": 0.22,
+          "p95_ms": 1.6,
+          "rounds": 7
+        },
+        "migration": {
+          "p50_ms": 3.86,
+          "p95_ms": 23.37,
+          "rounds": 7
+        },
+        "publish": {
+          "p50_ms": 4.18,
+          "p95_ms": 25.88,
+          "rounds": 7
+        },
+        "restore": {
+          "p50_ms": 6.86,
+          "p95_ms": 27.04,
+          "rounds": 7
+        }
+      },
+      "observedHeapMaxMiB": 6.458305358886719,
+      "observedRssMaxMiB": 33.0390625
+    },
+    {
+      "name": "synthetic-typical-400-buys",
+      "envelopeBytes": 76070,
+      "slotCapBytes": 921600,
+      "totalStorageKiB": 234.5380859375,
+      "remainingQuotaKiB": 10005.4619140625,
+      "safetyReserveKiB": 512,
+      "timings": {
+        "encodeHash": {
+          "p50_ms": 14.31,
+          "p95_ms": 16.58,
+          "rounds": 5
+        },
+        "decodeValidateHash": {
+          "p50_ms": 14.71,
+          "p95_ms": 15.49,
+          "rounds": 5
+        },
+        "migration": {
+          "p50_ms": 138.65,
+          "p95_ms": 153.75,
+          "rounds": 5
+        },
+        "publish": {
+          "p50_ms": 152.39,
+          "p95_ms": 160.94,
+          "rounds": 5
+        },
+        "restore": {
+          "p50_ms": 255.51,
+          "p95_ms": 263.67,
+          "rounds": 5
+        }
+      },
+      "observedHeapMaxMiB": 54.370880126953125,
+      "observedRssMaxMiB": 96.50390625
+    },
+    {
+      "name": "synthetic-near-cap-895KiB",
+      "envelopeBytes": 916480,
+      "slotCapBytes": 921600,
+      "totalStorageKiB": 2686.5458984375,
+      "remainingQuotaKiB": 7553.4541015625,
+      "safetyReserveKiB": 512,
+      "timings": {
+        "encodeHash": {
+          "p50_ms": 102.82,
+          "p95_ms": 123.15,
+          "rounds": 3
+        },
+        "decodeValidateHash": {
+          "p50_ms": 106.26,
+          "p95_ms": 112.23,
+          "rounds": 3
+        },
+        "migration": {
+          "p50_ms": 1141.03,
+          "p95_ms": 1163.08,
+          "rounds": 3
+        },
+        "publish": {
+          "p50_ms": 1177.64,
+          "p95_ms": 1180.93,
+          "rounds": 3
+        },
+        "restore": {
+          "p50_ms": 2125.32,
+          "p95_ms": 2234.31,
+          "rounds": 3
+        }
+      },
+      "observedHeapMaxMiB": 198.87569427490234,
+      "observedRssMaxMiB": 252.79296875
+    }
+  ]
+}
